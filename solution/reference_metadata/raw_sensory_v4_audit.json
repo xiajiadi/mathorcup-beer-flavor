@@ -1,0 +1,437 @@
+{
+  "audit_date": "2026-10-27",
+  "scope": "provenance and label reconciliation only; no predictive model trained",
+  "source_manifest": {
+    "record": "https://zenodo.org/records/23624915",
+    "version": "v4",
+    "published": "2026-10-24",
+    "page_modified_at_inspection": "2026-10-26",
+    "retrieved": "2026-10-27",
+    "source_url": "https://zenodo.org/records/23624915/files/Raw%20sensory%20data%20anonymized.csv",
+    "file": "Raw sensory data anonymized.csv",
+    "bytes": 321065,
+    "md5": "a8f911d8c0061e096abf3b087678e164",
+    "sha256": "78525c8cbbbd498578c451b06641969a20ada87d0fe4c67fe1e634ad34569628"
+  },
+  "official_path": "D:\\Dev\\projects\\mathorCup\\2026年第七届MathorCup数学应用挑战赛—大数据竞赛初赛赛题\\2026年MathorCup大数据挑战赛-赛道A初赛\\附件\\4.csv",
+  "raw_shape": [
+    2197,
+    56
+  ],
+  "beer_count": 250,
+  "taster_count": 16,
+  "date_count": 37,
+  "coarse_style_count": 15,
+  "official_fine_style_count": 22,
+  "target_count": 50,
+  "column_aliases": {
+    "A_ester_fruity": "A_esters_fruity",
+    "F_ester_fruity": "F_esters_fruity"
+  },
+  "score_min": 0,
+  "score_max": 6,
+  "missing_score_count": 0,
+  "zero_scores": 64425,
+  "all_score_cells": 109850,
+  "zero_fraction": 0.5864815657715066,
+  "grade_counts": {
+    "0": 64425,
+    "1": 8230,
+    "2": 11441,
+    "3": 11569,
+    "4": 9054,
+    "5": 4193,
+    "6": 938
+  },
+  "records_per_beer": {
+    "min": 3,
+    "median": 8.0,
+    "max": 31
+  },
+  "unique_tasters_per_beer": {
+    "min": 3,
+    "max": 14
+  },
+  "full_duplicate_rows": 0,
+  "extra_rows_sharing_beer_taster_date": 98,
+  "beers_tasted_on_multiple_dates": 12,
+  "zero_variance_taster_target_pairs": 15,
+  "undefined_z_score_cells": 1395,
+  "reconciliation": {
+    "method": "per-taster per-attribute ddof=1 z-score, then beer-wise mean skipping undefined z-scores",
+    "row_mapping_hypothesis": "raw beer_name equals one-based position in the original attachment 4.csv",
+    "mapping_authority": "empirical numerical reconciliation, not an author-supplied ID crosswalk",
+    "tolerance": 1e-07,
+    "reproduced_targets": 38,
+    "reproduced_target_max_error": 2.8338009422858678e-08,
+    "rows_with_one_unique_match_on_reproduced_targets": 250,
+    "columns_with_one_unique_match_on_reproduced_targets": 250,
+    "smallest_wrong_match_max_abs_error": 0.500252014826208,
+    "nearest_cosine_matches_original_order": 250,
+    "mean_cosine_original_row_order": 0.9990591074915707,
+    "minimum_cosine_original_row_order": 0.9868755833205707,
+    "all_target_mae": 0.0048385344306565905,
+    "all_target_max_abs_error": 0.9929158489207428,
+    "wrong_direct_numeric_id_join_mae": 0.5743025273967258,
+    "filling_undefined_z_with_zero_max_abs_error": 0.16210223230979456,
+    "full_reproduction_status": "38 targets reconciled; 12 targets unresolved; constant-score groups require further source clarification"
+  },
+  "target_details": [
+    {
+      "target": "A_malt_all",
+      "max_abs_error": 4.997982028243086e-10,
+      "mae": 2.394533388698841e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_malt_grain",
+      "max_abs_error": 4.990245994207498e-10,
+      "mae": 2.4577958612770346e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_malt_bread",
+      "max_abs_error": 4.988724155996493e-10,
+      "mae": 2.48837789984524e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_malt_cara",
+      "max_abs_error": 4.994266111779666e-10,
+      "mae": 2.616131987986936e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_malt_burn",
+      "max_abs_error": 4.995826252685021e-10,
+      "mae": 2.1852320182666126e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_hops_all",
+      "max_abs_error": 4.995855951150929e-10,
+      "mae": 2.5004386493450435e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_hops_citrus",
+      "max_abs_error": 4.950946319581817e-10,
+      "mae": 2.475031472548572e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_hops_tropical",
+      "max_abs_error": 4.990213242628272e-10,
+      "mae": 2.444608697476855e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_hops_noble",
+      "max_abs_error": 4.932302899440799e-10,
+      "mae": 2.460464354832499e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_hops_woody",
+      "max_abs_error": 0.12108350515268768,
+      "mae": 0.009285636253276787,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "A_esters_all",
+      "max_abs_error": 4.984763712911899e-10,
+      "mae": 2.475925747549845e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_esters_ethac",
+      "max_abs_error": 4.97985264136247e-10,
+      "mae": 2.2936478704456593e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_esters_isoaa",
+      "max_abs_error": 4.989248736375629e-10,
+      "mae": 2.6544172728858867e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "A_esters_flower",
+      "max_abs_error": 0.9929158489207428,
+      "mae": 0.04747854039469727,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "A_esters_fruity",
+      "max_abs_error": 0.24594761026591117,
+      "mae": 0.032509234127295686,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "F_malt_all",
+      "max_abs_error": 4.992909419243574e-10,
+      "mae": 2.527567790795715e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_malt_grain",
+      "max_abs_error": 4.996811853175132e-10,
+      "mae": 2.5131220378858674e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_malt_bread",
+      "max_abs_error": 4.989022528434361e-10,
+      "mae": 2.4905130936031526e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_malt_cara",
+      "max_abs_error": 4.994860081097841e-10,
+      "mae": 2.5436147201018943e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_malt_burn",
+      "max_abs_error": 4.969258060594228e-10,
+      "mae": 2.4422595942645565e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_hops_all",
+      "max_abs_error": 4.999756164636437e-10,
+      "mae": 2.577677860986227e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_hops_citrus",
+      "max_abs_error": 4.988097712654849e-10,
+      "mae": 2.442315157388103e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_hops_tropical",
+      "max_abs_error": 0.2811856262615864,
+      "mae": 0.014402233335453686,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "F_hops_noble",
+      "max_abs_error": 4.999737845956531e-10,
+      "mae": 2.5460849364944415e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_hops_woody",
+      "max_abs_error": 0.13212334157740058,
+      "mae": 0.010416275779048405,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "F_esters_all",
+      "max_abs_error": 4.982039522680864e-10,
+      "mae": 2.4186362766786055e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_esters_ethac",
+      "max_abs_error": 4.954449073224509e-10,
+      "mae": 2.530049812736121e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_esters_isoaa",
+      "max_abs_error": 4.996421054670463e-10,
+      "mae": 2.4275742507677555e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "F_esters_flower",
+      "max_abs_error": 0.3186196174281264,
+      "mae": 0.023305914744987707,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "F_esters_fruity",
+      "max_abs_error": 0.3812017881341716,
+      "mae": 0.03003654217023459,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "acidity",
+      "max_abs_error": 4.995763802639885e-10,
+      "mae": 2.606689844739107e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "bitternes",
+      "max_abs_error": 4.963446320616072e-10,
+      "mae": 2.467962156478543e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "sweetness",
+      "max_abs_error": 4.991543012256017e-10,
+      "mae": 2.552327334551241e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "X4vg",
+      "max_abs_error": 2.8338009422858678e-08,
+      "mae": 3.6230223851007197e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "diacetyl",
+      "max_abs_error": 4.993377933359966e-10,
+      "mae": 2.5160800256815443e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "dms",
+      "max_abs_error": 4.966222849622781e-10,
+      "mae": 2.537548738131695e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "metallic",
+      "max_abs_error": 4.980675316623717e-10,
+      "mae": 2.5081761896063315e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "stale_hops",
+      "max_abs_error": 0.34954365160072287,
+      "mae": 0.029799026856060708,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "t2n",
+      "max_abs_error": 1.6328414220942726e-08,
+      "mae": 3.1119767939636167e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "orange",
+      "max_abs_error": 4.989519353237881e-10,
+      "mae": 2.53192384889675e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "coriander",
+      "max_abs_error": 4.916606566318649e-10,
+      "mae": 2.3067382579067263e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "clove",
+      "max_abs_error": 0.15217966706161956,
+      "mae": 0.0019460587844654766,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "lactic",
+      "max_abs_error": 0.06757779945363146,
+      "mae": 0.009218424311799726,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 3
+    },
+    {
+      "target": "acetic",
+      "max_abs_error": 0.19086591122749408,
+      "mae": 0.005105144776272261,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 2
+    },
+    {
+      "target": "barnyard",
+      "max_abs_error": 0.35077298118545475,
+      "mae": 0.028423680407886433,
+      "reproduced_within_tolerance": false,
+      "zero_variance_tasters": 1
+    },
+    {
+      "target": "alcohol",
+      "max_abs_error": 4.96587271303639e-10,
+      "mae": 2.3031261657535663e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "aftertaste",
+      "max_abs_error": 4.981264983827671e-10,
+      "mae": 2.4910306035789973e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "body",
+      "max_abs_error": 4.948013110350757e-10,
+      "mae": 2.506865287230098e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "co2",
+      "max_abs_error": 4.964588740108411e-10,
+      "mae": 2.36758960516642e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    },
+    {
+      "target": "overall",
+      "max_abs_error": 4.994623603593595e-10,
+      "mae": 2.5764295451952137e-10,
+      "reproduced_within_tolerance": true,
+      "zero_variance_tasters": 0
+    }
+  ],
+  "limitations": [
+    "2197 rows are repeated ratings, not 2197 independent beers.",
+    "The 15 coarse and 22 fine categories are different taxonomies.",
+    "No change to contest attachments or teammate pipeline is made.",
+    "This diagnostic is not an evaluation of predictive performance."
+  ]
+}
