@@ -1,0 +1,19 @@
+{
+  "word_tables_with_three_rules": 5,
+  "short_figure_captions": [
+    "图 1　低醇酒感官位置与参照效应集",
+    "图 2　风格和感官的配对缺失试验",
+    "图 3　化学字段的固定预算选择",
+    "图 4　感官代理重复性与复测比例",
+    "图 5　区间宽度、覆盖与评分卡几何"
+  ],
+  "pdf_pages": 12,
+  "body_page_numbering": "1-10",
+  "visual_review": "All pages rendered via Word/Poppler and inspected.",
+  "programmatic_figures_with_three_export_formats": 5,
+  "official_originals_byte_identical": 10,
+  "bundled_input_hashes_verified": 19,
+  "v1_archive_and_manifest_fingerprints_match": true,
+  "cross_task_held_out_rows": 40000,
+  "cross_task_brier_independently_recomputed": true
+}

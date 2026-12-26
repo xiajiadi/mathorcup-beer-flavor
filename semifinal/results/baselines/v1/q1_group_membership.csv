@@ -1,0 +1,251 @@
+﻿index,style,tasting_category,low,strict_ABV_low,in_Blond_ref,in_Pils_ref,in_full_ref,panel_count
+1,Brut,brut,False,False,False,False,True,3
+2,Low/No alcohol,low_no alcohol,True,True,False,False,False,5
+3,Blond,blond,False,False,True,False,True,13
+4,Strong ale,strong ale,False,False,False,False,True,6
+5,Blond,blond,False,False,True,False,True,4
+6,Amber,amber,False,False,False,False,True,8
+7,Saison,saison,False,False,False,False,True,6
+8,Hoppy,hoppy,False,False,False,False,True,5
+9,Hoppy,hoppy,False,False,False,False,True,9
+10,Low/No alcohol,low_no alcohol,True,True,False,False,False,5
+11,Amber,amber,False,False,False,False,True,9
+12,Lambic,lambic,False,False,False,False,True,7
+13,Christmas,christmas,False,False,False,False,True,9
+14,Brett/cofermented,Brett/cofermented,False,False,False,False,True,11
+15,Tripel,tripel,False,False,False,False,True,6
+16,Dubbel,dubbel,False,False,False,False,True,10
+17,Tripel,tripel,False,False,False,False,True,6
+18,Lambic,lambic,False,False,False,False,True,8
+19,Amber,amber,False,False,False,False,True,8
+20,Saison,saison,False,False,False,False,True,13
+21,Lambic,lambic,False,False,False,False,True,7
+22,Wheat,wit,False,False,False,False,True,7
+23,Tripel,tripel,False,False,False,False,True,19
+24,Kriek,kriek,False,False,False,False,True,7
+25,Brown,bruin,False,False,False,False,True,8
+26,West Flanders ale,West Flanders ale,False,False,False,False,True,18
+27,Hoppy,hoppy,False,False,False,False,True,5
+28,Pils/Lager,pils/lager,False,False,False,True,True,11
+29,Saison,saison,False,False,False,False,True,7
+30,Blond,blond,False,False,True,False,True,11
+31,Hoppy,hoppy,False,False,False,False,True,9
+32,Amber,amber,False,False,False,False,True,8
+33,Fruitbeer,fruitbeer,False,False,False,False,True,4
+34,Tripel,tripel,False,False,False,False,True,8
+35,Blond,blond,False,False,True,False,True,11
+36,Brown,bruin,False,False,False,False,True,8
+37,Strong ale,strong ale,False,False,False,False,True,31
+38,Christmas,christmas,False,False,False,False,True,3
+39,Hoppy,hoppy,False,False,False,False,True,5
+40,Low/No alcohol,low_no alcohol,True,False,False,False,False,5
+41,Lambic,lambic,False,False,False,False,True,11
+42,Lambic,lambic,False,False,False,False,True,6
+43,Amber,amber,False,False,False,False,True,8
+44,Wheat,wit,False,False,False,False,True,8
+45,Tripel,tripel,False,False,False,False,True,10
+46,Blond,blond,False,False,True,False,True,10
+47,Tripel,tripel,False,False,False,False,True,9
+48,Dubbel,dubbel,False,False,False,False,True,10
+49,Blond,blond,False,False,True,False,True,13
+50,Fruitbeer,fruitbeer,False,False,False,False,True,4
+51,Strong ale,strong ale,False,False,False,False,True,6
+52,Stout/Porter,stout/porter,False,False,False,False,True,8
+53,Brown,bruin,False,False,False,False,True,18
+54,Kriek,kriek,False,False,False,False,True,4
+55,Hoppy,hoppy,False,False,False,False,True,5
+56,Saison,saison,False,False,False,False,True,7
+57,Tripel,tripel,False,False,False,False,True,10
+58,Saison,saison,False,False,False,False,True,6
+59,Blond,blond,False,False,True,False,True,10
+60,Christmas,christmas,False,False,False,False,True,5
+61,Stout/Porter,stout/porter,False,False,False,False,True,10
+62,Blond,blond,False,False,True,False,True,11
+63,Amber,amber,False,False,False,False,True,11
+64,Blond,blond,False,False,True,False,True,10
+65,Hoppy,hoppy,False,False,False,False,True,9
+66,Tripel,tripel,False,False,False,False,True,9
+67,Stout/Porter,stout/porter,False,False,False,False,True,3
+68,Tripel,tripel,False,False,False,False,True,3
+69,Tripel,tripel,False,False,False,False,True,11
+70,Blond,blond,False,False,True,False,True,11
+71,Blond,blond,False,False,True,False,True,11
+72,Hoppy,hoppy,False,False,False,False,True,9
+73,Blond,blond,False,False,True,False,True,11
+74,Faro,faro,False,False,False,False,True,7
+75,Lambic,lambic,False,False,False,False,True,19
+76,Blond,blond,False,False,True,False,True,10
+77,Blond,blond,False,False,True,False,True,10
+78,Brown,bruin,False,False,False,False,True,8
+79,Hoppy,hoppy,False,False,False,False,True,9
+80,Hoppy,hoppy,False,False,False,False,True,9
+81,Pils/Lager,pils/lager,False,False,False,True,True,10
+82,Kriek,kriek,False,False,False,False,True,7
+83,Low/No alcohol,low_no alcohol,True,True,False,False,False,5
+84,West Flanders ale,West Flanders ale,False,False,False,False,True,9
+85,Tripel,tripel,False,False,False,False,True,10
+86,Low/No alcohol,low_no alcohol,True,True,False,False,False,5
+87,Stout/Porter,stout/porter,False,False,False,False,True,8
+88,Kriek,kriek,False,False,False,False,True,7
+89,Brown,bruin,False,False,False,False,True,8
+90,Pils/Lager,pils/lager,False,False,False,True,True,8
+91,Strong ale,strong ale,False,False,False,False,True,7
+92,Amber,amber,False,False,False,False,True,6
+93,Tripel,tripel,False,False,False,False,True,8
+94,Blond,blond,False,False,True,False,True,13
+95,Christmas,christmas,False,False,False,False,True,9
+96,Pils/Lager,pils/lager,False,False,False,True,True,11
+97,Hoppy,hoppy,False,False,False,False,True,9
+98,Brown,bruin,False,False,False,False,True,8
+99,Strong ale,strong ale,False,False,False,False,True,9
+100,Dubbel,dubbel,False,False,False,False,True,10
+101,Blond,blond,False,False,True,False,True,10
+102,Christmas,christmas,False,False,False,False,True,4
+103,Stout/Porter,stout/porter,False,False,False,False,True,3
+104,Strong ale,strong ale,False,False,False,False,True,9
+105,Strong ale,strong ale,False,False,False,False,True,6
+106,Christmas,christmas,False,False,False,False,True,9
+107,Dubbel,dubbel,False,False,False,False,True,10
+108,Brown,bruin,False,False,False,False,True,8
+109,Brown,bruin,False,False,False,False,True,9
+110,Blond,blond,False,False,True,False,True,10
+111,Dubbel,dubbel,False,False,False,False,True,7
+112,Brown,bruin,False,False,False,False,True,9
+113,Blond,blond,False,False,True,False,True,11
+114,Hoppy,hoppy,False,False,False,False,True,24
+115,Lambic,lambic,False,False,False,False,True,8
+116,Lambic,lambic,False,False,False,False,True,7
+117,Strong ale,strong ale,False,False,False,False,True,3
+118,West Flanders ale,West Flanders ale,False,False,False,False,True,9
+119,Pils/Lager,pils/lager,False,False,False,True,True,8
+120,Hoppy,hoppy,False,False,False,False,True,6
+121,Blond,blond,False,False,True,False,True,13
+122,Brett/cofermented,Brett/cofermented,False,False,False,False,True,6
+123,Stout/Porter,stout/porter,False,False,False,False,True,5
+124,Pils/Lager,pils/lager,False,False,False,True,True,8
+125,Blond,blond,False,False,True,False,True,11
+126,Amber,amber,False,False,False,False,True,6
+127,Blond,blond,False,False,True,False,True,25
+128,Amber,amber,False,False,False,False,True,8
+129,Brown,bruin,False,False,False,False,True,8
+130,Brut,brut,False,False,False,False,True,3
+131,Scotch,scotch,False,False,False,False,True,5
+132,Saison,saison,False,False,False,False,True,5
+133,Strong ale,strong ale,False,False,False,False,True,7
+134,Strong ale,strong ale,False,False,False,False,True,7
+135,Tripel,tripel,False,False,False,False,True,8
+136,Blond,blond,False,False,True,False,True,6
+137,Amber,amber,False,False,False,False,True,9
+138,Kriek,kriek,False,False,False,False,True,7
+139,Pils/Lager,pils/lager,False,False,False,True,True,27
+140,Tripel,tripel,False,False,False,False,True,9
+141,Low/No alcohol,low_no alcohol,True,False,False,False,False,5
+142,Wheat,wit,False,False,False,False,True,8
+143,Hoppy,hoppy,False,False,False,False,True,9
+144,Lambic,lambic,False,False,False,False,True,8
+145,Saison,saison,False,False,False,False,True,7
+146,Scotch,scotch,False,False,False,False,True,5
+147,Tripel,tripel,False,False,False,False,True,11
+148,Strong ale,strong ale,False,False,False,False,True,9
+149,Blond,blond,False,False,True,False,True,6
+150,Brett/cofermented,Brett/cofermented,False,False,False,False,True,11
+151,Faro,faro,False,False,False,False,True,7
+152,Wheat,wit,False,False,False,False,True,8
+153,Kriek,kriek,False,False,False,False,True,7
+154,Tripel,tripel,False,False,False,False,True,10
+155,Low/No alcohol,low_no alcohol,True,False,False,False,False,5
+156,Kriek,kriek,False,False,False,False,True,7
+157,Tripel,tripel,False,False,False,False,True,3
+158,Amber,amber,False,False,False,False,True,8
+159,Flanders old brown,oud bruin,False,False,False,False,True,9
+160,Wheat,wit,False,False,False,False,True,8
+161,Flanders old brown,oud bruin,False,False,False,False,True,18
+162,Lambic,lambic,False,False,False,False,True,11
+163,Tripel,tripel,False,False,False,False,True,11
+164,Blond,blond,False,False,True,False,True,11
+165,Fruitbeer,fruitbeer,False,False,False,False,True,4
+166,Saison,saison,False,False,False,False,True,6
+167,Flanders old brown,oud bruin,False,False,False,False,True,9
+168,Scotch,scotch,False,False,False,False,True,5
+169,Hoppy,hoppy,False,False,False,False,True,9
+170,Strong ale,strong ale,False,False,False,False,True,6
+171,Tripel,tripel,False,False,False,False,True,3
+172,Wheat,wit,False,False,False,False,True,8
+173,Stout/Porter,stout/porter,False,False,False,False,True,10
+174,Dubbel,dubbel,False,False,False,False,True,10
+175,Strong ale,strong ale,False,False,False,False,True,6
+176,West Flanders ale,West Flanders ale,False,False,False,False,True,9
+177,Fruitbeer,fruitbeer,False,False,False,False,True,4
+178,West Flanders ale,West Flanders ale,False,False,False,False,True,9
+179,Flanders old brown,oud bruin,False,False,False,False,True,8
+180,Christmas,christmas,False,False,False,False,True,9
+181,Christmas,christmas,False,False,False,False,True,9
+182,Stout/Porter,stout/porter,False,False,False,False,True,8
+183,Saison,saison,False,False,False,False,True,7
+184,Fruitbeer,fruitbeer,False,False,False,False,True,4
+185,Pils/Lager,pils/lager,False,False,False,True,True,19
+186,Strong ale,strong ale,False,False,False,False,True,3
+187,Dubbel,dubbel,False,False,False,False,True,9
+188,Stout/Porter,stout/porter,False,False,False,False,True,10
+189,Tripel,tripel,False,False,False,False,True,11
+190,Flanders old brown,oud bruin,False,False,False,False,True,9
+191,Tripel,tripel,False,False,False,False,True,11
+192,Brut,brut,False,False,False,False,True,3
+193,Blond,blond,False,False,True,False,True,10
+194,Dubbel,dubbel,False,False,False,False,True,10
+195,Wheat,wit,False,False,False,False,True,8
+196,Strong ale,strong ale,False,False,False,False,True,7
+197,Wheat,wit,False,False,False,False,True,8
+198,Dubbel,dubbel,False,False,False,False,True,9
+199,Tripel,tripel,False,False,False,False,True,11
+200,West Flanders ale,West Flanders ale,False,False,False,False,True,9
+201,Stout/Porter,stout/porter,False,False,False,False,True,10
+202,Stout/Porter,stout/porter,False,False,False,False,True,28
+203,Brett/cofermented,Brett/cofermented,False,False,False,False,True,11
+204,Tripel,tripel,False,False,False,False,True,8
+205,Brut,brut,False,False,False,False,True,3
+206,Brown,bruin,False,False,False,False,True,8
+207,Fruitbeer,fruitbeer,False,False,False,False,True,4
+208,Wheat,wit,False,False,False,False,True,8
+209,Pils/Lager,pils/lager,False,False,False,True,True,8
+210,Amber,amber,False,False,False,False,True,8
+211,Lambic,lambic,False,False,False,False,True,11
+212,Stout/Porter,stout/porter,False,False,False,False,True,10
+213,Hoppy,hoppy,False,False,False,False,True,9
+214,Christmas,christmas,False,False,False,False,True,21
+215,Blond,blond,False,False,True,False,True,11
+216,Scotch,scotch,False,False,False,False,True,5
+217,Tripel,tripel,False,False,False,False,True,10
+218,Pils/Lager,pils/lager,False,False,False,True,True,8
+219,Hoppy,hoppy,False,False,False,False,True,17
+220,Kriek,kriek,False,False,False,False,True,14
+221,Dubbel,dubbel,False,False,False,False,True,9
+222,Brett/cofermented,Brett/cofermented,False,False,False,False,True,8
+223,Low/No alcohol,low_no alcohol,True,True,False,False,False,5
+224,Wheat,wit,False,False,False,False,True,31
+225,Strong ale,strong ale,False,False,False,False,True,7
+226,Strong ale,strong ale,False,False,False,False,True,9
+227,Fruitbeer,fruitbeer,False,False,False,False,True,4
+228,Tripel,tripel,False,False,False,False,True,5
+229,Wheat,wit,False,False,False,False,True,8
+230,Pils/Lager,pils/lager,False,False,False,True,True,8
+231,Stout/Porter,stout/porter,False,False,False,False,True,8
+232,Kriek,kriek,False,False,False,False,True,7
+233,Scotch,scotch,False,False,False,False,True,5
+234,Blond,blond,False,False,True,False,True,11
+235,Strong ale,strong ale,False,False,False,False,True,9
+236,Brett/cofermented,Brett/cofermented,False,False,False,False,True,6
+237,Brown,bruin,False,False,False,False,True,8
+238,Blond,blond,False,False,True,False,True,21
+239,Tripel,tripel,False,False,False,False,True,11
+240,Tripel,tripel,False,False,False,False,True,10
+241,Kriek,kriek,False,False,False,False,True,6
+242,Saison,saison,False,False,False,False,True,7
+243,Wheat,wit,False,False,False,False,True,8
+244,West Flanders ale,West Flanders ale,False,False,False,False,True,9
+245,Tripel,tripel,False,False,False,False,True,8
+246,Blond,blond,False,False,True,False,True,9
+247,Fruitbeer,fruitbeer,False,False,False,False,True,4
+248,Blond,blond,False,False,True,False,True,13
+249,Blond,blond,False,False,True,False,True,10
+250,Faro,faro,False,False,False,False,True,7

@@ -1,0 +1,12 @@
+{
+  "low": 8,
+  "strict_low": 5,
+  "Blond": 31,
+  "Pils_Lager": 11,
+  "full": 242,
+  "rough_strata_with_both": 0,
+  "chemical_fields": 225,
+  "concordant_and_leave_one_stable": 155,
+  "mechanism_associations": 24,
+  "comparison_estimand": "descriptive reference contrasts"
+}

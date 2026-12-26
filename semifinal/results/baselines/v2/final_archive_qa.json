@@ -1,0 +1,13 @@
+{
+  "archive": "MathorCup_A_V2_科研攻坚交付.zip",
+  "file_count": 206,
+  "sha256": "4c82b77a368a65921c5406ebba6edd34b2b9fbab11132575e040ff895a5d1fcc",
+  "size_bytes": 32539967,
+  "crc_and_internal_sha256_verified": true,
+  "verified_local_links": 96,
+  "portable_verifier_passed": true,
+  "portable_checks": {
+    "held_out_rows": 10000,
+    "prediction_cli": "2 fresh processes; 0% default and 70% exploration"
+  }
+}
