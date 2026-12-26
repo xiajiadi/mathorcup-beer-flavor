@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720.936875pt" height="453.820234pt" viewBox="0 0 720.936875 453.820234" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-27T14:20:41.138552</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 453.820234 
+L 720.936875 453.820234 
+L 720.936875 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 210.096875 412.372812 
+L 712.296875 412.372812 
+L 712.296875 24.292812 
+L 210.096875 24.292812 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #465861" x="210.096875" y="427.980918" transform="rotate(-0 210.096875 427.980918)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #465861" x="305.754018" y="427.980918" transform="rotate(-0 305.754018 427.980918)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #465861" x="401.411161" y="427.980918" transform="rotate(-0 401.411161 427.980918)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #465861" x="497.068304" y="427.980918" transform="rotate(-0 497.068304 427.980918)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #465861" x="592.725446" y="427.980918" transform="rotate(-0 592.725446 427.980918)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #465861" x="688.382589" y="427.980918" transform="rotate(-0 688.382589 427.980918)">1.0</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263944" x="461.196875" y="442.646055" transform="rotate(-0 461.196875 442.646055)">该感官目标内分层Bootstrap进入Top-3的比例</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="391.259593" transform="rotate(-0 201.796875 391.259593)">Esters taste - banana · Isoamyl acetate</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="373.441411" transform="rotate(-0 201.796875 373.441411)">Esters aroma - banana · Isoamyl acetate</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="355.623229" transform="rotate(-0 201.796875 355.623229)">Carbonation · Carbon dioxide</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="337.805047" transform="rotate(-0 201.796875 337.805047)">Hops aroma - overall · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="319.986865" transform="rotate(-0 201.796875 319.986865)">Hops taste - overall · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="302.168683" transform="rotate(-0 201.796875 302.168683)">Hops aroma - grassy · Ethyl decanoate</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="text_14">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="284.350502" transform="rotate(-0 201.796875 284.350502)">Hops taste - grassy · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="text_15">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="266.53232" transform="rotate(-0 201.796875 266.53232)">Hops taste - overall · Cis-dihydro-β-terpineol</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="text_16">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="248.714138" transform="rotate(-0 201.796875 248.714138)">Bitterness · Cis-dihydro-β-terpineol</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="text_17">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="230.895956" transform="rotate(-0 201.796875 230.895956)">Esters taste - nail polish · Ethyl acetate</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="text_18">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="213.077774" transform="rotate(-0 201.796875 213.077774)">Alcohol · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="text_19">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="195.259593" transform="rotate(-0 201.796875 195.259593)">Bitterness · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="text_20">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="177.441411" transform="rotate(-0 201.796875 177.441411)">Hops aroma - grassy · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="text_21">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="159.623229" transform="rotate(-0 201.796875 159.623229)">Carbonation · Ethyl octanoate</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="text_22">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="141.805047" transform="rotate(-0 201.796875 141.805047)">Alcohol · Ethanol</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="text_23">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="123.986865" transform="rotate(-0 201.796875 123.986865)">Body · Ethanol</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="text_24">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="106.168683" transform="rotate(-0 201.796875 106.168683)">Acetic acid · Lactic acid</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="text_25">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="88.350502" transform="rotate(-0 201.796875 88.350502)">4-vinyl guaiacol · 4-vinylguaiacol</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="text_26">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="70.53232" transform="rotate(-0 201.796875 70.53232)">Acidity · Lactic acid</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="text_27">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #465861" x="201.796875" y="52.714138" transform="rotate(-0 201.796875 52.714138)">Lactic acid · Lactic acid</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 210.096875 394.732812 
+L 564.028304 394.732812 
+L 564.028304 380.478267 
+L 210.096875 380.478267 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 210.096875 376.914631 
+L 587.942589 376.914631 
+L 587.942589 362.660085 
+L 210.096875 362.660085 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 210.096875 359.096449 
+L 597.508304 359.096449 
+L 597.508304 344.841903 
+L 210.096875 344.841903 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 210.096875 341.278267 
+L 597.508304 341.278267 
+L 597.508304 327.023722 
+L 210.096875 327.023722 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 210.096875 323.460085 
+L 597.508304 323.460085 
+L 597.508304 309.20554 
+L 210.096875 309.20554 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 210.096875 305.641903 
+L 616.639732 305.641903 
+L 616.639732 291.387358 
+L 210.096875 291.387358 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 210.096875 287.823722 
+L 616.639732 287.823722 
+L 616.639732 273.569176 
+L 210.096875 273.569176 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 210.096875 270.00554 
+L 626.205446 270.00554 
+L 626.205446 255.750994 
+L 210.096875 255.750994 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 210.096875 252.187358 
+L 626.205446 252.187358 
+L 626.205446 237.932812 
+L 210.096875 237.932812 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 210.096875 234.369176 
+L 630.988304 234.369176 
+L 630.988304 220.114631 
+L 210.096875 220.114631 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 210.096875 216.550994 
+L 635.771161 216.550994 
+L 635.771161 202.296449 
+L 210.096875 202.296449 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 210.096875 198.732812 
+L 654.902589 198.732812 
+L 654.902589 184.478267 
+L 210.096875 184.478267 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 210.096875 180.914631 
+L 654.902589 180.914631 
+L 654.902589 166.660085 
+L 210.096875 166.660085 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 210.096875 163.096449 
+L 659.685446 163.096449 
+L 659.685446 148.841903 
+L 210.096875 148.841903 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 210.096875 145.278267 
+L 688.382589 145.278267 
+L 688.382589 131.023722 
+L 210.096875 131.023722 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 210.096875 127.460085 
+L 688.382589 127.460085 
+L 688.382589 113.20554 
+L 210.096875 113.20554 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 210.096875 109.641903 
+L 688.382589 109.641903 
+L 688.382589 95.387358 
+L 210.096875 95.387358 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 210.096875 91.823722 
+L 688.382589 91.823722 
+L 688.382589 77.569176 
+L 210.096875 77.569176 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 210.096875 74.00554 
+L 688.382589 74.00554 
+L 688.382589 59.750994 
+L 210.096875 59.750994 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 210.096875 56.187358 
+L 688.382589 56.187358 
+L 688.382589 41.932812 
+L 210.096875 41.932812 
+z
+" clip-path="url(#pf1a7d20b5e)" style="fill: #299c95; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 210.096875 412.372812 
+L 210.096875 24.292812 
+" style="fill: none; stroke: #62717b; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 210.096875 412.372812 
+L 712.296875 412.372812 
+" style="fill: none; stroke: #62717b; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263944" x="461.196875" y="18.292812" transform="rotate(-0 461.196875 18.292812)">各目标的稳定候选化合物入选频率</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf1a7d20b5e">
+   <rect x="210.096875" y="24.292812" width="502.2" height="388.08"/>
+  </clipPath>
+ </defs>
+</svg>

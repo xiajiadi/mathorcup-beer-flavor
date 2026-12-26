@@ -1,0 +1,14 @@
+{
+  "team_id": "MCB2603302",
+  "team_name": "数智天人",
+  "school": "湖南师范大学",
+  "instructor": "刘帅",
+  "problem": "A",
+  "seed": 20261027,
+  "official_data_environment": "MATHORCUP_DATA_DIR",
+  "raw_sensory_environment": "MATHORCUP_RAW_SENSORY",
+  "target_language": "zh-CN",
+  "anonymous_paper": true,
+  "ai_usage_details": "team_will_write_later",
+  "original_data_in_support_archive": false
+}
