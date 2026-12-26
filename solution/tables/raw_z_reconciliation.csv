@@ -1,0 +1,51 @@
+﻿target,reproduced_within_tolerance,max_abs_error,mae,zero_variance_tasters,basis,bounded_followup
+A_malt_all,True,4.997982028243086e-10,2.394533388698841e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_malt_grain,True,4.990245994207498e-10,2.4577958612770346e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_malt_bread,True,4.988724155996493e-10,2.48837789984524e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_malt_cara,True,4.994266111779666e-10,2.616131987986936e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_malt_burn,True,4.995826252685021e-10,2.1852320182666126e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_hops_all,True,4.995855951150929e-10,2.5004386493450435e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_hops_citrus,True,4.950946319581817e-10,2.475031472548572e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_hops_tropical,True,4.990213242628272e-10,2.444608697476855e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_hops_noble,True,4.932302899440799e-10,2.460464354832499e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_hops_woody,False,0.12108350515268768,0.009285636253276787,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+A_esters_all,True,4.984763712911899e-10,2.475925747549845e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_esters_ethac,True,4.97985264136247e-10,2.2936478704456593e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_esters_isoaa,True,4.989248736375629e-10,2.6544172728858867e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+A_esters_flower,False,0.9929158489207428,0.04747854039469727,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+A_esters_fruity,False,0.24594761026591117,0.032509234127295686,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+F_malt_all,True,4.992909419243574e-10,2.527567790795715e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_malt_grain,True,4.996811853175132e-10,2.5131220378858674e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_malt_bread,True,4.989022528434361e-10,2.4905130936031526e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_malt_cara,True,4.994860081097841e-10,2.5436147201018943e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_malt_burn,True,4.969258060594228e-10,2.4422595942645565e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_hops_all,True,4.999756164636437e-10,2.577677860986227e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_hops_citrus,True,4.988097712654849e-10,2.442315157388103e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_hops_tropical,False,0.2811856262615864,0.014402233335453686,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+F_hops_noble,True,4.999737845956531e-10,2.5460849364944415e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_hops_woody,False,0.13212334157740058,0.010416275779048405,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+F_esters_all,True,4.982039522680864e-10,2.4186362766786055e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_esters_ethac,True,4.954449073224509e-10,2.530049812736121e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_esters_isoaa,True,4.996421054670463e-10,2.4275742507677555e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+F_esters_flower,False,0.3186196174281264,0.023305914744987707,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+F_esters_fruity,False,0.3812017881341716,0.03003654217023459,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+acidity,True,4.995763802639885e-10,2.606689844739107e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+bitternes,True,4.963446320616072e-10,2.467962156478543e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+sweetness,True,4.991543012256017e-10,2.552327334551241e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+X4vg,True,2.8338009422858678e-08,3.6230223851007197e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+diacetyl,True,4.993377933359966e-10,2.5160800256815443e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+dms,True,4.966222849622781e-10,2.537548738131695e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+metallic,True,4.980675316623717e-10,2.5081761896063315e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+stale_hops,False,0.34954365160072287,0.029799026856060708,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+t2n,True,1.6328414220942726e-08,3.1119767939636167e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+orange,True,4.989519353237881e-10,2.53192384889675e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+coriander,True,4.916606566318649e-10,2.3067382579067263e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+clove,False,0.15217966706161956,0.0019460587844654766,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+lactic,False,0.06757779945363146,0.009218424311799726,3,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+acetic,False,0.19086591122749408,0.005105144776272261,2,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+barnyard,False,0.35077298118545475,0.028423680407886433,1,raw taster-wise z-score mean; dimension not in verified fingerprint,Mismatch coincides with >=1 zero-variance taster-target group; source does not reveal official undefined-z handling
+alcohol,True,4.96587271303639e-10,2.3031261657535663e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+aftertaste,True,4.981264983827671e-10,2.4910306035789973e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+body,True,4.948013110350757e-10,2.506865287230098e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+co2,True,4.964588740108411e-10,2.36758960516642e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint
+overall,True,4.994623603593595e-10,2.5764295451952137e-10,0,raw taster-wise z-score mean; 38-target audit fingerprint,Reproduced and used in unique row fingerprint

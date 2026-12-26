@@ -1,0 +1,151 @@
+target,feature,mean_heldout_abs_shap,display_name,module,shap_rank
+A_esters_all,n.hexanol,0.06893816956612896,N-hexanol,M04,1.0
+A_esters_all,acetaldehyde,0.021124256444228634,Acetaldehyde,M04,2.0
+A_esters_all,lactic_acid.mg.L.,0.019919828247405028,Lactic acid,M01,3.0
+A_esters_ethac,acetaldehyde,0.017299964425645693,Acetaldehyde,M04,1.0
+A_esters_ethac,ethyl_acetate,0.015749431883288867,Ethyl acetate,M04,2.0
+A_esters_ethac,ethyl.tetradecanoate,0.014036571736785365,Ethyl tetradecanoate,M02,3.0
+A_esters_flower,n.hexanol,0.01929797394246709,N-hexanol,M04,1.0
+A_esters_flower,terpinolene,0.008885552330899557,Terpinolene,M05,2.0
+A_esters_flower,X.E..alpha.ionone,0.008861222313549043,E-α-ionone,M01,3.0
+A_esters_fruity,beta.phellandrene,0.03273855022555571,Beta-phellandrene,M05,1.0
+A_esters_fruity,humulene.epoxide.II,0.013153122626247593,Humulene epoxide II,M03,2.0
+A_esters_fruity,X.E..alpha.ionone,0.011118954845589052,E-α-ionone,M01,3.0
+A_esters_isoaa,n.hexanol,0.04159273078127088,N-hexanol,M04,1.0
+A_esters_isoaa,isopentyl_acetate,0.027156646437837287,Isoamyl acetate,M04,2.0
+A_esters_isoaa,tau.cadinol,0.018806085760909867,Tau-cadinol,M03,3.0
+A_hops_all,DMS,0.04004472444966167,Dimethyl sulfide,M02,1.0
+A_hops_all,ethyl_octanoate,0.03735056374696424,Ethyl octanoate,M04,2.0
+A_hops_all,linalool,0.029872639233441526,Linalool,M05,3.0
+A_hops_citrus,CO2.PSI.,0.01837560582132147,Carbon dioxide,M02,1.0
+A_hops_citrus,linalool,0.011461748937107483,Linalool,M05,2.0
+A_hops_citrus,X.E..dihydro.apofarnesal,0.011349892828787676,E-dihydro-apofarnesal,M01,3.0
+A_hops_noble,ethyl_octanoate,0.04301645571207616,Ethyl octanoate,M04,1.0
+A_hops_noble,ethyl_decanoate,0.02621838288752354,Ethyl decanoate,M02,2.0
+A_hops_noble,alpha.calacorene,0.015619767546374383,α-calacorene,M01,3.0
+A_hops_tropical,isopentyl.butanoate,0.034226301535039146,Isopentyl butanoate,M03,1.0
+A_hops_tropical,DMS,0.02603764496645997,Dimethyl sulfide,M02,2.0
+A_hops_tropical,nerol.oxide,0.018956827054735118,Nerol oxide,M03,3.0
+A_hops_woody,alloaromadendrene.epoxide,0.020943803560961136,Allo-aromadendrene epoxide,M03,1.0
+A_hops_woody,DES,0.01218092142014734,Diethyl sulfide,M02,2.0
+A_hops_woody,tau.muurolol,0.009416602750225224,Tau-muurolol,M03,3.0
+A_malt_all,octyl_acetate,0.019394407769826805,Octyl acetate,M24,1.0
+A_malt_all,X2.acetylpyrrole,0.018528912791168316,2-acetylpyrrole,M01,2.0
+A_malt_all,acetaldehyde,0.015940821667312897,Acetaldehyde,M04,3.0
+A_malt_bread,terpinen.4.ol,0.012995766810678688,Terpinen-4-ol,M05,1.0
+A_malt_bread,X2.acetylpyrrole,0.01260816795772647,2-acetylpyrrole,M01,2.0
+A_malt_bread,glycerol,0.011429970273166765,Glycerol,M04,3.0
+A_malt_burn,perillyl.acetate,0.010588921943337416,Perillyl acetate,M01,1.0
+A_malt_burn,X2.acetylpyrrole,0.010182081581078853,2-acetylpyrrole,M01,2.0
+A_malt_burn,delta.terpinyl.acetate,0.006059017337599702,Terpiryl acetate,M03,3.0
+A_malt_cara,octyl_acetate,0.014404094306402632,Octyl acetate,M24,1.0
+A_malt_cara,furfural,0.012210470995750428,Furfural,M01,2.0
+A_malt_cara,phenylacetaldehyde,0.011954788957784847,Phenylacetaldehyde,M26,3.0
+A_malt_grain,terpinen.4.ol,0.013426551663778727,Terpinen-4-ol,M05,1.0
+A_malt_grain,X5.methylfurfural,0.009591010455047079,5-methylfurfural,M01,2.0
+A_malt_grain,beta.phellandrene,0.009396309050855615,Beta-phellandrene,M05,3.0
+F_esters_all,n.hexanol,0.042983479530848544,N-hexanol,M04,1.0
+F_esters_all,acetaldehyde,0.02597725838491113,Acetaldehyde,M04,2.0
+F_esters_all,lactic_acid.mg.L.,0.01781001735285417,Lactic acid,M01,3.0
+F_esters_ethac,ethyl_acetate,0.03000173311957351,Ethyl acetate,M04,1.0
+F_esters_ethac,acetaldehyde,0.025522168163935616,Acetaldehyde,M04,2.0
+F_esters_ethac,glycerol,0.024855111613650033,Glycerol,M04,3.0
+F_esters_flower,DES,0.010262024248060666,Diethyl sulfide,M02,1.0
+F_esters_flower,delta.terpinyl.acetate,0.009427089141623745,Terpiryl acetate,M03,2.0
+F_esters_flower,beta.phellandrene,0.00783965832683863,Beta-phellandrene,M05,3.0
+F_esters_fruity,X.E..alpha.ionone,0.016494571369968517,E-α-ionone,M01,1.0
+F_esters_fruity,X1.10.di.epi.cubenol,0.012915685311837634,Epicubenol,M03,2.0
+F_esters_fruity,MeSH,0.012510314599199504,Methanethiol,M04,3.0
+F_esters_isoaa,isopentyl_acetate,0.01507429753754014,Isoamyl acetate,M04,1.0
+F_esters_isoaa,n.hexanol,0.014725092587604224,N-hexanol,M04,2.0
+F_esters_isoaa,linalool.isovalerate,0.014395454725115888,Linalool isovalerate,M01,3.0
+F_hops_all,ethyl_octanoate,0.056350393231851766,Ethyl octanoate,M04,1.0
+F_hops_all,cis.dihydro.beta.terpineol,0.029114923779782892,Cis-dihydro-β-terpineol,M02,2.0
+F_hops_all,DMS,0.025898511551953125,Dimethyl sulfide,M02,3.0
+F_hops_citrus,furfural,0.013817841990090089,Furfural,M01,1.0
+F_hops_citrus,ethyl.furoate,0.011782845074791581,Ethyl furoate,M01,2.0
+F_hops_citrus,geraniol,0.011088028321695071,Geraniol,M05,3.0
+F_hops_noble,ethyl_octanoate,0.05923433847367582,Ethyl octanoate,M04,1.0
+F_hops_noble,glycerol,0.023879418276878856,Glycerol,M04,2.0
+F_hops_noble,X9.epi..E..caryophyllene,0.01574912915853536,9-epi-E-caryophyllene,M01,3.0
+F_hops_tropical,isopentyl.butanoate,0.01962876105501134,Isopentyl butanoate,M03,1.0
+F_hops_tropical,nerol.oxide,0.017129725387031305,Nerol oxide,M03,2.0
+F_hops_tropical,DMS,0.016574644251824415,Dimethyl sulfide,M02,3.0
+F_hops_woody,isobutanol,0.02332072743441257,Isobutanol,M04,1.0
+F_hops_woody,X2.furanmethanol,0.012587415523479974,Furfuryl alcohol,M01,2.0
+F_hops_woody,X.E..2.nonenal,0.011072192469495985,E-2-nonenal,M02,3.0
+F_malt_all,acetaldehyde,0.04767875660786416,Acetaldehyde,M04,1.0
+F_malt_all,ethanol..v.v.,0.027277649463985948,Ethanol,M04,2.0
+F_malt_all,methylpyrazine,0.024902785702288984,Methylpyrazine,M01,3.0
+F_malt_bread,glycerol,0.027104979241327265,Glycerol,M04,1.0
+F_malt_bread,CO2.PSI.,0.02236989723307295,Carbon dioxide,M02,2.0
+F_malt_bread,X2.acetylpyrrole,0.021560366532343053,2-acetylpyrrole,M01,3.0
+F_malt_burn,methylpyrazine,0.019143195991027664,Methylpyrazine,M01,1.0
+F_malt_burn,isobutanol,0.016327878224037643,Isobutanol,M04,2.0
+F_malt_burn,X2.furanmethanol,0.013582801856876311,Furfuryl alcohol,M01,3.0
+F_malt_cara,acetaldehyde,0.023167140685616025,Acetaldehyde,M04,1.0
+F_malt_cara,methylpyrazine,0.01481881969905448,Methylpyrazine,M01,2.0
+F_malt_cara,X4.methyl.1.pentanol,0.009849118241038903,4-methyl-1-pentanol,M01,3.0
+F_malt_grain,tau.cadinol,0.012469292650274072,Tau-cadinol,M03,1.0
+F_malt_grain,isoborneol,0.009673837881947448,Isoborneol,M05,2.0
+F_malt_grain,ethanol..v.v.,0.009156160581450074,Ethanol,M04,3.0
+X4vg,X4VG,0.11597856711221292,4-vinylguaiacol,M14,1.0
+X4vg,delta.terpinyl.acetate,0.10527375154215705,Terpiryl acetate,M03,2.0
+X4vg,camphor,0.014251314424239688,Camphor,M05,3.0
+acetic,lactic_acid.mg.L.,0.06174847815012987,Lactic acid,M01,1.0
+acetic,ethyl.phenylacetate,0.04007416551757507,Ethyl phenylacetate,M01,2.0
+acetic,acetic_acid.g.L.,0.034761365402619766,Acetic acid,M01,3.0
+acidity,lactic_acid.mg.L.,0.07588491823261913,Lactic acid,M01,1.0
+acidity,ethyl.phenylacetate,0.06476443714837808,Ethyl phenylacetate,M01,2.0
+acidity,acetic_acid.g.L.,0.031769502567555535,Acetic acid,M01,3.0
+aftertaste,ethyl_isovalerate,0.03641726753670164,Ethyl 3-methylbutyrate,M01,1.0
+aftertaste,ethanol..v.v.,0.03172765615381106,Ethanol,M04,2.0
+aftertaste,ethyl_octanoate,0.030432731745041432,Ethyl octanoate,M04,3.0
+alcohol,ethanol..v.v.,0.13307522581958206,Ethanol,M04,1.0
+alcohol,CO2.PSI.,0.037820813195361354,Carbon dioxide,M02,2.0
+alcohol,ethyl_octanoate,0.0376376443780212,Ethyl octanoate,M04,3.0
+barnyard,alloaromadendrene.epoxide,0.021152607424007302,Allo-aromadendrene epoxide,M03,1.0
+barnyard,linalool.isovalerate,0.01865327860005211,Linalool isovalerate,M01,2.0
+barnyard,gamma.eudesmol,0.012461804161075502,Gamma-eudesmol,M22,3.0
+bitternes,ethyl_octanoate,0.06945467797806464,Ethyl octanoate,M04,1.0
+bitternes,ethyl_decanoate,0.03848773823685799,Ethyl decanoate,M02,2.0
+bitternes,X.E..2.nonenal,0.02648358211317974,E-2-nonenal,M02,3.0
+body,ethanol..v.v.,0.07848547326898603,Ethanol,M04,1.0
+body,isobutanol,0.02435816169473635,Isobutanol,M04,2.0
+body,propylene.glycol,0.018908474638954283,Propylene glycol,M27,3.0
+clove,linalool,0.012749435005843376,Linalool,M05,1.0
+clove,limonene,0.006574875707522487,Limonene,M05,2.0
+clove,isobutanol,0.006524868462256558,Isobutanol,M04,3.0
+co2,CO2.PSI.,0.07037561269597331,Carbon dioxide,M02,1.0
+co2,ethyl_octanoate,0.05432215480498381,Ethyl octanoate,M04,2.0
+co2,ethanol..v.v.,0.03024785313621536,Ethanol,M04,3.0
+coriander,camphor,0.03498222631436219,Camphor,M05,1.0
+coriander,ethyl..E..linalool,0.01796313176484291,Ethyl linalool,M05,2.0
+coriander,terpinen.4.ol,0.009513152131223846,Terpinen-4-ol,M05,3.0
+diacetyl,eugenol,0.048755219588972915,Eugenol,M02,1.0
+diacetyl,pentyl.octanoate,0.017839114159622697,Pentyl octanoate,M02,2.0
+diacetyl,ethyl_octanoate,0.016107196155370068,Ethyl octanoate,M04,3.0
+dms,E.nerolidol,0.014026552629110125,E-nerolidol,M02,1.0
+dms,glycerol,0.0112540405830076,Glycerol,M04,2.0
+dms,dihydroisocaryophyllene.epoxide,0.008803239213074496,Tobacarol,M02,3.0
+lactic,lactic_acid.mg.L.,0.07637232092415736,Lactic acid,M01,1.0
+lactic,ethyl.phenylacetate,0.039676511925139525,Ethyl phenylacetate,M01,2.0
+lactic,butyl.acetate,0.01830883093610453,Butyl acetate,M01,3.0
+metallic,ethyl_isovalerate,0.022192839589409905,Ethyl 3-methylbutyrate,M01,1.0
+metallic,alpha.calacorene,0.0195832788707908,α-calacorene,M01,2.0
+metallic,isopentyl.butanoate,0.01680996634715934,Isopentyl butanoate,M03,3.0
+orange,ethyl..E..linalool,0.037320405326077284,Ethyl linalool,M05,1.0
+orange,terpinen.4.ol,0.024285371690683163,Terpinen-4-ol,M05,2.0
+orange,geraniol,0.01789204474503543,Geraniol,M05,3.0
+overall,ethyl_acetate,0.013222560732509478,Ethyl acetate,M04,1.0
+overall,DMS,0.011452853759515186,Dimethyl sulfide,M02,2.0
+overall,X2.ethyl.1.hexanol,0.010811818774798898,2-ethyl-1-hexanol,M01,3.0
+stale_hops,alloaromadendrene.epoxide,0.026065873269941146,Allo-aromadendrene epoxide,M03,1.0
+stale_hops,linalool.isovalerate,0.013455270390881515,Linalool isovalerate,M01,2.0
+stale_hops,gamma.eudesmol,0.008244222592186004,Gamma-eudesmol,M22,3.0
+sweetness,ethyl_decanoate,0.02257653079445705,Ethyl decanoate,M02,1.0
+sweetness,ethyl_octanoate,0.01180705304033513,Ethyl octanoate,M04,2.0
+sweetness,X.E..beta.ionone,0.010430923789696692,E-β-ionone,M01,3.0
+t2n,beta.phellandrene,0.011807805918136516,Beta-phellandrene,M05,1.0
+t2n,geraniol,0.008320726555702615,Geraniol,M05,2.0
+t2n,vinyl.caprylate,0.007884135750621123,Vinyl caprylate,M29,3.0
