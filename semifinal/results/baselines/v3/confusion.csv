@@ -1,0 +1,1937 @@
+﻿rate,true,guess,n,frequency
+0.0,Amber,Amber,8,0.2222222222222222
+0.0,Amber,Blond,7,0.19444444444444445
+0.0,Amber,Brett/cofermented,0,0.0
+0.0,Amber,Brown,1,0.027777777777777776
+0.0,Amber,Brut,0,0.0
+0.0,Amber,Christmas,4,0.1111111111111111
+0.0,Amber,Dubbel,0,0.0
+0.0,Amber,Faro,0,0.0
+0.0,Amber,Flanders old brown,0,0.0
+0.0,Amber,Fruitbeer,0,0.0
+0.0,Amber,Hoppy,3,0.08333333333333333
+0.0,Amber,Kriek,0,0.0
+0.0,Amber,Lambic,0,0.0
+0.0,Amber,Low/No alcohol,0,0.0
+0.0,Amber,Pils/Lager,0,0.0
+0.0,Amber,Saison,2,0.05555555555555555
+0.0,Amber,Scotch,5,0.1388888888888889
+0.0,Amber,Stout/Porter,0,0.0
+0.0,Amber,Strong ale,0,0.0
+0.0,Amber,Tripel,6,0.16666666666666666
+0.0,Amber,West Flanders ale,0,0.0
+0.0,Amber,Wheat,0,0.0
+0.0,Blond,Amber,3,0.03225806451612903
+0.0,Blond,Blond,43,0.46236559139784944
+0.0,Blond,Brett/cofermented,3,0.03225806451612903
+0.0,Blond,Brown,3,0.03225806451612903
+0.0,Blond,Brut,4,0.043010752688172046
+0.0,Blond,Christmas,2,0.021505376344086023
+0.0,Blond,Dubbel,0,0.0
+0.0,Blond,Faro,2,0.021505376344086023
+0.0,Blond,Flanders old brown,0,0.0
+0.0,Blond,Fruitbeer,0,0.0
+0.0,Blond,Hoppy,4,0.043010752688172046
+0.0,Blond,Kriek,0,0.0
+0.0,Blond,Lambic,0,0.0
+0.0,Blond,Low/No alcohol,0,0.0
+0.0,Blond,Pils/Lager,5,0.053763440860215055
+0.0,Blond,Saison,7,0.07526881720430108
+0.0,Blond,Scotch,6,0.06451612903225806
+0.0,Blond,Stout/Porter,0,0.0
+0.0,Blond,Strong ale,0,0.0
+0.0,Blond,Tripel,7,0.07526881720430108
+0.0,Blond,West Flanders ale,0,0.0
+0.0,Blond,Wheat,4,0.043010752688172046
+0.0,Brett/cofermented,Amber,0,0.0
+0.0,Brett/cofermented,Blond,1,0.05555555555555555
+0.0,Brett/cofermented,Brett/cofermented,4,0.2222222222222222
+0.0,Brett/cofermented,Brown,1,0.05555555555555555
+0.0,Brett/cofermented,Brut,3,0.16666666666666666
+0.0,Brett/cofermented,Christmas,0,0.0
+0.0,Brett/cofermented,Dubbel,0,0.0
+0.0,Brett/cofermented,Faro,0,0.0
+0.0,Brett/cofermented,Flanders old brown,0,0.0
+0.0,Brett/cofermented,Fruitbeer,0,0.0
+0.0,Brett/cofermented,Hoppy,5,0.2777777777777778
+0.0,Brett/cofermented,Kriek,0,0.0
+0.0,Brett/cofermented,Lambic,0,0.0
+0.0,Brett/cofermented,Low/No alcohol,0,0.0
+0.0,Brett/cofermented,Pils/Lager,0,0.0
+0.0,Brett/cofermented,Saison,2,0.1111111111111111
+0.0,Brett/cofermented,Scotch,0,0.0
+0.0,Brett/cofermented,Stout/Porter,1,0.05555555555555555
+0.0,Brett/cofermented,Strong ale,1,0.05555555555555555
+0.0,Brett/cofermented,Tripel,0,0.0
+0.0,Brett/cofermented,West Flanders ale,0,0.0
+0.0,Brett/cofermented,Wheat,0,0.0
+0.0,Brown,Amber,3,0.08333333333333333
+0.0,Brown,Blond,2,0.05555555555555555
+0.0,Brown,Brett/cofermented,0,0.0
+0.0,Brown,Brown,2,0.05555555555555555
+0.0,Brown,Brut,0,0.0
+0.0,Brown,Christmas,4,0.1111111111111111
+0.0,Brown,Dubbel,6,0.16666666666666666
+0.0,Brown,Faro,0,0.0
+0.0,Brown,Flanders old brown,2,0.05555555555555555
+0.0,Brown,Fruitbeer,0,0.0
+0.0,Brown,Hoppy,2,0.05555555555555555
+0.0,Brown,Kriek,0,0.0
+0.0,Brown,Lambic,0,0.0
+0.0,Brown,Low/No alcohol,0,0.0
+0.0,Brown,Pils/Lager,1,0.027777777777777776
+0.0,Brown,Saison,1,0.027777777777777776
+0.0,Brown,Scotch,2,0.05555555555555555
+0.0,Brown,Stout/Porter,4,0.1111111111111111
+0.0,Brown,Strong ale,4,0.1111111111111111
+0.0,Brown,Tripel,3,0.08333333333333333
+0.0,Brown,West Flanders ale,0,0.0
+0.0,Brown,Wheat,0,0.0
+0.0,Brut,Amber,0,0.0
+0.0,Brut,Blond,0,0.0
+0.0,Brut,Brett/cofermented,1,0.08333333333333333
+0.0,Brut,Brown,4,0.3333333333333333
+0.0,Brut,Brut,1,0.08333333333333333
+0.0,Brut,Christmas,0,0.0
+0.0,Brut,Dubbel,0,0.0
+0.0,Brut,Faro,0,0.0
+0.0,Brut,Flanders old brown,0,0.0
+0.0,Brut,Fruitbeer,0,0.0
+0.0,Brut,Hoppy,0,0.0
+0.0,Brut,Kriek,0,0.0
+0.0,Brut,Lambic,0,0.0
+0.0,Brut,Low/No alcohol,0,0.0
+0.0,Brut,Pils/Lager,0,0.0
+0.0,Brut,Saison,0,0.0
+0.0,Brut,Scotch,1,0.08333333333333333
+0.0,Brut,Stout/Porter,0,0.0
+0.0,Brut,Strong ale,0,0.0
+0.0,Brut,Tripel,5,0.4166666666666667
+0.0,Brut,West Flanders ale,0,0.0
+0.0,Brut,Wheat,0,0.0
+0.0,Christmas,Amber,3,0.1111111111111111
+0.0,Christmas,Blond,1,0.037037037037037035
+0.0,Christmas,Brett/cofermented,0,0.0
+0.0,Christmas,Brown,3,0.1111111111111111
+0.0,Christmas,Brut,0,0.0
+0.0,Christmas,Christmas,5,0.18518518518518517
+0.0,Christmas,Dubbel,2,0.07407407407407407
+0.0,Christmas,Faro,0,0.0
+0.0,Christmas,Flanders old brown,0,0.0
+0.0,Christmas,Fruitbeer,0,0.0
+0.0,Christmas,Hoppy,2,0.07407407407407407
+0.0,Christmas,Kriek,0,0.0
+0.0,Christmas,Lambic,0,0.0
+0.0,Christmas,Low/No alcohol,0,0.0
+0.0,Christmas,Pils/Lager,0,0.0
+0.0,Christmas,Saison,0,0.0
+0.0,Christmas,Scotch,2,0.07407407407407407
+0.0,Christmas,Stout/Porter,1,0.037037037037037035
+0.0,Christmas,Strong ale,6,0.2222222222222222
+0.0,Christmas,Tripel,2,0.07407407407407407
+0.0,Christmas,West Flanders ale,0,0.0
+0.0,Christmas,Wheat,0,0.0
+0.0,Dubbel,Amber,5,0.16666666666666666
+0.0,Dubbel,Blond,1,0.03333333333333333
+0.0,Dubbel,Brett/cofermented,0,0.0
+0.0,Dubbel,Brown,6,0.2
+0.0,Dubbel,Brut,0,0.0
+0.0,Dubbel,Christmas,1,0.03333333333333333
+0.0,Dubbel,Dubbel,12,0.4
+0.0,Dubbel,Faro,0,0.0
+0.0,Dubbel,Flanders old brown,0,0.0
+0.0,Dubbel,Fruitbeer,0,0.0
+0.0,Dubbel,Hoppy,0,0.0
+0.0,Dubbel,Kriek,0,0.0
+0.0,Dubbel,Lambic,0,0.0
+0.0,Dubbel,Low/No alcohol,0,0.0
+0.0,Dubbel,Pils/Lager,0,0.0
+0.0,Dubbel,Saison,0,0.0
+0.0,Dubbel,Scotch,1,0.03333333333333333
+0.0,Dubbel,Stout/Porter,4,0.13333333333333333
+0.0,Dubbel,Strong ale,0,0.0
+0.0,Dubbel,Tripel,0,0.0
+0.0,Dubbel,West Flanders ale,0,0.0
+0.0,Dubbel,Wheat,0,0.0
+0.0,Faro,Amber,0,0.0
+0.0,Faro,Blond,0,0.0
+0.0,Faro,Brett/cofermented,0,0.0
+0.0,Faro,Brown,0,0.0
+0.0,Faro,Brut,0,0.0
+0.0,Faro,Christmas,0,0.0
+0.0,Faro,Dubbel,0,0.0
+0.0,Faro,Faro,2,0.2222222222222222
+0.0,Faro,Flanders old brown,0,0.0
+0.0,Faro,Fruitbeer,2,0.2222222222222222
+0.0,Faro,Hoppy,0,0.0
+0.0,Faro,Kriek,0,0.0
+0.0,Faro,Lambic,4,0.4444444444444444
+0.0,Faro,Low/No alcohol,0,0.0
+0.0,Faro,Pils/Lager,0,0.0
+0.0,Faro,Saison,0,0.0
+0.0,Faro,Scotch,0,0.0
+0.0,Faro,Stout/Porter,0,0.0
+0.0,Faro,Strong ale,0,0.0
+0.0,Faro,Tripel,0,0.0
+0.0,Faro,West Flanders ale,1,0.1111111111111111
+0.0,Faro,Wheat,0,0.0
+0.0,Flanders old brown,Amber,0,0.0
+0.0,Flanders old brown,Blond,0,0.0
+0.0,Flanders old brown,Brett/cofermented,0,0.0
+0.0,Flanders old brown,Brown,0,0.0
+0.0,Flanders old brown,Brut,0,0.0
+0.0,Flanders old brown,Christmas,0,0.0
+0.0,Flanders old brown,Dubbel,0,0.0
+0.0,Flanders old brown,Faro,4,0.26666666666666666
+0.0,Flanders old brown,Flanders old brown,5,0.3333333333333333
+0.0,Flanders old brown,Fruitbeer,0,0.0
+0.0,Flanders old brown,Hoppy,0,0.0
+0.0,Flanders old brown,Kriek,0,0.0
+0.0,Flanders old brown,Lambic,0,0.0
+0.0,Flanders old brown,Low/No alcohol,0,0.0
+0.0,Flanders old brown,Pils/Lager,0,0.0
+0.0,Flanders old brown,Saison,0,0.0
+0.0,Flanders old brown,Scotch,0,0.0
+0.0,Flanders old brown,Stout/Porter,0,0.0
+0.0,Flanders old brown,Strong ale,0,0.0
+0.0,Flanders old brown,Tripel,0,0.0
+0.0,Flanders old brown,West Flanders ale,6,0.4
+0.0,Flanders old brown,Wheat,0,0.0
+0.0,Fruitbeer,Amber,0,0.0
+0.0,Fruitbeer,Blond,0,0.0
+0.0,Fruitbeer,Brett/cofermented,0,0.0
+0.0,Fruitbeer,Brown,0,0.0
+0.0,Fruitbeer,Brut,0,0.0
+0.0,Fruitbeer,Christmas,0,0.0
+0.0,Fruitbeer,Dubbel,0,0.0
+0.0,Fruitbeer,Faro,0,0.0
+0.0,Fruitbeer,Flanders old brown,0,0.0
+0.0,Fruitbeer,Fruitbeer,20,0.8333333333333334
+0.0,Fruitbeer,Hoppy,0,0.0
+0.0,Fruitbeer,Kriek,1,0.041666666666666664
+0.0,Fruitbeer,Lambic,3,0.125
+0.0,Fruitbeer,Low/No alcohol,0,0.0
+0.0,Fruitbeer,Pils/Lager,0,0.0
+0.0,Fruitbeer,Saison,0,0.0
+0.0,Fruitbeer,Scotch,0,0.0
+0.0,Fruitbeer,Stout/Porter,0,0.0
+0.0,Fruitbeer,Strong ale,0,0.0
+0.0,Fruitbeer,Tripel,0,0.0
+0.0,Fruitbeer,West Flanders ale,0,0.0
+0.0,Fruitbeer,Wheat,0,0.0
+0.0,Hoppy,Amber,0,0.0
+0.0,Hoppy,Blond,2,0.0392156862745098
+0.0,Hoppy,Brett/cofermented,2,0.0392156862745098
+0.0,Hoppy,Brown,1,0.0196078431372549
+0.0,Hoppy,Brut,0,0.0
+0.0,Hoppy,Christmas,1,0.0196078431372549
+0.0,Hoppy,Dubbel,0,0.0
+0.0,Hoppy,Faro,0,0.0
+0.0,Hoppy,Flanders old brown,0,0.0
+0.0,Hoppy,Fruitbeer,0,0.0
+0.0,Hoppy,Hoppy,22,0.43137254901960786
+0.0,Hoppy,Kriek,0,0.0
+0.0,Hoppy,Lambic,0,0.0
+0.0,Hoppy,Low/No alcohol,0,0.0
+0.0,Hoppy,Pils/Lager,0,0.0
+0.0,Hoppy,Saison,11,0.21568627450980393
+0.0,Hoppy,Scotch,3,0.058823529411764705
+0.0,Hoppy,Stout/Porter,2,0.0392156862745098
+0.0,Hoppy,Strong ale,0,0.0
+0.0,Hoppy,Tripel,7,0.13725490196078433
+0.0,Hoppy,West Flanders ale,0,0.0
+0.0,Hoppy,Wheat,0,0.0
+0.0,Kriek,Amber,0,0.0
+0.0,Kriek,Blond,0,0.0
+0.0,Kriek,Brett/cofermented,0,0.0
+0.0,Kriek,Brown,0,0.0
+0.0,Kriek,Brut,0,0.0
+0.0,Kriek,Christmas,0,0.0
+0.0,Kriek,Dubbel,0,0.0
+0.0,Kriek,Faro,0,0.0
+0.0,Kriek,Flanders old brown,2,0.06666666666666667
+0.0,Kriek,Fruitbeer,0,0.0
+0.0,Kriek,Hoppy,0,0.0
+0.0,Kriek,Kriek,22,0.7333333333333333
+0.0,Kriek,Lambic,5,0.16666666666666666
+0.0,Kriek,Low/No alcohol,0,0.0
+0.0,Kriek,Pils/Lager,0,0.0
+0.0,Kriek,Saison,0,0.0
+0.0,Kriek,Scotch,0,0.0
+0.0,Kriek,Stout/Porter,0,0.0
+0.0,Kriek,Strong ale,0,0.0
+0.0,Kriek,Tripel,0,0.0
+0.0,Kriek,West Flanders ale,1,0.03333333333333333
+0.0,Kriek,Wheat,0,0.0
+0.0,Lambic,Amber,0,0.0
+0.0,Lambic,Blond,0,0.0
+0.0,Lambic,Brett/cofermented,0,0.0
+0.0,Lambic,Brown,0,0.0
+0.0,Lambic,Brut,0,0.0
+0.0,Lambic,Christmas,0,0.0
+0.0,Lambic,Dubbel,0,0.0
+0.0,Lambic,Faro,1,0.030303030303030304
+0.0,Lambic,Flanders old brown,3,0.09090909090909091
+0.0,Lambic,Fruitbeer,1,0.030303030303030304
+0.0,Lambic,Hoppy,0,0.0
+0.0,Lambic,Kriek,1,0.030303030303030304
+0.0,Lambic,Lambic,23,0.696969696969697
+0.0,Lambic,Low/No alcohol,0,0.0
+0.0,Lambic,Pils/Lager,0,0.0
+0.0,Lambic,Saison,0,0.0
+0.0,Lambic,Scotch,0,0.0
+0.0,Lambic,Stout/Porter,0,0.0
+0.0,Lambic,Strong ale,0,0.0
+0.0,Lambic,Tripel,0,0.0
+0.0,Lambic,West Flanders ale,4,0.12121212121212122
+0.0,Lambic,Wheat,0,0.0
+0.0,Low/No alcohol,Amber,0,0.0
+0.0,Low/No alcohol,Blond,0,0.0
+0.0,Low/No alcohol,Brett/cofermented,0,0.0
+0.0,Low/No alcohol,Brown,0,0.0
+0.0,Low/No alcohol,Brut,0,0.0
+0.0,Low/No alcohol,Christmas,0,0.0
+0.0,Low/No alcohol,Dubbel,0,0.0
+0.0,Low/No alcohol,Faro,0,0.0
+0.0,Low/No alcohol,Flanders old brown,0,0.0
+0.0,Low/No alcohol,Fruitbeer,0,0.0
+0.0,Low/No alcohol,Hoppy,0,0.0
+0.0,Low/No alcohol,Kriek,0,0.0
+0.0,Low/No alcohol,Lambic,0,0.0
+0.0,Low/No alcohol,Low/No alcohol,18,0.75
+0.0,Low/No alcohol,Pils/Lager,5,0.20833333333333334
+0.0,Low/No alcohol,Saison,0,0.0
+0.0,Low/No alcohol,Scotch,0,0.0
+0.0,Low/No alcohol,Stout/Porter,0,0.0
+0.0,Low/No alcohol,Strong ale,0,0.0
+0.0,Low/No alcohol,Tripel,0,0.0
+0.0,Low/No alcohol,West Flanders ale,0,0.0
+0.0,Low/No alcohol,Wheat,1,0.041666666666666664
+0.0,Pils/Lager,Amber,0,0.0
+0.0,Pils/Lager,Blond,0,0.0
+0.0,Pils/Lager,Brett/cofermented,0,0.0
+0.0,Pils/Lager,Brown,0,0.0
+0.0,Pils/Lager,Brut,0,0.0
+0.0,Pils/Lager,Christmas,0,0.0
+0.0,Pils/Lager,Dubbel,0,0.0
+0.0,Pils/Lager,Faro,0,0.0
+0.0,Pils/Lager,Flanders old brown,0,0.0
+0.0,Pils/Lager,Fruitbeer,0,0.0
+0.0,Pils/Lager,Hoppy,0,0.0
+0.0,Pils/Lager,Kriek,0,0.0
+0.0,Pils/Lager,Lambic,0,0.0
+0.0,Pils/Lager,Low/No alcohol,0,0.0
+0.0,Pils/Lager,Pils/Lager,30,0.9090909090909091
+0.0,Pils/Lager,Saison,2,0.06060606060606061
+0.0,Pils/Lager,Scotch,0,0.0
+0.0,Pils/Lager,Stout/Porter,0,0.0
+0.0,Pils/Lager,Strong ale,0,0.0
+0.0,Pils/Lager,Tripel,1,0.030303030303030304
+0.0,Pils/Lager,West Flanders ale,0,0.0
+0.0,Pils/Lager,Wheat,0,0.0
+0.0,Saison,Amber,2,0.06666666666666667
+0.0,Saison,Blond,3,0.1
+0.0,Saison,Brett/cofermented,0,0.0
+0.0,Saison,Brown,0,0.0
+0.0,Saison,Brut,0,0.0
+0.0,Saison,Christmas,0,0.0
+0.0,Saison,Dubbel,0,0.0
+0.0,Saison,Faro,0,0.0
+0.0,Saison,Flanders old brown,0,0.0
+0.0,Saison,Fruitbeer,0,0.0
+0.0,Saison,Hoppy,11,0.36666666666666664
+0.0,Saison,Kriek,0,0.0
+0.0,Saison,Lambic,0,0.0
+0.0,Saison,Low/No alcohol,0,0.0
+0.0,Saison,Pils/Lager,0,0.0
+0.0,Saison,Saison,14,0.4666666666666667
+0.0,Saison,Scotch,0,0.0
+0.0,Saison,Stout/Porter,0,0.0
+0.0,Saison,Strong ale,0,0.0
+0.0,Saison,Tripel,0,0.0
+0.0,Saison,West Flanders ale,0,0.0
+0.0,Saison,Wheat,0,0.0
+0.0,Scotch,Amber,3,0.2
+0.0,Scotch,Blond,0,0.0
+0.0,Scotch,Brett/cofermented,0,0.0
+0.0,Scotch,Brown,0,0.0
+0.0,Scotch,Brut,0,0.0
+0.0,Scotch,Christmas,0,0.0
+0.0,Scotch,Dubbel,1,0.06666666666666667
+0.0,Scotch,Faro,0,0.0
+0.0,Scotch,Flanders old brown,0,0.0
+0.0,Scotch,Fruitbeer,0,0.0
+0.0,Scotch,Hoppy,0,0.0
+0.0,Scotch,Kriek,0,0.0
+0.0,Scotch,Lambic,0,0.0
+0.0,Scotch,Low/No alcohol,0,0.0
+0.0,Scotch,Pils/Lager,0,0.0
+0.0,Scotch,Saison,0,0.0
+0.0,Scotch,Scotch,9,0.6
+0.0,Scotch,Stout/Porter,0,0.0
+0.0,Scotch,Strong ale,2,0.13333333333333333
+0.0,Scotch,Tripel,0,0.0
+0.0,Scotch,West Flanders ale,0,0.0
+0.0,Scotch,Wheat,0,0.0
+0.0,Stout/Porter,Amber,0,0.0
+0.0,Stout/Porter,Blond,0,0.0
+0.0,Stout/Porter,Brett/cofermented,0,0.0
+0.0,Stout/Porter,Brown,6,0.15384615384615385
+0.0,Stout/Porter,Brut,1,0.02564102564102564
+0.0,Stout/Porter,Christmas,2,0.05128205128205128
+0.0,Stout/Porter,Dubbel,9,0.23076923076923078
+0.0,Stout/Porter,Faro,0,0.0
+0.0,Stout/Porter,Flanders old brown,0,0.0
+0.0,Stout/Porter,Fruitbeer,0,0.0
+0.0,Stout/Porter,Hoppy,1,0.02564102564102564
+0.0,Stout/Porter,Kriek,0,0.0
+0.0,Stout/Porter,Lambic,0,0.0
+0.0,Stout/Porter,Low/No alcohol,0,0.0
+0.0,Stout/Porter,Pils/Lager,0,0.0
+0.0,Stout/Porter,Saison,1,0.02564102564102564
+0.0,Stout/Porter,Scotch,3,0.07692307692307693
+0.0,Stout/Porter,Stout/Porter,14,0.358974358974359
+0.0,Stout/Porter,Strong ale,2,0.05128205128205128
+0.0,Stout/Porter,Tripel,0,0.0
+0.0,Stout/Porter,West Flanders ale,0,0.0
+0.0,Stout/Porter,Wheat,0,0.0
+0.0,Strong ale,Amber,2,0.037037037037037035
+0.0,Strong ale,Blond,0,0.0
+0.0,Strong ale,Brett/cofermented,0,0.0
+0.0,Strong ale,Brown,8,0.14814814814814814
+0.0,Strong ale,Brut,0,0.0
+0.0,Strong ale,Christmas,7,0.12962962962962962
+0.0,Strong ale,Dubbel,3,0.05555555555555555
+0.0,Strong ale,Faro,0,0.0
+0.0,Strong ale,Flanders old brown,0,0.0
+0.0,Strong ale,Fruitbeer,0,0.0
+0.0,Strong ale,Hoppy,3,0.05555555555555555
+0.0,Strong ale,Kriek,0,0.0
+0.0,Strong ale,Lambic,0,0.0
+0.0,Strong ale,Low/No alcohol,0,0.0
+0.0,Strong ale,Pils/Lager,0,0.0
+0.0,Strong ale,Saison,0,0.0
+0.0,Strong ale,Scotch,1,0.018518518518518517
+0.0,Strong ale,Stout/Porter,1,0.018518518518518517
+0.0,Strong ale,Strong ale,18,0.3333333333333333
+0.0,Strong ale,Tripel,11,0.2037037037037037
+0.0,Strong ale,West Flanders ale,0,0.0
+0.0,Strong ale,Wheat,0,0.0
+0.0,Tripel,Amber,4,0.047619047619047616
+0.0,Tripel,Blond,14,0.16666666666666666
+0.0,Tripel,Brett/cofermented,1,0.011904761904761904
+0.0,Tripel,Brown,3,0.03571428571428571
+0.0,Tripel,Brut,2,0.023809523809523808
+0.0,Tripel,Christmas,1,0.011904761904761904
+0.0,Tripel,Dubbel,0,0.0
+0.0,Tripel,Faro,0,0.0
+0.0,Tripel,Flanders old brown,0,0.0
+0.0,Tripel,Fruitbeer,0,0.0
+0.0,Tripel,Hoppy,6,0.07142857142857142
+0.0,Tripel,Kriek,0,0.0
+0.0,Tripel,Lambic,0,0.0
+0.0,Tripel,Low/No alcohol,0,0.0
+0.0,Tripel,Pils/Lager,0,0.0
+0.0,Tripel,Saison,4,0.047619047619047616
+0.0,Tripel,Scotch,4,0.047619047619047616
+0.0,Tripel,Stout/Porter,1,0.011904761904761904
+0.0,Tripel,Strong ale,2,0.023809523809523808
+0.0,Tripel,Tripel,38,0.4523809523809524
+0.0,Tripel,West Flanders ale,0,0.0
+0.0,Tripel,Wheat,4,0.047619047619047616
+0.0,West Flanders ale,Amber,0,0.0
+0.0,West Flanders ale,Blond,0,0.0
+0.0,West Flanders ale,Brett/cofermented,0,0.0
+0.0,West Flanders ale,Brown,0,0.0
+0.0,West Flanders ale,Brut,0,0.0
+0.0,West Flanders ale,Christmas,0,0.0
+0.0,West Flanders ale,Dubbel,0,0.0
+0.0,West Flanders ale,Faro,2,0.09523809523809523
+0.0,West Flanders ale,Flanders old brown,4,0.19047619047619047
+0.0,West Flanders ale,Fruitbeer,0,0.0
+0.0,West Flanders ale,Hoppy,0,0.0
+0.0,West Flanders ale,Kriek,0,0.0
+0.0,West Flanders ale,Lambic,3,0.14285714285714285
+0.0,West Flanders ale,Low/No alcohol,0,0.0
+0.0,West Flanders ale,Pils/Lager,0,0.0
+0.0,West Flanders ale,Saison,0,0.0
+0.0,West Flanders ale,Scotch,0,0.0
+0.0,West Flanders ale,Stout/Porter,0,0.0
+0.0,West Flanders ale,Strong ale,0,0.0
+0.0,West Flanders ale,Tripel,0,0.0
+0.0,West Flanders ale,West Flanders ale,12,0.5714285714285714
+0.0,West Flanders ale,Wheat,0,0.0
+0.0,Wheat,Amber,1,0.027777777777777776
+0.0,Wheat,Blond,7,0.19444444444444445
+0.0,Wheat,Brett/cofermented,0,0.0
+0.0,Wheat,Brown,0,0.0
+0.0,Wheat,Brut,0,0.0
+0.0,Wheat,Christmas,0,0.0
+0.0,Wheat,Dubbel,0,0.0
+0.0,Wheat,Faro,0,0.0
+0.0,Wheat,Flanders old brown,0,0.0
+0.0,Wheat,Fruitbeer,0,0.0
+0.0,Wheat,Hoppy,0,0.0
+0.0,Wheat,Kriek,0,0.0
+0.0,Wheat,Lambic,0,0.0
+0.0,Wheat,Low/No alcohol,0,0.0
+0.0,Wheat,Pils/Lager,0,0.0
+0.0,Wheat,Saison,2,0.05555555555555555
+0.0,Wheat,Scotch,0,0.0
+0.0,Wheat,Stout/Porter,0,0.0
+0.0,Wheat,Strong ale,0,0.0
+0.0,Wheat,Tripel,2,0.05555555555555555
+0.0,Wheat,West Flanders ale,0,0.0
+0.0,Wheat,Wheat,24,0.6666666666666666
+0.3,Amber,Amber,7,0.19444444444444445
+0.3,Amber,Blond,5,0.1388888888888889
+0.3,Amber,Brett/cofermented,0,0.0
+0.3,Amber,Brown,3,0.08333333333333333
+0.3,Amber,Brut,0,0.0
+0.3,Amber,Christmas,4,0.1111111111111111
+0.3,Amber,Dubbel,0,0.0
+0.3,Amber,Faro,0,0.0
+0.3,Amber,Flanders old brown,0,0.0
+0.3,Amber,Fruitbeer,0,0.0
+0.3,Amber,Hoppy,3,0.08333333333333333
+0.3,Amber,Kriek,0,0.0
+0.3,Amber,Lambic,0,0.0
+0.3,Amber,Low/No alcohol,0,0.0
+0.3,Amber,Pils/Lager,1,0.027777777777777776
+0.3,Amber,Saison,2,0.05555555555555555
+0.3,Amber,Scotch,4,0.1111111111111111
+0.3,Amber,Stout/Porter,0,0.0
+0.3,Amber,Strong ale,0,0.0
+0.3,Amber,Tripel,7,0.19444444444444445
+0.3,Amber,West Flanders ale,0,0.0
+0.3,Amber,Wheat,0,0.0
+0.3,Blond,Amber,2,0.021505376344086023
+0.3,Blond,Blond,43,0.46236559139784944
+0.3,Blond,Brett/cofermented,4,0.043010752688172046
+0.3,Blond,Brown,3,0.03225806451612903
+0.3,Blond,Brut,3,0.03225806451612903
+0.3,Blond,Christmas,1,0.010752688172043012
+0.3,Blond,Dubbel,0,0.0
+0.3,Blond,Faro,1,0.010752688172043012
+0.3,Blond,Flanders old brown,0,0.0
+0.3,Blond,Fruitbeer,0,0.0
+0.3,Blond,Hoppy,4,0.043010752688172046
+0.3,Blond,Kriek,0,0.0
+0.3,Blond,Lambic,0,0.0
+0.3,Blond,Low/No alcohol,0,0.0
+0.3,Blond,Pils/Lager,6,0.06451612903225806
+0.3,Blond,Saison,6,0.06451612903225806
+0.3,Blond,Scotch,8,0.08602150537634409
+0.3,Blond,Stout/Porter,0,0.0
+0.3,Blond,Strong ale,0,0.0
+0.3,Blond,Tripel,9,0.0967741935483871
+0.3,Blond,West Flanders ale,0,0.0
+0.3,Blond,Wheat,3,0.03225806451612903
+0.3,Brett/cofermented,Amber,0,0.0
+0.3,Brett/cofermented,Blond,1,0.05555555555555555
+0.3,Brett/cofermented,Brett/cofermented,2,0.1111111111111111
+0.3,Brett/cofermented,Brown,0,0.0
+0.3,Brett/cofermented,Brut,3,0.16666666666666666
+0.3,Brett/cofermented,Christmas,0,0.0
+0.3,Brett/cofermented,Dubbel,0,0.0
+0.3,Brett/cofermented,Faro,0,0.0
+0.3,Brett/cofermented,Flanders old brown,0,0.0
+0.3,Brett/cofermented,Fruitbeer,0,0.0
+0.3,Brett/cofermented,Hoppy,3,0.16666666666666666
+0.3,Brett/cofermented,Kriek,0,0.0
+0.3,Brett/cofermented,Lambic,0,0.0
+0.3,Brett/cofermented,Low/No alcohol,0,0.0
+0.3,Brett/cofermented,Pils/Lager,0,0.0
+0.3,Brett/cofermented,Saison,5,0.2777777777777778
+0.3,Brett/cofermented,Scotch,0,0.0
+0.3,Brett/cofermented,Stout/Porter,2,0.1111111111111111
+0.3,Brett/cofermented,Strong ale,2,0.1111111111111111
+0.3,Brett/cofermented,Tripel,0,0.0
+0.3,Brett/cofermented,West Flanders ale,0,0.0
+0.3,Brett/cofermented,Wheat,0,0.0
+0.3,Brown,Amber,4,0.1111111111111111
+0.3,Brown,Blond,2,0.05555555555555555
+0.3,Brown,Brett/cofermented,0,0.0
+0.3,Brown,Brown,4,0.1111111111111111
+0.3,Brown,Brut,0,0.0
+0.3,Brown,Christmas,1,0.027777777777777776
+0.3,Brown,Dubbel,9,0.25
+0.3,Brown,Faro,0,0.0
+0.3,Brown,Flanders old brown,2,0.05555555555555555
+0.3,Brown,Fruitbeer,0,0.0
+0.3,Brown,Hoppy,1,0.027777777777777776
+0.3,Brown,Kriek,0,0.0
+0.3,Brown,Lambic,0,0.0
+0.3,Brown,Low/No alcohol,0,0.0
+0.3,Brown,Pils/Lager,1,0.027777777777777776
+0.3,Brown,Saison,1,0.027777777777777776
+0.3,Brown,Scotch,2,0.05555555555555555
+0.3,Brown,Stout/Porter,3,0.08333333333333333
+0.3,Brown,Strong ale,3,0.08333333333333333
+0.3,Brown,Tripel,3,0.08333333333333333
+0.3,Brown,West Flanders ale,0,0.0
+0.3,Brown,Wheat,0,0.0
+0.3,Brut,Amber,0,0.0
+0.3,Brut,Blond,0,0.0
+0.3,Brut,Brett/cofermented,0,0.0
+0.3,Brut,Brown,3,0.25
+0.3,Brut,Brut,1,0.08333333333333333
+0.3,Brut,Christmas,0,0.0
+0.3,Brut,Dubbel,0,0.0
+0.3,Brut,Faro,0,0.0
+0.3,Brut,Flanders old brown,0,0.0
+0.3,Brut,Fruitbeer,0,0.0
+0.3,Brut,Hoppy,0,0.0
+0.3,Brut,Kriek,0,0.0
+0.3,Brut,Lambic,0,0.0
+0.3,Brut,Low/No alcohol,0,0.0
+0.3,Brut,Pils/Lager,0,0.0
+0.3,Brut,Saison,0,0.0
+0.3,Brut,Scotch,2,0.16666666666666666
+0.3,Brut,Stout/Porter,0,0.0
+0.3,Brut,Strong ale,2,0.16666666666666666
+0.3,Brut,Tripel,3,0.25
+0.3,Brut,West Flanders ale,1,0.08333333333333333
+0.3,Brut,Wheat,0,0.0
+0.3,Christmas,Amber,3,0.1111111111111111
+0.3,Christmas,Blond,1,0.037037037037037035
+0.3,Christmas,Brett/cofermented,0,0.0
+0.3,Christmas,Brown,3,0.1111111111111111
+0.3,Christmas,Brut,0,0.0
+0.3,Christmas,Christmas,5,0.18518518518518517
+0.3,Christmas,Dubbel,2,0.07407407407407407
+0.3,Christmas,Faro,0,0.0
+0.3,Christmas,Flanders old brown,0,0.0
+0.3,Christmas,Fruitbeer,0,0.0
+0.3,Christmas,Hoppy,0,0.0
+0.3,Christmas,Kriek,0,0.0
+0.3,Christmas,Lambic,0,0.0
+0.3,Christmas,Low/No alcohol,0,0.0
+0.3,Christmas,Pils/Lager,0,0.0
+0.3,Christmas,Saison,0,0.0
+0.3,Christmas,Scotch,2,0.07407407407407407
+0.3,Christmas,Stout/Porter,1,0.037037037037037035
+0.3,Christmas,Strong ale,7,0.25925925925925924
+0.3,Christmas,Tripel,3,0.1111111111111111
+0.3,Christmas,West Flanders ale,0,0.0
+0.3,Christmas,Wheat,0,0.0
+0.3,Dubbel,Amber,6,0.2
+0.3,Dubbel,Blond,0,0.0
+0.3,Dubbel,Brett/cofermented,1,0.03333333333333333
+0.3,Dubbel,Brown,6,0.2
+0.3,Dubbel,Brut,0,0.0
+0.3,Dubbel,Christmas,1,0.03333333333333333
+0.3,Dubbel,Dubbel,12,0.4
+0.3,Dubbel,Faro,0,0.0
+0.3,Dubbel,Flanders old brown,0,0.0
+0.3,Dubbel,Fruitbeer,0,0.0
+0.3,Dubbel,Hoppy,0,0.0
+0.3,Dubbel,Kriek,0,0.0
+0.3,Dubbel,Lambic,0,0.0
+0.3,Dubbel,Low/No alcohol,0,0.0
+0.3,Dubbel,Pils/Lager,0,0.0
+0.3,Dubbel,Saison,0,0.0
+0.3,Dubbel,Scotch,2,0.06666666666666667
+0.3,Dubbel,Stout/Porter,1,0.03333333333333333
+0.3,Dubbel,Strong ale,1,0.03333333333333333
+0.3,Dubbel,Tripel,0,0.0
+0.3,Dubbel,West Flanders ale,0,0.0
+0.3,Dubbel,Wheat,0,0.0
+0.3,Faro,Amber,0,0.0
+0.3,Faro,Blond,0,0.0
+0.3,Faro,Brett/cofermented,0,0.0
+0.3,Faro,Brown,0,0.0
+0.3,Faro,Brut,0,0.0
+0.3,Faro,Christmas,0,0.0
+0.3,Faro,Dubbel,0,0.0
+0.3,Faro,Faro,1,0.1111111111111111
+0.3,Faro,Flanders old brown,1,0.1111111111111111
+0.3,Faro,Fruitbeer,2,0.2222222222222222
+0.3,Faro,Hoppy,0,0.0
+0.3,Faro,Kriek,0,0.0
+0.3,Faro,Lambic,4,0.4444444444444444
+0.3,Faro,Low/No alcohol,0,0.0
+0.3,Faro,Pils/Lager,0,0.0
+0.3,Faro,Saison,0,0.0
+0.3,Faro,Scotch,0,0.0
+0.3,Faro,Stout/Porter,0,0.0
+0.3,Faro,Strong ale,0,0.0
+0.3,Faro,Tripel,0,0.0
+0.3,Faro,West Flanders ale,1,0.1111111111111111
+0.3,Faro,Wheat,0,0.0
+0.3,Flanders old brown,Amber,0,0.0
+0.3,Flanders old brown,Blond,0,0.0
+0.3,Flanders old brown,Brett/cofermented,0,0.0
+0.3,Flanders old brown,Brown,0,0.0
+0.3,Flanders old brown,Brut,0,0.0
+0.3,Flanders old brown,Christmas,0,0.0
+0.3,Flanders old brown,Dubbel,0,0.0
+0.3,Flanders old brown,Faro,2,0.13333333333333333
+0.3,Flanders old brown,Flanders old brown,6,0.4
+0.3,Flanders old brown,Fruitbeer,0,0.0
+0.3,Flanders old brown,Hoppy,0,0.0
+0.3,Flanders old brown,Kriek,0,0.0
+0.3,Flanders old brown,Lambic,0,0.0
+0.3,Flanders old brown,Low/No alcohol,0,0.0
+0.3,Flanders old brown,Pils/Lager,0,0.0
+0.3,Flanders old brown,Saison,0,0.0
+0.3,Flanders old brown,Scotch,0,0.0
+0.3,Flanders old brown,Stout/Porter,0,0.0
+0.3,Flanders old brown,Strong ale,0,0.0
+0.3,Flanders old brown,Tripel,0,0.0
+0.3,Flanders old brown,West Flanders ale,7,0.4666666666666667
+0.3,Flanders old brown,Wheat,0,0.0
+0.3,Fruitbeer,Amber,0,0.0
+0.3,Fruitbeer,Blond,0,0.0
+0.3,Fruitbeer,Brett/cofermented,0,0.0
+0.3,Fruitbeer,Brown,0,0.0
+0.3,Fruitbeer,Brut,0,0.0
+0.3,Fruitbeer,Christmas,0,0.0
+0.3,Fruitbeer,Dubbel,0,0.0
+0.3,Fruitbeer,Faro,0,0.0
+0.3,Fruitbeer,Flanders old brown,0,0.0
+0.3,Fruitbeer,Fruitbeer,20,0.8333333333333334
+0.3,Fruitbeer,Hoppy,0,0.0
+0.3,Fruitbeer,Kriek,2,0.08333333333333333
+0.3,Fruitbeer,Lambic,2,0.08333333333333333
+0.3,Fruitbeer,Low/No alcohol,0,0.0
+0.3,Fruitbeer,Pils/Lager,0,0.0
+0.3,Fruitbeer,Saison,0,0.0
+0.3,Fruitbeer,Scotch,0,0.0
+0.3,Fruitbeer,Stout/Porter,0,0.0
+0.3,Fruitbeer,Strong ale,0,0.0
+0.3,Fruitbeer,Tripel,0,0.0
+0.3,Fruitbeer,West Flanders ale,0,0.0
+0.3,Fruitbeer,Wheat,0,0.0
+0.3,Hoppy,Amber,0,0.0
+0.3,Hoppy,Blond,1,0.0196078431372549
+0.3,Hoppy,Brett/cofermented,3,0.058823529411764705
+0.3,Hoppy,Brown,1,0.0196078431372549
+0.3,Hoppy,Brut,0,0.0
+0.3,Hoppy,Christmas,1,0.0196078431372549
+0.3,Hoppy,Dubbel,1,0.0196078431372549
+0.3,Hoppy,Faro,0,0.0
+0.3,Hoppy,Flanders old brown,0,0.0
+0.3,Hoppy,Fruitbeer,0,0.0
+0.3,Hoppy,Hoppy,23,0.45098039215686275
+0.3,Hoppy,Kriek,0,0.0
+0.3,Hoppy,Lambic,0,0.0
+0.3,Hoppy,Low/No alcohol,0,0.0
+0.3,Hoppy,Pils/Lager,0,0.0
+0.3,Hoppy,Saison,9,0.17647058823529413
+0.3,Hoppy,Scotch,3,0.058823529411764705
+0.3,Hoppy,Stout/Porter,2,0.0392156862745098
+0.3,Hoppy,Strong ale,0,0.0
+0.3,Hoppy,Tripel,7,0.13725490196078433
+0.3,Hoppy,West Flanders ale,0,0.0
+0.3,Hoppy,Wheat,0,0.0
+0.3,Kriek,Amber,0,0.0
+0.3,Kriek,Blond,0,0.0
+0.3,Kriek,Brett/cofermented,0,0.0
+0.3,Kriek,Brown,0,0.0
+0.3,Kriek,Brut,0,0.0
+0.3,Kriek,Christmas,0,0.0
+0.3,Kriek,Dubbel,0,0.0
+0.3,Kriek,Faro,0,0.0
+0.3,Kriek,Flanders old brown,3,0.1
+0.3,Kriek,Fruitbeer,0,0.0
+0.3,Kriek,Hoppy,0,0.0
+0.3,Kriek,Kriek,22,0.7333333333333333
+0.3,Kriek,Lambic,4,0.13333333333333333
+0.3,Kriek,Low/No alcohol,0,0.0
+0.3,Kriek,Pils/Lager,0,0.0
+0.3,Kriek,Saison,0,0.0
+0.3,Kriek,Scotch,0,0.0
+0.3,Kriek,Stout/Porter,0,0.0
+0.3,Kriek,Strong ale,0,0.0
+0.3,Kriek,Tripel,0,0.0
+0.3,Kriek,West Flanders ale,1,0.03333333333333333
+0.3,Kriek,Wheat,0,0.0
+0.3,Lambic,Amber,0,0.0
+0.3,Lambic,Blond,0,0.0
+0.3,Lambic,Brett/cofermented,0,0.0
+0.3,Lambic,Brown,0,0.0
+0.3,Lambic,Brut,0,0.0
+0.3,Lambic,Christmas,0,0.0
+0.3,Lambic,Dubbel,0,0.0
+0.3,Lambic,Faro,0,0.0
+0.3,Lambic,Flanders old brown,2,0.06060606060606061
+0.3,Lambic,Fruitbeer,3,0.09090909090909091
+0.3,Lambic,Hoppy,0,0.0
+0.3,Lambic,Kriek,0,0.0
+0.3,Lambic,Lambic,24,0.7272727272727273
+0.3,Lambic,Low/No alcohol,0,0.0
+0.3,Lambic,Pils/Lager,0,0.0
+0.3,Lambic,Saison,0,0.0
+0.3,Lambic,Scotch,0,0.0
+0.3,Lambic,Stout/Porter,0,0.0
+0.3,Lambic,Strong ale,0,0.0
+0.3,Lambic,Tripel,0,0.0
+0.3,Lambic,West Flanders ale,4,0.12121212121212122
+0.3,Lambic,Wheat,0,0.0
+0.3,Low/No alcohol,Amber,0,0.0
+0.3,Low/No alcohol,Blond,0,0.0
+0.3,Low/No alcohol,Brett/cofermented,0,0.0
+0.3,Low/No alcohol,Brown,0,0.0
+0.3,Low/No alcohol,Brut,0,0.0
+0.3,Low/No alcohol,Christmas,0,0.0
+0.3,Low/No alcohol,Dubbel,0,0.0
+0.3,Low/No alcohol,Faro,0,0.0
+0.3,Low/No alcohol,Flanders old brown,0,0.0
+0.3,Low/No alcohol,Fruitbeer,0,0.0
+0.3,Low/No alcohol,Hoppy,0,0.0
+0.3,Low/No alcohol,Kriek,0,0.0
+0.3,Low/No alcohol,Lambic,0,0.0
+0.3,Low/No alcohol,Low/No alcohol,19,0.7916666666666666
+0.3,Low/No alcohol,Pils/Lager,5,0.20833333333333334
+0.3,Low/No alcohol,Saison,0,0.0
+0.3,Low/No alcohol,Scotch,0,0.0
+0.3,Low/No alcohol,Stout/Porter,0,0.0
+0.3,Low/No alcohol,Strong ale,0,0.0
+0.3,Low/No alcohol,Tripel,0,0.0
+0.3,Low/No alcohol,West Flanders ale,0,0.0
+0.3,Low/No alcohol,Wheat,0,0.0
+0.3,Pils/Lager,Amber,0,0.0
+0.3,Pils/Lager,Blond,0,0.0
+0.3,Pils/Lager,Brett/cofermented,0,0.0
+0.3,Pils/Lager,Brown,0,0.0
+0.3,Pils/Lager,Brut,0,0.0
+0.3,Pils/Lager,Christmas,0,0.0
+0.3,Pils/Lager,Dubbel,0,0.0
+0.3,Pils/Lager,Faro,0,0.0
+0.3,Pils/Lager,Flanders old brown,0,0.0
+0.3,Pils/Lager,Fruitbeer,0,0.0
+0.3,Pils/Lager,Hoppy,0,0.0
+0.3,Pils/Lager,Kriek,0,0.0
+0.3,Pils/Lager,Lambic,0,0.0
+0.3,Pils/Lager,Low/No alcohol,0,0.0
+0.3,Pils/Lager,Pils/Lager,30,0.9090909090909091
+0.3,Pils/Lager,Saison,2,0.06060606060606061
+0.3,Pils/Lager,Scotch,0,0.0
+0.3,Pils/Lager,Stout/Porter,0,0.0
+0.3,Pils/Lager,Strong ale,0,0.0
+0.3,Pils/Lager,Tripel,1,0.030303030303030304
+0.3,Pils/Lager,West Flanders ale,0,0.0
+0.3,Pils/Lager,Wheat,0,0.0
+0.3,Saison,Amber,2,0.06666666666666667
+0.3,Saison,Blond,2,0.06666666666666667
+0.3,Saison,Brett/cofermented,1,0.03333333333333333
+0.3,Saison,Brown,0,0.0
+0.3,Saison,Brut,0,0.0
+0.3,Saison,Christmas,0,0.0
+0.3,Saison,Dubbel,0,0.0
+0.3,Saison,Faro,0,0.0
+0.3,Saison,Flanders old brown,0,0.0
+0.3,Saison,Fruitbeer,0,0.0
+0.3,Saison,Hoppy,9,0.3
+0.3,Saison,Kriek,0,0.0
+0.3,Saison,Lambic,0,0.0
+0.3,Saison,Low/No alcohol,0,0.0
+0.3,Saison,Pils/Lager,0,0.0
+0.3,Saison,Saison,16,0.5333333333333333
+0.3,Saison,Scotch,0,0.0
+0.3,Saison,Stout/Porter,0,0.0
+0.3,Saison,Strong ale,0,0.0
+0.3,Saison,Tripel,0,0.0
+0.3,Saison,West Flanders ale,0,0.0
+0.3,Saison,Wheat,0,0.0
+0.3,Scotch,Amber,2,0.13333333333333333
+0.3,Scotch,Blond,0,0.0
+0.3,Scotch,Brett/cofermented,0,0.0
+0.3,Scotch,Brown,0,0.0
+0.3,Scotch,Brut,0,0.0
+0.3,Scotch,Christmas,0,0.0
+0.3,Scotch,Dubbel,1,0.06666666666666667
+0.3,Scotch,Faro,0,0.0
+0.3,Scotch,Flanders old brown,0,0.0
+0.3,Scotch,Fruitbeer,0,0.0
+0.3,Scotch,Hoppy,0,0.0
+0.3,Scotch,Kriek,0,0.0
+0.3,Scotch,Lambic,0,0.0
+0.3,Scotch,Low/No alcohol,0,0.0
+0.3,Scotch,Pils/Lager,0,0.0
+0.3,Scotch,Saison,0,0.0
+0.3,Scotch,Scotch,10,0.6666666666666666
+0.3,Scotch,Stout/Porter,0,0.0
+0.3,Scotch,Strong ale,2,0.13333333333333333
+0.3,Scotch,Tripel,0,0.0
+0.3,Scotch,West Flanders ale,0,0.0
+0.3,Scotch,Wheat,0,0.0
+0.3,Stout/Porter,Amber,1,0.02564102564102564
+0.3,Stout/Porter,Blond,0,0.0
+0.3,Stout/Porter,Brett/cofermented,0,0.0
+0.3,Stout/Porter,Brown,5,0.1282051282051282
+0.3,Stout/Porter,Brut,1,0.02564102564102564
+0.3,Stout/Porter,Christmas,2,0.05128205128205128
+0.3,Stout/Porter,Dubbel,9,0.23076923076923078
+0.3,Stout/Porter,Faro,0,0.0
+0.3,Stout/Porter,Flanders old brown,0,0.0
+0.3,Stout/Porter,Fruitbeer,0,0.0
+0.3,Stout/Porter,Hoppy,2,0.05128205128205128
+0.3,Stout/Porter,Kriek,0,0.0
+0.3,Stout/Porter,Lambic,0,0.0
+0.3,Stout/Porter,Low/No alcohol,0,0.0
+0.3,Stout/Porter,Pils/Lager,0,0.0
+0.3,Stout/Porter,Saison,0,0.0
+0.3,Stout/Porter,Scotch,4,0.10256410256410256
+0.3,Stout/Porter,Stout/Porter,12,0.3076923076923077
+0.3,Stout/Porter,Strong ale,3,0.07692307692307693
+0.3,Stout/Porter,Tripel,0,0.0
+0.3,Stout/Porter,West Flanders ale,0,0.0
+0.3,Stout/Porter,Wheat,0,0.0
+0.3,Strong ale,Amber,2,0.037037037037037035
+0.3,Strong ale,Blond,0,0.0
+0.3,Strong ale,Brett/cofermented,0,0.0
+0.3,Strong ale,Brown,8,0.14814814814814814
+0.3,Strong ale,Brut,0,0.0
+0.3,Strong ale,Christmas,8,0.14814814814814814
+0.3,Strong ale,Dubbel,2,0.037037037037037035
+0.3,Strong ale,Faro,0,0.0
+0.3,Strong ale,Flanders old brown,0,0.0
+0.3,Strong ale,Fruitbeer,0,0.0
+0.3,Strong ale,Hoppy,3,0.05555555555555555
+0.3,Strong ale,Kriek,0,0.0
+0.3,Strong ale,Lambic,0,0.0
+0.3,Strong ale,Low/No alcohol,0,0.0
+0.3,Strong ale,Pils/Lager,0,0.0
+0.3,Strong ale,Saison,0,0.0
+0.3,Strong ale,Scotch,2,0.037037037037037035
+0.3,Strong ale,Stout/Porter,1,0.018518518518518517
+0.3,Strong ale,Strong ale,17,0.3148148148148148
+0.3,Strong ale,Tripel,11,0.2037037037037037
+0.3,Strong ale,West Flanders ale,0,0.0
+0.3,Strong ale,Wheat,0,0.0
+0.3,Tripel,Amber,4,0.047619047619047616
+0.3,Tripel,Blond,13,0.15476190476190477
+0.3,Tripel,Brett/cofermented,1,0.011904761904761904
+0.3,Tripel,Brown,3,0.03571428571428571
+0.3,Tripel,Brut,3,0.03571428571428571
+0.3,Tripel,Christmas,1,0.011904761904761904
+0.3,Tripel,Dubbel,0,0.0
+0.3,Tripel,Faro,0,0.0
+0.3,Tripel,Flanders old brown,0,0.0
+0.3,Tripel,Fruitbeer,0,0.0
+0.3,Tripel,Hoppy,6,0.07142857142857142
+0.3,Tripel,Kriek,0,0.0
+0.3,Tripel,Lambic,0,0.0
+0.3,Tripel,Low/No alcohol,0,0.0
+0.3,Tripel,Pils/Lager,0,0.0
+0.3,Tripel,Saison,4,0.047619047619047616
+0.3,Tripel,Scotch,4,0.047619047619047616
+0.3,Tripel,Stout/Porter,1,0.011904761904761904
+0.3,Tripel,Strong ale,2,0.023809523809523808
+0.3,Tripel,Tripel,39,0.4642857142857143
+0.3,Tripel,West Flanders ale,0,0.0
+0.3,Tripel,Wheat,3,0.03571428571428571
+0.3,West Flanders ale,Amber,1,0.047619047619047616
+0.3,West Flanders ale,Blond,0,0.0
+0.3,West Flanders ale,Brett/cofermented,0,0.0
+0.3,West Flanders ale,Brown,0,0.0
+0.3,West Flanders ale,Brut,0,0.0
+0.3,West Flanders ale,Christmas,0,0.0
+0.3,West Flanders ale,Dubbel,0,0.0
+0.3,West Flanders ale,Faro,2,0.09523809523809523
+0.3,West Flanders ale,Flanders old brown,4,0.19047619047619047
+0.3,West Flanders ale,Fruitbeer,0,0.0
+0.3,West Flanders ale,Hoppy,0,0.0
+0.3,West Flanders ale,Kriek,0,0.0
+0.3,West Flanders ale,Lambic,1,0.047619047619047616
+0.3,West Flanders ale,Low/No alcohol,0,0.0
+0.3,West Flanders ale,Pils/Lager,0,0.0
+0.3,West Flanders ale,Saison,0,0.0
+0.3,West Flanders ale,Scotch,0,0.0
+0.3,West Flanders ale,Stout/Porter,0,0.0
+0.3,West Flanders ale,Strong ale,0,0.0
+0.3,West Flanders ale,Tripel,0,0.0
+0.3,West Flanders ale,West Flanders ale,13,0.6190476190476191
+0.3,West Flanders ale,Wheat,0,0.0
+0.3,Wheat,Amber,1,0.027777777777777776
+0.3,Wheat,Blond,8,0.2222222222222222
+0.3,Wheat,Brett/cofermented,0,0.0
+0.3,Wheat,Brown,0,0.0
+0.3,Wheat,Brut,0,0.0
+0.3,Wheat,Christmas,0,0.0
+0.3,Wheat,Dubbel,0,0.0
+0.3,Wheat,Faro,0,0.0
+0.3,Wheat,Flanders old brown,0,0.0
+0.3,Wheat,Fruitbeer,0,0.0
+0.3,Wheat,Hoppy,0,0.0
+0.3,Wheat,Kriek,0,0.0
+0.3,Wheat,Lambic,0,0.0
+0.3,Wheat,Low/No alcohol,0,0.0
+0.3,Wheat,Pils/Lager,0,0.0
+0.3,Wheat,Saison,2,0.05555555555555555
+0.3,Wheat,Scotch,0,0.0
+0.3,Wheat,Stout/Porter,0,0.0
+0.3,Wheat,Strong ale,0,0.0
+0.3,Wheat,Tripel,2,0.05555555555555555
+0.3,Wheat,West Flanders ale,0,0.0
+0.3,Wheat,Wheat,23,0.6388888888888888
+0.5,Amber,Amber,9,0.25
+0.5,Amber,Blond,4,0.1111111111111111
+0.5,Amber,Brett/cofermented,0,0.0
+0.5,Amber,Brown,2,0.05555555555555555
+0.5,Amber,Brut,0,0.0
+0.5,Amber,Christmas,5,0.1388888888888889
+0.5,Amber,Dubbel,4,0.1111111111111111
+0.5,Amber,Faro,0,0.0
+0.5,Amber,Flanders old brown,0,0.0
+0.5,Amber,Fruitbeer,0,0.0
+0.5,Amber,Hoppy,1,0.027777777777777776
+0.5,Amber,Kriek,0,0.0
+0.5,Amber,Lambic,0,0.0
+0.5,Amber,Low/No alcohol,0,0.0
+0.5,Amber,Pils/Lager,1,0.027777777777777776
+0.5,Amber,Saison,1,0.027777777777777776
+0.5,Amber,Scotch,4,0.1111111111111111
+0.5,Amber,Stout/Porter,0,0.0
+0.5,Amber,Strong ale,0,0.0
+0.5,Amber,Tripel,5,0.1388888888888889
+0.5,Amber,West Flanders ale,0,0.0
+0.5,Amber,Wheat,0,0.0
+0.5,Blond,Amber,1,0.010752688172043012
+0.5,Blond,Blond,45,0.4838709677419355
+0.5,Blond,Brett/cofermented,4,0.043010752688172046
+0.5,Blond,Brown,3,0.03225806451612903
+0.5,Blond,Brut,3,0.03225806451612903
+0.5,Blond,Christmas,2,0.021505376344086023
+0.5,Blond,Dubbel,0,0.0
+0.5,Blond,Faro,0,0.0
+0.5,Blond,Flanders old brown,0,0.0
+0.5,Blond,Fruitbeer,0,0.0
+0.5,Blond,Hoppy,1,0.010752688172043012
+0.5,Blond,Kriek,0,0.0
+0.5,Blond,Lambic,0,0.0
+0.5,Blond,Low/No alcohol,0,0.0
+0.5,Blond,Pils/Lager,5,0.053763440860215055
+0.5,Blond,Saison,8,0.08602150537634409
+0.5,Blond,Scotch,8,0.08602150537634409
+0.5,Blond,Stout/Porter,0,0.0
+0.5,Blond,Strong ale,0,0.0
+0.5,Blond,Tripel,10,0.10752688172043011
+0.5,Blond,West Flanders ale,0,0.0
+0.5,Blond,Wheat,3,0.03225806451612903
+0.5,Brett/cofermented,Amber,0,0.0
+0.5,Brett/cofermented,Blond,2,0.1111111111111111
+0.5,Brett/cofermented,Brett/cofermented,2,0.1111111111111111
+0.5,Brett/cofermented,Brown,0,0.0
+0.5,Brett/cofermented,Brut,2,0.1111111111111111
+0.5,Brett/cofermented,Christmas,0,0.0
+0.5,Brett/cofermented,Dubbel,0,0.0
+0.5,Brett/cofermented,Faro,0,0.0
+0.5,Brett/cofermented,Flanders old brown,0,0.0
+0.5,Brett/cofermented,Fruitbeer,0,0.0
+0.5,Brett/cofermented,Hoppy,5,0.2777777777777778
+0.5,Brett/cofermented,Kriek,0,0.0
+0.5,Brett/cofermented,Lambic,0,0.0
+0.5,Brett/cofermented,Low/No alcohol,0,0.0
+0.5,Brett/cofermented,Pils/Lager,0,0.0
+0.5,Brett/cofermented,Saison,2,0.1111111111111111
+0.5,Brett/cofermented,Scotch,0,0.0
+0.5,Brett/cofermented,Stout/Porter,3,0.16666666666666666
+0.5,Brett/cofermented,Strong ale,2,0.1111111111111111
+0.5,Brett/cofermented,Tripel,0,0.0
+0.5,Brett/cofermented,West Flanders ale,0,0.0
+0.5,Brett/cofermented,Wheat,0,0.0
+0.5,Brown,Amber,4,0.1111111111111111
+0.5,Brown,Blond,5,0.1388888888888889
+0.5,Brown,Brett/cofermented,0,0.0
+0.5,Brown,Brown,2,0.05555555555555555
+0.5,Brown,Brut,0,0.0
+0.5,Brown,Christmas,1,0.027777777777777776
+0.5,Brown,Dubbel,8,0.2222222222222222
+0.5,Brown,Faro,0,0.0
+0.5,Brown,Flanders old brown,2,0.05555555555555555
+0.5,Brown,Fruitbeer,0,0.0
+0.5,Brown,Hoppy,0,0.0
+0.5,Brown,Kriek,0,0.0
+0.5,Brown,Lambic,0,0.0
+0.5,Brown,Low/No alcohol,0,0.0
+0.5,Brown,Pils/Lager,1,0.027777777777777776
+0.5,Brown,Saison,1,0.027777777777777776
+0.5,Brown,Scotch,2,0.05555555555555555
+0.5,Brown,Stout/Porter,3,0.08333333333333333
+0.5,Brown,Strong ale,4,0.1111111111111111
+0.5,Brown,Tripel,3,0.08333333333333333
+0.5,Brown,West Flanders ale,0,0.0
+0.5,Brown,Wheat,0,0.0
+0.5,Brut,Amber,0,0.0
+0.5,Brut,Blond,0,0.0
+0.5,Brut,Brett/cofermented,0,0.0
+0.5,Brut,Brown,2,0.16666666666666666
+0.5,Brut,Brut,1,0.08333333333333333
+0.5,Brut,Christmas,0,0.0
+0.5,Brut,Dubbel,0,0.0
+0.5,Brut,Faro,0,0.0
+0.5,Brut,Flanders old brown,0,0.0
+0.5,Brut,Fruitbeer,0,0.0
+0.5,Brut,Hoppy,0,0.0
+0.5,Brut,Kriek,0,0.0
+0.5,Brut,Lambic,0,0.0
+0.5,Brut,Low/No alcohol,0,0.0
+0.5,Brut,Pils/Lager,0,0.0
+0.5,Brut,Saison,0,0.0
+0.5,Brut,Scotch,2,0.16666666666666666
+0.5,Brut,Stout/Porter,0,0.0
+0.5,Brut,Strong ale,1,0.08333333333333333
+0.5,Brut,Tripel,4,0.3333333333333333
+0.5,Brut,West Flanders ale,2,0.16666666666666666
+0.5,Brut,Wheat,0,0.0
+0.5,Christmas,Amber,1,0.037037037037037035
+0.5,Christmas,Blond,2,0.07407407407407407
+0.5,Christmas,Brett/cofermented,0,0.0
+0.5,Christmas,Brown,2,0.07407407407407407
+0.5,Christmas,Brut,0,0.0
+0.5,Christmas,Christmas,6,0.2222222222222222
+0.5,Christmas,Dubbel,2,0.07407407407407407
+0.5,Christmas,Faro,0,0.0
+0.5,Christmas,Flanders old brown,0,0.0
+0.5,Christmas,Fruitbeer,0,0.0
+0.5,Christmas,Hoppy,0,0.0
+0.5,Christmas,Kriek,0,0.0
+0.5,Christmas,Lambic,0,0.0
+0.5,Christmas,Low/No alcohol,0,0.0
+0.5,Christmas,Pils/Lager,0,0.0
+0.5,Christmas,Saison,0,0.0
+0.5,Christmas,Scotch,2,0.07407407407407407
+0.5,Christmas,Stout/Porter,2,0.07407407407407407
+0.5,Christmas,Strong ale,7,0.25925925925925924
+0.5,Christmas,Tripel,3,0.1111111111111111
+0.5,Christmas,West Flanders ale,0,0.0
+0.5,Christmas,Wheat,0,0.0
+0.5,Dubbel,Amber,6,0.2
+0.5,Dubbel,Blond,0,0.0
+0.5,Dubbel,Brett/cofermented,0,0.0
+0.5,Dubbel,Brown,6,0.2
+0.5,Dubbel,Brut,0,0.0
+0.5,Dubbel,Christmas,1,0.03333333333333333
+0.5,Dubbel,Dubbel,12,0.4
+0.5,Dubbel,Faro,0,0.0
+0.5,Dubbel,Flanders old brown,0,0.0
+0.5,Dubbel,Fruitbeer,0,0.0
+0.5,Dubbel,Hoppy,0,0.0
+0.5,Dubbel,Kriek,0,0.0
+0.5,Dubbel,Lambic,0,0.0
+0.5,Dubbel,Low/No alcohol,0,0.0
+0.5,Dubbel,Pils/Lager,0,0.0
+0.5,Dubbel,Saison,0,0.0
+0.5,Dubbel,Scotch,1,0.03333333333333333
+0.5,Dubbel,Stout/Porter,1,0.03333333333333333
+0.5,Dubbel,Strong ale,3,0.1
+0.5,Dubbel,Tripel,0,0.0
+0.5,Dubbel,West Flanders ale,0,0.0
+0.5,Dubbel,Wheat,0,0.0
+0.5,Faro,Amber,0,0.0
+0.5,Faro,Blond,0,0.0
+0.5,Faro,Brett/cofermented,0,0.0
+0.5,Faro,Brown,0,0.0
+0.5,Faro,Brut,0,0.0
+0.5,Faro,Christmas,0,0.0
+0.5,Faro,Dubbel,0,0.0
+0.5,Faro,Faro,2,0.2222222222222222
+0.5,Faro,Flanders old brown,2,0.2222222222222222
+0.5,Faro,Fruitbeer,2,0.2222222222222222
+0.5,Faro,Hoppy,0,0.0
+0.5,Faro,Kriek,0,0.0
+0.5,Faro,Lambic,2,0.2222222222222222
+0.5,Faro,Low/No alcohol,0,0.0
+0.5,Faro,Pils/Lager,0,0.0
+0.5,Faro,Saison,0,0.0
+0.5,Faro,Scotch,0,0.0
+0.5,Faro,Stout/Porter,0,0.0
+0.5,Faro,Strong ale,0,0.0
+0.5,Faro,Tripel,0,0.0
+0.5,Faro,West Flanders ale,1,0.1111111111111111
+0.5,Faro,Wheat,0,0.0
+0.5,Flanders old brown,Amber,0,0.0
+0.5,Flanders old brown,Blond,0,0.0
+0.5,Flanders old brown,Brett/cofermented,0,0.0
+0.5,Flanders old brown,Brown,0,0.0
+0.5,Flanders old brown,Brut,0,0.0
+0.5,Flanders old brown,Christmas,0,0.0
+0.5,Flanders old brown,Dubbel,0,0.0
+0.5,Flanders old brown,Faro,3,0.2
+0.5,Flanders old brown,Flanders old brown,6,0.4
+0.5,Flanders old brown,Fruitbeer,0,0.0
+0.5,Flanders old brown,Hoppy,0,0.0
+0.5,Flanders old brown,Kriek,0,0.0
+0.5,Flanders old brown,Lambic,0,0.0
+0.5,Flanders old brown,Low/No alcohol,0,0.0
+0.5,Flanders old brown,Pils/Lager,0,0.0
+0.5,Flanders old brown,Saison,0,0.0
+0.5,Flanders old brown,Scotch,0,0.0
+0.5,Flanders old brown,Stout/Porter,0,0.0
+0.5,Flanders old brown,Strong ale,0,0.0
+0.5,Flanders old brown,Tripel,0,0.0
+0.5,Flanders old brown,West Flanders ale,6,0.4
+0.5,Flanders old brown,Wheat,0,0.0
+0.5,Fruitbeer,Amber,0,0.0
+0.5,Fruitbeer,Blond,0,0.0
+0.5,Fruitbeer,Brett/cofermented,0,0.0
+0.5,Fruitbeer,Brown,0,0.0
+0.5,Fruitbeer,Brut,0,0.0
+0.5,Fruitbeer,Christmas,0,0.0
+0.5,Fruitbeer,Dubbel,0,0.0
+0.5,Fruitbeer,Faro,0,0.0
+0.5,Fruitbeer,Flanders old brown,0,0.0
+0.5,Fruitbeer,Fruitbeer,20,0.8333333333333334
+0.5,Fruitbeer,Hoppy,0,0.0
+0.5,Fruitbeer,Kriek,2,0.08333333333333333
+0.5,Fruitbeer,Lambic,2,0.08333333333333333
+0.5,Fruitbeer,Low/No alcohol,0,0.0
+0.5,Fruitbeer,Pils/Lager,0,0.0
+0.5,Fruitbeer,Saison,0,0.0
+0.5,Fruitbeer,Scotch,0,0.0
+0.5,Fruitbeer,Stout/Porter,0,0.0
+0.5,Fruitbeer,Strong ale,0,0.0
+0.5,Fruitbeer,Tripel,0,0.0
+0.5,Fruitbeer,West Flanders ale,0,0.0
+0.5,Fruitbeer,Wheat,0,0.0
+0.5,Hoppy,Amber,0,0.0
+0.5,Hoppy,Blond,1,0.0196078431372549
+0.5,Hoppy,Brett/cofermented,3,0.058823529411764705
+0.5,Hoppy,Brown,2,0.0392156862745098
+0.5,Hoppy,Brut,0,0.0
+0.5,Hoppy,Christmas,0,0.0
+0.5,Hoppy,Dubbel,0,0.0
+0.5,Hoppy,Faro,0,0.0
+0.5,Hoppy,Flanders old brown,0,0.0
+0.5,Hoppy,Fruitbeer,0,0.0
+0.5,Hoppy,Hoppy,22,0.43137254901960786
+0.5,Hoppy,Kriek,0,0.0
+0.5,Hoppy,Lambic,0,0.0
+0.5,Hoppy,Low/No alcohol,0,0.0
+0.5,Hoppy,Pils/Lager,0,0.0
+0.5,Hoppy,Saison,12,0.23529411764705882
+0.5,Hoppy,Scotch,3,0.058823529411764705
+0.5,Hoppy,Stout/Porter,2,0.0392156862745098
+0.5,Hoppy,Strong ale,0,0.0
+0.5,Hoppy,Tripel,6,0.11764705882352941
+0.5,Hoppy,West Flanders ale,0,0.0
+0.5,Hoppy,Wheat,0,0.0
+0.5,Kriek,Amber,0,0.0
+0.5,Kriek,Blond,0,0.0
+0.5,Kriek,Brett/cofermented,0,0.0
+0.5,Kriek,Brown,0,0.0
+0.5,Kriek,Brut,0,0.0
+0.5,Kriek,Christmas,0,0.0
+0.5,Kriek,Dubbel,0,0.0
+0.5,Kriek,Faro,0,0.0
+0.5,Kriek,Flanders old brown,2,0.06666666666666667
+0.5,Kriek,Fruitbeer,0,0.0
+0.5,Kriek,Hoppy,0,0.0
+0.5,Kriek,Kriek,21,0.7
+0.5,Kriek,Lambic,6,0.2
+0.5,Kriek,Low/No alcohol,0,0.0
+0.5,Kriek,Pils/Lager,0,0.0
+0.5,Kriek,Saison,0,0.0
+0.5,Kriek,Scotch,0,0.0
+0.5,Kriek,Stout/Porter,0,0.0
+0.5,Kriek,Strong ale,0,0.0
+0.5,Kriek,Tripel,0,0.0
+0.5,Kriek,West Flanders ale,1,0.03333333333333333
+0.5,Kriek,Wheat,0,0.0
+0.5,Lambic,Amber,0,0.0
+0.5,Lambic,Blond,0,0.0
+0.5,Lambic,Brett/cofermented,0,0.0
+0.5,Lambic,Brown,0,0.0
+0.5,Lambic,Brut,0,0.0
+0.5,Lambic,Christmas,0,0.0
+0.5,Lambic,Dubbel,0,0.0
+0.5,Lambic,Faro,1,0.030303030303030304
+0.5,Lambic,Flanders old brown,5,0.15151515151515152
+0.5,Lambic,Fruitbeer,3,0.09090909090909091
+0.5,Lambic,Hoppy,0,0.0
+0.5,Lambic,Kriek,0,0.0
+0.5,Lambic,Lambic,22,0.6666666666666666
+0.5,Lambic,Low/No alcohol,0,0.0
+0.5,Lambic,Pils/Lager,0,0.0
+0.5,Lambic,Saison,0,0.0
+0.5,Lambic,Scotch,0,0.0
+0.5,Lambic,Stout/Porter,0,0.0
+0.5,Lambic,Strong ale,0,0.0
+0.5,Lambic,Tripel,0,0.0
+0.5,Lambic,West Flanders ale,2,0.06060606060606061
+0.5,Lambic,Wheat,0,0.0
+0.5,Low/No alcohol,Amber,0,0.0
+0.5,Low/No alcohol,Blond,0,0.0
+0.5,Low/No alcohol,Brett/cofermented,0,0.0
+0.5,Low/No alcohol,Brown,0,0.0
+0.5,Low/No alcohol,Brut,0,0.0
+0.5,Low/No alcohol,Christmas,0,0.0
+0.5,Low/No alcohol,Dubbel,0,0.0
+0.5,Low/No alcohol,Faro,0,0.0
+0.5,Low/No alcohol,Flanders old brown,0,0.0
+0.5,Low/No alcohol,Fruitbeer,0,0.0
+0.5,Low/No alcohol,Hoppy,0,0.0
+0.5,Low/No alcohol,Kriek,0,0.0
+0.5,Low/No alcohol,Lambic,0,0.0
+0.5,Low/No alcohol,Low/No alcohol,19,0.7916666666666666
+0.5,Low/No alcohol,Pils/Lager,5,0.20833333333333334
+0.5,Low/No alcohol,Saison,0,0.0
+0.5,Low/No alcohol,Scotch,0,0.0
+0.5,Low/No alcohol,Stout/Porter,0,0.0
+0.5,Low/No alcohol,Strong ale,0,0.0
+0.5,Low/No alcohol,Tripel,0,0.0
+0.5,Low/No alcohol,West Flanders ale,0,0.0
+0.5,Low/No alcohol,Wheat,0,0.0
+0.5,Pils/Lager,Amber,1,0.030303030303030304
+0.5,Pils/Lager,Blond,0,0.0
+0.5,Pils/Lager,Brett/cofermented,0,0.0
+0.5,Pils/Lager,Brown,0,0.0
+0.5,Pils/Lager,Brut,0,0.0
+0.5,Pils/Lager,Christmas,0,0.0
+0.5,Pils/Lager,Dubbel,0,0.0
+0.5,Pils/Lager,Faro,0,0.0
+0.5,Pils/Lager,Flanders old brown,0,0.0
+0.5,Pils/Lager,Fruitbeer,0,0.0
+0.5,Pils/Lager,Hoppy,0,0.0
+0.5,Pils/Lager,Kriek,0,0.0
+0.5,Pils/Lager,Lambic,0,0.0
+0.5,Pils/Lager,Low/No alcohol,0,0.0
+0.5,Pils/Lager,Pils/Lager,30,0.9090909090909091
+0.5,Pils/Lager,Saison,1,0.030303030303030304
+0.5,Pils/Lager,Scotch,0,0.0
+0.5,Pils/Lager,Stout/Porter,0,0.0
+0.5,Pils/Lager,Strong ale,0,0.0
+0.5,Pils/Lager,Tripel,1,0.030303030303030304
+0.5,Pils/Lager,West Flanders ale,0,0.0
+0.5,Pils/Lager,Wheat,0,0.0
+0.5,Saison,Amber,2,0.06666666666666667
+0.5,Saison,Blond,3,0.1
+0.5,Saison,Brett/cofermented,1,0.03333333333333333
+0.5,Saison,Brown,0,0.0
+0.5,Saison,Brut,0,0.0
+0.5,Saison,Christmas,0,0.0
+0.5,Saison,Dubbel,1,0.03333333333333333
+0.5,Saison,Faro,0,0.0
+0.5,Saison,Flanders old brown,0,0.0
+0.5,Saison,Fruitbeer,0,0.0
+0.5,Saison,Hoppy,10,0.3333333333333333
+0.5,Saison,Kriek,0,0.0
+0.5,Saison,Lambic,0,0.0
+0.5,Saison,Low/No alcohol,0,0.0
+0.5,Saison,Pils/Lager,0,0.0
+0.5,Saison,Saison,13,0.43333333333333335
+0.5,Saison,Scotch,0,0.0
+0.5,Saison,Stout/Porter,0,0.0
+0.5,Saison,Strong ale,0,0.0
+0.5,Saison,Tripel,0,0.0
+0.5,Saison,West Flanders ale,0,0.0
+0.5,Saison,Wheat,0,0.0
+0.5,Scotch,Amber,2,0.13333333333333333
+0.5,Scotch,Blond,0,0.0
+0.5,Scotch,Brett/cofermented,0,0.0
+0.5,Scotch,Brown,0,0.0
+0.5,Scotch,Brut,0,0.0
+0.5,Scotch,Christmas,0,0.0
+0.5,Scotch,Dubbel,1,0.06666666666666667
+0.5,Scotch,Faro,0,0.0
+0.5,Scotch,Flanders old brown,0,0.0
+0.5,Scotch,Fruitbeer,0,0.0
+0.5,Scotch,Hoppy,0,0.0
+0.5,Scotch,Kriek,0,0.0
+0.5,Scotch,Lambic,0,0.0
+0.5,Scotch,Low/No alcohol,0,0.0
+0.5,Scotch,Pils/Lager,0,0.0
+0.5,Scotch,Saison,0,0.0
+0.5,Scotch,Scotch,10,0.6666666666666666
+0.5,Scotch,Stout/Porter,0,0.0
+0.5,Scotch,Strong ale,2,0.13333333333333333
+0.5,Scotch,Tripel,0,0.0
+0.5,Scotch,West Flanders ale,0,0.0
+0.5,Scotch,Wheat,0,0.0
+0.5,Stout/Porter,Amber,1,0.02564102564102564
+0.5,Stout/Porter,Blond,0,0.0
+0.5,Stout/Porter,Brett/cofermented,0,0.0
+0.5,Stout/Porter,Brown,4,0.10256410256410256
+0.5,Stout/Porter,Brut,1,0.02564102564102564
+0.5,Stout/Porter,Christmas,2,0.05128205128205128
+0.5,Stout/Porter,Dubbel,7,0.1794871794871795
+0.5,Stout/Porter,Faro,0,0.0
+0.5,Stout/Porter,Flanders old brown,0,0.0
+0.5,Stout/Porter,Fruitbeer,0,0.0
+0.5,Stout/Porter,Hoppy,2,0.05128205128205128
+0.5,Stout/Porter,Kriek,0,0.0
+0.5,Stout/Porter,Lambic,0,0.0
+0.5,Stout/Porter,Low/No alcohol,0,0.0
+0.5,Stout/Porter,Pils/Lager,0,0.0
+0.5,Stout/Porter,Saison,1,0.02564102564102564
+0.5,Stout/Porter,Scotch,5,0.1282051282051282
+0.5,Stout/Porter,Stout/Porter,12,0.3076923076923077
+0.5,Stout/Porter,Strong ale,4,0.10256410256410256
+0.5,Stout/Porter,Tripel,0,0.0
+0.5,Stout/Porter,West Flanders ale,0,0.0
+0.5,Stout/Porter,Wheat,0,0.0
+0.5,Strong ale,Amber,2,0.037037037037037035
+0.5,Strong ale,Blond,0,0.0
+0.5,Strong ale,Brett/cofermented,0,0.0
+0.5,Strong ale,Brown,10,0.18518518518518517
+0.5,Strong ale,Brut,0,0.0
+0.5,Strong ale,Christmas,6,0.1111111111111111
+0.5,Strong ale,Dubbel,1,0.018518518518518517
+0.5,Strong ale,Faro,0,0.0
+0.5,Strong ale,Flanders old brown,0,0.0
+0.5,Strong ale,Fruitbeer,0,0.0
+0.5,Strong ale,Hoppy,3,0.05555555555555555
+0.5,Strong ale,Kriek,0,0.0
+0.5,Strong ale,Lambic,0,0.0
+0.5,Strong ale,Low/No alcohol,0,0.0
+0.5,Strong ale,Pils/Lager,0,0.0
+0.5,Strong ale,Saison,0,0.0
+0.5,Strong ale,Scotch,2,0.037037037037037035
+0.5,Strong ale,Stout/Porter,0,0.0
+0.5,Strong ale,Strong ale,19,0.35185185185185186
+0.5,Strong ale,Tripel,11,0.2037037037037037
+0.5,Strong ale,West Flanders ale,0,0.0
+0.5,Strong ale,Wheat,0,0.0
+0.5,Tripel,Amber,5,0.05952380952380952
+0.5,Tripel,Blond,15,0.17857142857142858
+0.5,Tripel,Brett/cofermented,1,0.011904761904761904
+0.5,Tripel,Brown,1,0.011904761904761904
+0.5,Tripel,Brut,2,0.023809523809523808
+0.5,Tripel,Christmas,3,0.03571428571428571
+0.5,Tripel,Dubbel,0,0.0
+0.5,Tripel,Faro,0,0.0
+0.5,Tripel,Flanders old brown,0,0.0
+0.5,Tripel,Fruitbeer,0,0.0
+0.5,Tripel,Hoppy,6,0.07142857142857142
+0.5,Tripel,Kriek,0,0.0
+0.5,Tripel,Lambic,0,0.0
+0.5,Tripel,Low/No alcohol,0,0.0
+0.5,Tripel,Pils/Lager,0,0.0
+0.5,Tripel,Saison,3,0.03571428571428571
+0.5,Tripel,Scotch,4,0.047619047619047616
+0.5,Tripel,Stout/Porter,1,0.011904761904761904
+0.5,Tripel,Strong ale,5,0.05952380952380952
+0.5,Tripel,Tripel,37,0.44047619047619047
+0.5,Tripel,West Flanders ale,0,0.0
+0.5,Tripel,Wheat,1,0.011904761904761904
+0.5,West Flanders ale,Amber,0,0.0
+0.5,West Flanders ale,Blond,0,0.0
+0.5,West Flanders ale,Brett/cofermented,0,0.0
+0.5,West Flanders ale,Brown,0,0.0
+0.5,West Flanders ale,Brut,0,0.0
+0.5,West Flanders ale,Christmas,0,0.0
+0.5,West Flanders ale,Dubbel,0,0.0
+0.5,West Flanders ale,Faro,1,0.047619047619047616
+0.5,West Flanders ale,Flanders old brown,4,0.19047619047619047
+0.5,West Flanders ale,Fruitbeer,1,0.047619047619047616
+0.5,West Flanders ale,Hoppy,0,0.0
+0.5,West Flanders ale,Kriek,0,0.0
+0.5,West Flanders ale,Lambic,2,0.09523809523809523
+0.5,West Flanders ale,Low/No alcohol,0,0.0
+0.5,West Flanders ale,Pils/Lager,0,0.0
+0.5,West Flanders ale,Saison,0,0.0
+0.5,West Flanders ale,Scotch,0,0.0
+0.5,West Flanders ale,Stout/Porter,0,0.0
+0.5,West Flanders ale,Strong ale,0,0.0
+0.5,West Flanders ale,Tripel,0,0.0
+0.5,West Flanders ale,West Flanders ale,13,0.6190476190476191
+0.5,West Flanders ale,Wheat,0,0.0
+0.5,Wheat,Amber,0,0.0
+0.5,Wheat,Blond,10,0.2777777777777778
+0.5,Wheat,Brett/cofermented,0,0.0
+0.5,Wheat,Brown,0,0.0
+0.5,Wheat,Brut,0,0.0
+0.5,Wheat,Christmas,0,0.0
+0.5,Wheat,Dubbel,0,0.0
+0.5,Wheat,Faro,0,0.0
+0.5,Wheat,Flanders old brown,0,0.0
+0.5,Wheat,Fruitbeer,0,0.0
+0.5,Wheat,Hoppy,0,0.0
+0.5,Wheat,Kriek,0,0.0
+0.5,Wheat,Lambic,0,0.0
+0.5,Wheat,Low/No alcohol,0,0.0
+0.5,Wheat,Pils/Lager,0,0.0
+0.5,Wheat,Saison,1,0.027777777777777776
+0.5,Wheat,Scotch,0,0.0
+0.5,Wheat,Stout/Porter,0,0.0
+0.5,Wheat,Strong ale,0,0.0
+0.5,Wheat,Tripel,3,0.08333333333333333
+0.5,Wheat,West Flanders ale,0,0.0
+0.5,Wheat,Wheat,22,0.6111111111111112
+0.7,Amber,Amber,10,0.2777777777777778
+0.7,Amber,Blond,5,0.1388888888888889
+0.7,Amber,Brett/cofermented,0,0.0
+0.7,Amber,Brown,2,0.05555555555555555
+0.7,Amber,Brut,0,0.0
+0.7,Amber,Christmas,3,0.08333333333333333
+0.7,Amber,Dubbel,2,0.05555555555555555
+0.7,Amber,Faro,1,0.027777777777777776
+0.7,Amber,Flanders old brown,0,0.0
+0.7,Amber,Fruitbeer,0,0.0
+0.7,Amber,Hoppy,2,0.05555555555555555
+0.7,Amber,Kriek,0,0.0
+0.7,Amber,Lambic,0,0.0
+0.7,Amber,Low/No alcohol,0,0.0
+0.7,Amber,Pils/Lager,0,0.0
+0.7,Amber,Saison,1,0.027777777777777776
+0.7,Amber,Scotch,3,0.08333333333333333
+0.7,Amber,Stout/Porter,1,0.027777777777777776
+0.7,Amber,Strong ale,2,0.05555555555555555
+0.7,Amber,Tripel,4,0.1111111111111111
+0.7,Amber,West Flanders ale,0,0.0
+0.7,Amber,Wheat,0,0.0
+0.7,Blond,Amber,1,0.010752688172043012
+0.7,Blond,Blond,40,0.43010752688172044
+0.7,Blond,Brett/cofermented,1,0.010752688172043012
+0.7,Blond,Brown,4,0.043010752688172046
+0.7,Blond,Brut,3,0.03225806451612903
+0.7,Blond,Christmas,0,0.0
+0.7,Blond,Dubbel,2,0.021505376344086023
+0.7,Blond,Faro,1,0.010752688172043012
+0.7,Blond,Flanders old brown,0,0.0
+0.7,Blond,Fruitbeer,0,0.0
+0.7,Blond,Hoppy,6,0.06451612903225806
+0.7,Blond,Kriek,0,0.0
+0.7,Blond,Lambic,0,0.0
+0.7,Blond,Low/No alcohol,0,0.0
+0.7,Blond,Pils/Lager,8,0.08602150537634409
+0.7,Blond,Saison,8,0.08602150537634409
+0.7,Blond,Scotch,8,0.08602150537634409
+0.7,Blond,Stout/Porter,0,0.0
+0.7,Blond,Strong ale,0,0.0
+0.7,Blond,Tripel,8,0.08602150537634409
+0.7,Blond,West Flanders ale,0,0.0
+0.7,Blond,Wheat,3,0.03225806451612903
+0.7,Brett/cofermented,Amber,0,0.0
+0.7,Brett/cofermented,Blond,2,0.1111111111111111
+0.7,Brett/cofermented,Brett/cofermented,0,0.0
+0.7,Brett/cofermented,Brown,0,0.0
+0.7,Brett/cofermented,Brut,3,0.16666666666666666
+0.7,Brett/cofermented,Christmas,0,0.0
+0.7,Brett/cofermented,Dubbel,0,0.0
+0.7,Brett/cofermented,Faro,0,0.0
+0.7,Brett/cofermented,Flanders old brown,0,0.0
+0.7,Brett/cofermented,Fruitbeer,0,0.0
+0.7,Brett/cofermented,Hoppy,3,0.16666666666666666
+0.7,Brett/cofermented,Kriek,0,0.0
+0.7,Brett/cofermented,Lambic,0,0.0
+0.7,Brett/cofermented,Low/No alcohol,0,0.0
+0.7,Brett/cofermented,Pils/Lager,0,0.0
+0.7,Brett/cofermented,Saison,5,0.2777777777777778
+0.7,Brett/cofermented,Scotch,0,0.0
+0.7,Brett/cofermented,Stout/Porter,3,0.16666666666666666
+0.7,Brett/cofermented,Strong ale,2,0.1111111111111111
+0.7,Brett/cofermented,Tripel,0,0.0
+0.7,Brett/cofermented,West Flanders ale,0,0.0
+0.7,Brett/cofermented,Wheat,0,0.0
+0.7,Brown,Amber,4,0.1111111111111111
+0.7,Brown,Blond,3,0.08333333333333333
+0.7,Brown,Brett/cofermented,0,0.0
+0.7,Brown,Brown,4,0.1111111111111111
+0.7,Brown,Brut,0,0.0
+0.7,Brown,Christmas,5,0.1388888888888889
+0.7,Brown,Dubbel,8,0.2222222222222222
+0.7,Brown,Faro,0,0.0
+0.7,Brown,Flanders old brown,2,0.05555555555555555
+0.7,Brown,Fruitbeer,0,0.0
+0.7,Brown,Hoppy,0,0.0
+0.7,Brown,Kriek,0,0.0
+0.7,Brown,Lambic,0,0.0
+0.7,Brown,Low/No alcohol,0,0.0
+0.7,Brown,Pils/Lager,1,0.027777777777777776
+0.7,Brown,Saison,1,0.027777777777777776
+0.7,Brown,Scotch,1,0.027777777777777776
+0.7,Brown,Stout/Porter,2,0.05555555555555555
+0.7,Brown,Strong ale,3,0.08333333333333333
+0.7,Brown,Tripel,2,0.05555555555555555
+0.7,Brown,West Flanders ale,0,0.0
+0.7,Brown,Wheat,0,0.0
+0.7,Brut,Amber,0,0.0
+0.7,Brut,Blond,0,0.0
+0.7,Brut,Brett/cofermented,0,0.0
+0.7,Brut,Brown,1,0.08333333333333333
+0.7,Brut,Brut,0,0.0
+0.7,Brut,Christmas,0,0.0
+0.7,Brut,Dubbel,0,0.0
+0.7,Brut,Faro,0,0.0
+0.7,Brut,Flanders old brown,0,0.0
+0.7,Brut,Fruitbeer,0,0.0
+0.7,Brut,Hoppy,0,0.0
+0.7,Brut,Kriek,0,0.0
+0.7,Brut,Lambic,1,0.08333333333333333
+0.7,Brut,Low/No alcohol,0,0.0
+0.7,Brut,Pils/Lager,0,0.0
+0.7,Brut,Saison,0,0.0
+0.7,Brut,Scotch,2,0.16666666666666666
+0.7,Brut,Stout/Porter,0,0.0
+0.7,Brut,Strong ale,3,0.25
+0.7,Brut,Tripel,4,0.3333333333333333
+0.7,Brut,West Flanders ale,1,0.08333333333333333
+0.7,Brut,Wheat,0,0.0
+0.7,Christmas,Amber,1,0.037037037037037035
+0.7,Christmas,Blond,1,0.037037037037037035
+0.7,Christmas,Brett/cofermented,0,0.0
+0.7,Christmas,Brown,2,0.07407407407407407
+0.7,Christmas,Brut,0,0.0
+0.7,Christmas,Christmas,3,0.1111111111111111
+0.7,Christmas,Dubbel,2,0.07407407407407407
+0.7,Christmas,Faro,0,0.0
+0.7,Christmas,Flanders old brown,0,0.0
+0.7,Christmas,Fruitbeer,0,0.0
+0.7,Christmas,Hoppy,1,0.037037037037037035
+0.7,Christmas,Kriek,0,0.0
+0.7,Christmas,Lambic,0,0.0
+0.7,Christmas,Low/No alcohol,0,0.0
+0.7,Christmas,Pils/Lager,0,0.0
+0.7,Christmas,Saison,0,0.0
+0.7,Christmas,Scotch,2,0.07407407407407407
+0.7,Christmas,Stout/Porter,2,0.07407407407407407
+0.7,Christmas,Strong ale,8,0.2962962962962963
+0.7,Christmas,Tripel,5,0.18518518518518517
+0.7,Christmas,West Flanders ale,0,0.0
+0.7,Christmas,Wheat,0,0.0
+0.7,Dubbel,Amber,5,0.16666666666666666
+0.7,Dubbel,Blond,1,0.03333333333333333
+0.7,Dubbel,Brett/cofermented,1,0.03333333333333333
+0.7,Dubbel,Brown,2,0.06666666666666667
+0.7,Dubbel,Brut,0,0.0
+0.7,Dubbel,Christmas,1,0.03333333333333333
+0.7,Dubbel,Dubbel,10,0.3333333333333333
+0.7,Dubbel,Faro,0,0.0
+0.7,Dubbel,Flanders old brown,0,0.0
+0.7,Dubbel,Fruitbeer,0,0.0
+0.7,Dubbel,Hoppy,0,0.0
+0.7,Dubbel,Kriek,0,0.0
+0.7,Dubbel,Lambic,0,0.0
+0.7,Dubbel,Low/No alcohol,0,0.0
+0.7,Dubbel,Pils/Lager,0,0.0
+0.7,Dubbel,Saison,1,0.03333333333333333
+0.7,Dubbel,Scotch,1,0.03333333333333333
+0.7,Dubbel,Stout/Porter,4,0.13333333333333333
+0.7,Dubbel,Strong ale,2,0.06666666666666667
+0.7,Dubbel,Tripel,1,0.03333333333333333
+0.7,Dubbel,West Flanders ale,0,0.0
+0.7,Dubbel,Wheat,1,0.03333333333333333
+0.7,Faro,Amber,0,0.0
+0.7,Faro,Blond,0,0.0
+0.7,Faro,Brett/cofermented,0,0.0
+0.7,Faro,Brown,0,0.0
+0.7,Faro,Brut,0,0.0
+0.7,Faro,Christmas,0,0.0
+0.7,Faro,Dubbel,0,0.0
+0.7,Faro,Faro,2,0.2222222222222222
+0.7,Faro,Flanders old brown,1,0.1111111111111111
+0.7,Faro,Fruitbeer,1,0.1111111111111111
+0.7,Faro,Hoppy,0,0.0
+0.7,Faro,Kriek,0,0.0
+0.7,Faro,Lambic,4,0.4444444444444444
+0.7,Faro,Low/No alcohol,0,0.0
+0.7,Faro,Pils/Lager,0,0.0
+0.7,Faro,Saison,0,0.0
+0.7,Faro,Scotch,0,0.0
+0.7,Faro,Stout/Porter,0,0.0
+0.7,Faro,Strong ale,0,0.0
+0.7,Faro,Tripel,0,0.0
+0.7,Faro,West Flanders ale,1,0.1111111111111111
+0.7,Faro,Wheat,0,0.0
+0.7,Flanders old brown,Amber,1,0.06666666666666667
+0.7,Flanders old brown,Blond,0,0.0
+0.7,Flanders old brown,Brett/cofermented,0,0.0
+0.7,Flanders old brown,Brown,0,0.0
+0.7,Flanders old brown,Brut,0,0.0
+0.7,Flanders old brown,Christmas,0,0.0
+0.7,Flanders old brown,Dubbel,0,0.0
+0.7,Flanders old brown,Faro,3,0.2
+0.7,Flanders old brown,Flanders old brown,7,0.4666666666666667
+0.7,Flanders old brown,Fruitbeer,0,0.0
+0.7,Flanders old brown,Hoppy,0,0.0
+0.7,Flanders old brown,Kriek,0,0.0
+0.7,Flanders old brown,Lambic,1,0.06666666666666667
+0.7,Flanders old brown,Low/No alcohol,0,0.0
+0.7,Flanders old brown,Pils/Lager,0,0.0
+0.7,Flanders old brown,Saison,0,0.0
+0.7,Flanders old brown,Scotch,0,0.0
+0.7,Flanders old brown,Stout/Porter,0,0.0
+0.7,Flanders old brown,Strong ale,0,0.0
+0.7,Flanders old brown,Tripel,0,0.0
+0.7,Flanders old brown,West Flanders ale,3,0.2
+0.7,Flanders old brown,Wheat,0,0.0
+0.7,Fruitbeer,Amber,0,0.0
+0.7,Fruitbeer,Blond,0,0.0
+0.7,Fruitbeer,Brett/cofermented,0,0.0
+0.7,Fruitbeer,Brown,0,0.0
+0.7,Fruitbeer,Brut,0,0.0
+0.7,Fruitbeer,Christmas,0,0.0
+0.7,Fruitbeer,Dubbel,0,0.0
+0.7,Fruitbeer,Faro,0,0.0
+0.7,Fruitbeer,Flanders old brown,0,0.0
+0.7,Fruitbeer,Fruitbeer,20,0.8333333333333334
+0.7,Fruitbeer,Hoppy,0,0.0
+0.7,Fruitbeer,Kriek,0,0.0
+0.7,Fruitbeer,Lambic,4,0.16666666666666666
+0.7,Fruitbeer,Low/No alcohol,0,0.0
+0.7,Fruitbeer,Pils/Lager,0,0.0
+0.7,Fruitbeer,Saison,0,0.0
+0.7,Fruitbeer,Scotch,0,0.0
+0.7,Fruitbeer,Stout/Porter,0,0.0
+0.7,Fruitbeer,Strong ale,0,0.0
+0.7,Fruitbeer,Tripel,0,0.0
+0.7,Fruitbeer,West Flanders ale,0,0.0
+0.7,Fruitbeer,Wheat,0,0.0
+0.7,Hoppy,Amber,0,0.0
+0.7,Hoppy,Blond,1,0.0196078431372549
+0.7,Hoppy,Brett/cofermented,3,0.058823529411764705
+0.7,Hoppy,Brown,1,0.0196078431372549
+0.7,Hoppy,Brut,0,0.0
+0.7,Hoppy,Christmas,1,0.0196078431372549
+0.7,Hoppy,Dubbel,0,0.0
+0.7,Hoppy,Faro,0,0.0
+0.7,Hoppy,Flanders old brown,0,0.0
+0.7,Hoppy,Fruitbeer,0,0.0
+0.7,Hoppy,Hoppy,17,0.3333333333333333
+0.7,Hoppy,Kriek,0,0.0
+0.7,Hoppy,Lambic,0,0.0
+0.7,Hoppy,Low/No alcohol,0,0.0
+0.7,Hoppy,Pils/Lager,0,0.0
+0.7,Hoppy,Saison,16,0.3137254901960784
+0.7,Hoppy,Scotch,2,0.0392156862745098
+0.7,Hoppy,Stout/Porter,1,0.0196078431372549
+0.7,Hoppy,Strong ale,1,0.0196078431372549
+0.7,Hoppy,Tripel,8,0.1568627450980392
+0.7,Hoppy,West Flanders ale,0,0.0
+0.7,Hoppy,Wheat,0,0.0
+0.7,Kriek,Amber,0,0.0
+0.7,Kriek,Blond,0,0.0
+0.7,Kriek,Brett/cofermented,0,0.0
+0.7,Kriek,Brown,0,0.0
+0.7,Kriek,Brut,0,0.0
+0.7,Kriek,Christmas,0,0.0
+0.7,Kriek,Dubbel,0,0.0
+0.7,Kriek,Faro,2,0.06666666666666667
+0.7,Kriek,Flanders old brown,3,0.1
+0.7,Kriek,Fruitbeer,1,0.03333333333333333
+0.7,Kriek,Hoppy,0,0.0
+0.7,Kriek,Kriek,18,0.6
+0.7,Kriek,Lambic,4,0.13333333333333333
+0.7,Kriek,Low/No alcohol,0,0.0
+0.7,Kriek,Pils/Lager,0,0.0
+0.7,Kriek,Saison,0,0.0
+0.7,Kriek,Scotch,0,0.0
+0.7,Kriek,Stout/Porter,0,0.0
+0.7,Kriek,Strong ale,0,0.0
+0.7,Kriek,Tripel,0,0.0
+0.7,Kriek,West Flanders ale,2,0.06666666666666667
+0.7,Kriek,Wheat,0,0.0
+0.7,Lambic,Amber,0,0.0
+0.7,Lambic,Blond,0,0.0
+0.7,Lambic,Brett/cofermented,0,0.0
+0.7,Lambic,Brown,0,0.0
+0.7,Lambic,Brut,0,0.0
+0.7,Lambic,Christmas,0,0.0
+0.7,Lambic,Dubbel,0,0.0
+0.7,Lambic,Faro,0,0.0
+0.7,Lambic,Flanders old brown,4,0.12121212121212122
+0.7,Lambic,Fruitbeer,3,0.09090909090909091
+0.7,Lambic,Hoppy,0,0.0
+0.7,Lambic,Kriek,1,0.030303030303030304
+0.7,Lambic,Lambic,22,0.6666666666666666
+0.7,Lambic,Low/No alcohol,0,0.0
+0.7,Lambic,Pils/Lager,0,0.0
+0.7,Lambic,Saison,0,0.0
+0.7,Lambic,Scotch,0,0.0
+0.7,Lambic,Stout/Porter,0,0.0
+0.7,Lambic,Strong ale,0,0.0
+0.7,Lambic,Tripel,0,0.0
+0.7,Lambic,West Flanders ale,3,0.09090909090909091
+0.7,Lambic,Wheat,0,0.0
+0.7,Low/No alcohol,Amber,0,0.0
+0.7,Low/No alcohol,Blond,0,0.0
+0.7,Low/No alcohol,Brett/cofermented,0,0.0
+0.7,Low/No alcohol,Brown,0,0.0
+0.7,Low/No alcohol,Brut,0,0.0
+0.7,Low/No alcohol,Christmas,0,0.0
+0.7,Low/No alcohol,Dubbel,0,0.0
+0.7,Low/No alcohol,Faro,0,0.0
+0.7,Low/No alcohol,Flanders old brown,0,0.0
+0.7,Low/No alcohol,Fruitbeer,0,0.0
+0.7,Low/No alcohol,Hoppy,0,0.0
+0.7,Low/No alcohol,Kriek,0,0.0
+0.7,Low/No alcohol,Lambic,0,0.0
+0.7,Low/No alcohol,Low/No alcohol,19,0.7916666666666666
+0.7,Low/No alcohol,Pils/Lager,5,0.20833333333333334
+0.7,Low/No alcohol,Saison,0,0.0
+0.7,Low/No alcohol,Scotch,0,0.0
+0.7,Low/No alcohol,Stout/Porter,0,0.0
+0.7,Low/No alcohol,Strong ale,0,0.0
+0.7,Low/No alcohol,Tripel,0,0.0
+0.7,Low/No alcohol,West Flanders ale,0,0.0
+0.7,Low/No alcohol,Wheat,0,0.0
+0.7,Pils/Lager,Amber,3,0.09090909090909091
+0.7,Pils/Lager,Blond,3,0.09090909090909091
+0.7,Pils/Lager,Brett/cofermented,0,0.0
+0.7,Pils/Lager,Brown,0,0.0
+0.7,Pils/Lager,Brut,0,0.0
+0.7,Pils/Lager,Christmas,0,0.0
+0.7,Pils/Lager,Dubbel,0,0.0
+0.7,Pils/Lager,Faro,0,0.0
+0.7,Pils/Lager,Flanders old brown,0,0.0
+0.7,Pils/Lager,Fruitbeer,0,0.0
+0.7,Pils/Lager,Hoppy,0,0.0
+0.7,Pils/Lager,Kriek,0,0.0
+0.7,Pils/Lager,Lambic,0,0.0
+0.7,Pils/Lager,Low/No alcohol,1,0.030303030303030304
+0.7,Pils/Lager,Pils/Lager,24,0.7272727272727273
+0.7,Pils/Lager,Saison,1,0.030303030303030304
+0.7,Pils/Lager,Scotch,1,0.030303030303030304
+0.7,Pils/Lager,Stout/Porter,0,0.0
+0.7,Pils/Lager,Strong ale,0,0.0
+0.7,Pils/Lager,Tripel,0,0.0
+0.7,Pils/Lager,West Flanders ale,0,0.0
+0.7,Pils/Lager,Wheat,0,0.0
+0.7,Saison,Amber,1,0.03333333333333333
+0.7,Saison,Blond,4,0.13333333333333333
+0.7,Saison,Brett/cofermented,2,0.06666666666666667
+0.7,Saison,Brown,0,0.0
+0.7,Saison,Brut,0,0.0
+0.7,Saison,Christmas,0,0.0
+0.7,Saison,Dubbel,1,0.03333333333333333
+0.7,Saison,Faro,0,0.0
+0.7,Saison,Flanders old brown,0,0.0
+0.7,Saison,Fruitbeer,0,0.0
+0.7,Saison,Hoppy,9,0.3
+0.7,Saison,Kriek,0,0.0
+0.7,Saison,Lambic,0,0.0
+0.7,Saison,Low/No alcohol,0,0.0
+0.7,Saison,Pils/Lager,0,0.0
+0.7,Saison,Saison,13,0.43333333333333335
+0.7,Saison,Scotch,0,0.0
+0.7,Saison,Stout/Porter,0,0.0
+0.7,Saison,Strong ale,0,0.0
+0.7,Saison,Tripel,0,0.0
+0.7,Saison,West Flanders ale,0,0.0
+0.7,Saison,Wheat,0,0.0
+0.7,Scotch,Amber,1,0.06666666666666667
+0.7,Scotch,Blond,0,0.0
+0.7,Scotch,Brett/cofermented,0,0.0
+0.7,Scotch,Brown,0,0.0
+0.7,Scotch,Brut,0,0.0
+0.7,Scotch,Christmas,0,0.0
+0.7,Scotch,Dubbel,1,0.06666666666666667
+0.7,Scotch,Faro,0,0.0
+0.7,Scotch,Flanders old brown,0,0.0
+0.7,Scotch,Fruitbeer,0,0.0
+0.7,Scotch,Hoppy,0,0.0
+0.7,Scotch,Kriek,0,0.0
+0.7,Scotch,Lambic,0,0.0
+0.7,Scotch,Low/No alcohol,0,0.0
+0.7,Scotch,Pils/Lager,0,0.0
+0.7,Scotch,Saison,0,0.0
+0.7,Scotch,Scotch,11,0.7333333333333333
+0.7,Scotch,Stout/Porter,0,0.0
+0.7,Scotch,Strong ale,2,0.13333333333333333
+0.7,Scotch,Tripel,0,0.0
+0.7,Scotch,West Flanders ale,0,0.0
+0.7,Scotch,Wheat,0,0.0
+0.7,Stout/Porter,Amber,1,0.02564102564102564
+0.7,Stout/Porter,Blond,1,0.02564102564102564
+0.7,Stout/Porter,Brett/cofermented,0,0.0
+0.7,Stout/Porter,Brown,2,0.05128205128205128
+0.7,Stout/Porter,Brut,1,0.02564102564102564
+0.7,Stout/Porter,Christmas,2,0.05128205128205128
+0.7,Stout/Porter,Dubbel,7,0.1794871794871795
+0.7,Stout/Porter,Faro,0,0.0
+0.7,Stout/Porter,Flanders old brown,0,0.0
+0.7,Stout/Porter,Fruitbeer,0,0.0
+0.7,Stout/Porter,Hoppy,2,0.05128205128205128
+0.7,Stout/Porter,Kriek,0,0.0
+0.7,Stout/Porter,Lambic,0,0.0
+0.7,Stout/Porter,Low/No alcohol,0,0.0
+0.7,Stout/Porter,Pils/Lager,0,0.0
+0.7,Stout/Porter,Saison,1,0.02564102564102564
+0.7,Stout/Porter,Scotch,4,0.10256410256410256
+0.7,Stout/Porter,Stout/Porter,12,0.3076923076923077
+0.7,Stout/Porter,Strong ale,5,0.1282051282051282
+0.7,Stout/Porter,Tripel,1,0.02564102564102564
+0.7,Stout/Porter,West Flanders ale,0,0.0
+0.7,Stout/Porter,Wheat,0,0.0
+0.7,Strong ale,Amber,2,0.037037037037037035
+0.7,Strong ale,Blond,0,0.0
+0.7,Strong ale,Brett/cofermented,0,0.0
+0.7,Strong ale,Brown,10,0.18518518518518517
+0.7,Strong ale,Brut,0,0.0
+0.7,Strong ale,Christmas,5,0.09259259259259259
+0.7,Strong ale,Dubbel,1,0.018518518518518517
+0.7,Strong ale,Faro,0,0.0
+0.7,Strong ale,Flanders old brown,0,0.0
+0.7,Strong ale,Fruitbeer,0,0.0
+0.7,Strong ale,Hoppy,2,0.037037037037037035
+0.7,Strong ale,Kriek,0,0.0
+0.7,Strong ale,Lambic,0,0.0
+0.7,Strong ale,Low/No alcohol,0,0.0
+0.7,Strong ale,Pils/Lager,0,0.0
+0.7,Strong ale,Saison,1,0.018518518518518517
+0.7,Strong ale,Scotch,1,0.018518518518518517
+0.7,Strong ale,Stout/Porter,1,0.018518518518518517
+0.7,Strong ale,Strong ale,21,0.3888888888888889
+0.7,Strong ale,Tripel,10,0.18518518518518517
+0.7,Strong ale,West Flanders ale,0,0.0
+0.7,Strong ale,Wheat,0,0.0
+0.7,Tripel,Amber,8,0.09523809523809523
+0.7,Tripel,Blond,14,0.16666666666666666
+0.7,Tripel,Brett/cofermented,0,0.0
+0.7,Tripel,Brown,1,0.011904761904761904
+0.7,Tripel,Brut,4,0.047619047619047616
+0.7,Tripel,Christmas,2,0.023809523809523808
+0.7,Tripel,Dubbel,1,0.011904761904761904
+0.7,Tripel,Faro,0,0.0
+0.7,Tripel,Flanders old brown,0,0.0
+0.7,Tripel,Fruitbeer,0,0.0
+0.7,Tripel,Hoppy,5,0.05952380952380952
+0.7,Tripel,Kriek,0,0.0
+0.7,Tripel,Lambic,0,0.0
+0.7,Tripel,Low/No alcohol,0,0.0
+0.7,Tripel,Pils/Lager,0,0.0
+0.7,Tripel,Saison,5,0.05952380952380952
+0.7,Tripel,Scotch,4,0.047619047619047616
+0.7,Tripel,Stout/Porter,1,0.011904761904761904
+0.7,Tripel,Strong ale,6,0.07142857142857142
+0.7,Tripel,Tripel,29,0.34523809523809523
+0.7,Tripel,West Flanders ale,0,0.0
+0.7,Tripel,Wheat,4,0.047619047619047616
+0.7,West Flanders ale,Amber,0,0.0
+0.7,West Flanders ale,Blond,0,0.0
+0.7,West Flanders ale,Brett/cofermented,0,0.0
+0.7,West Flanders ale,Brown,0,0.0
+0.7,West Flanders ale,Brut,0,0.0
+0.7,West Flanders ale,Christmas,0,0.0
+0.7,West Flanders ale,Dubbel,0,0.0
+0.7,West Flanders ale,Faro,1,0.047619047619047616
+0.7,West Flanders ale,Flanders old brown,4,0.19047619047619047
+0.7,West Flanders ale,Fruitbeer,1,0.047619047619047616
+0.7,West Flanders ale,Hoppy,0,0.0
+0.7,West Flanders ale,Kriek,1,0.047619047619047616
+0.7,West Flanders ale,Lambic,2,0.09523809523809523
+0.7,West Flanders ale,Low/No alcohol,0,0.0
+0.7,West Flanders ale,Pils/Lager,0,0.0
+0.7,West Flanders ale,Saison,0,0.0
+0.7,West Flanders ale,Scotch,1,0.047619047619047616
+0.7,West Flanders ale,Stout/Porter,0,0.0
+0.7,West Flanders ale,Strong ale,1,0.047619047619047616
+0.7,West Flanders ale,Tripel,0,0.0
+0.7,West Flanders ale,West Flanders ale,9,0.42857142857142855
+0.7,West Flanders ale,Wheat,1,0.047619047619047616
+0.7,Wheat,Amber,0,0.0
+0.7,Wheat,Blond,9,0.25
+0.7,Wheat,Brett/cofermented,0,0.0
+0.7,Wheat,Brown,0,0.0
+0.7,Wheat,Brut,0,0.0
+0.7,Wheat,Christmas,0,0.0
+0.7,Wheat,Dubbel,0,0.0
+0.7,Wheat,Faro,0,0.0
+0.7,Wheat,Flanders old brown,0,0.0
+0.7,Wheat,Fruitbeer,0,0.0
+0.7,Wheat,Hoppy,1,0.027777777777777776
+0.7,Wheat,Kriek,0,0.0
+0.7,Wheat,Lambic,0,0.0
+0.7,Wheat,Low/No alcohol,0,0.0
+0.7,Wheat,Pils/Lager,0,0.0
+0.7,Wheat,Saison,2,0.05555555555555555
+0.7,Wheat,Scotch,0,0.0
+0.7,Wheat,Stout/Porter,0,0.0
+0.7,Wheat,Strong ale,0,0.0
+0.7,Wheat,Tripel,2,0.05555555555555555
+0.7,Wheat,West Flanders ale,0,0.0
+0.7,Wheat,Wheat,22,0.6111111111111112
