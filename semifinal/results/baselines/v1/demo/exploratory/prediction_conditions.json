@@ -1,0 +1,15 @@
+{
+  "models": {
+    "style": "graph/trees weighted by scenario rate",
+    "sensory": "graph/trees plus card projection",
+    "proxy": "paired panel-residual distribution shrunk toward prior"
+  },
+  "requested_mask_mechanism": "mcar",
+  "requested_added_missing_rate": 0.7,
+  "coverage_target": 0.9,
+  "exploratory_extension": true,
+  "risk_semantics": "any of five trained-panel product means >1 (research proxy)",
+  "validated_population": "held-out commercial beer products in the same cohort, not production batches",
+  "missing_columns": [],
+  "input_rows": 5
+}

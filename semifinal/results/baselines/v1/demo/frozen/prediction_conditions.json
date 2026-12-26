@@ -1,0 +1,15 @@
+{
+  "models": {
+    "style": "trees",
+    "sensory": "graph",
+    "proxy": "prior"
+  },
+  "requested_mask_mechanism": "mcar",
+  "requested_added_missing_rate": 0.0,
+  "coverage_target": 0.9,
+  "exploratory_extension": false,
+  "risk_semantics": "any of five trained-panel product means >1 (research proxy)",
+  "validated_population": "held-out commercial beer products in the same cohort, not production batches",
+  "missing_columns": [],
+  "input_rows": 5
+}
