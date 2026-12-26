@@ -1,0 +1,27 @@
+{
+  "independent_beers": 250,
+  "chemical_measurements": 225,
+  "sensory_outputs": 40,
+  "outer_folds": 12,
+  "mask_scenarios": 10,
+  "trial_rows": 200000,
+  "recomputed_main_summary_rows": 240,
+  "budget_mask_arrays": 144,
+  "budget_product_rows": 12000,
+  "recomputed_budget_summary_rows": 24,
+  "quadrature_7node_difference_nats": 5.4418871980321804e-05,
+  "regions_40d_projection_math": "PASS",
+  "replayed_trial_rows_exact": 16800,
+  "bundled_input_files": 19,
+  "official_local_source_matches": 10,
+  "frozen_manifest_files": {
+    "V1": 151,
+    "V2": 205,
+    "V3": 551
+  },
+  "figure_groups": 20,
+  "optimized_candidates": 16,
+  "verified_version_asset_links": 156,
+  "unsigned_review_adoption": "DRAFT_AND_STALE_REJECTED",
+  "automatic_scope": "research estimates and files, not independent new beer samples"
+}
