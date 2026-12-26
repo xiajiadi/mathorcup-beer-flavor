@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "如使用本项目，请同时引用原研究与对应版本的数据。"
+title: "Beer Flavor Lab · MathorCup 2026 大数据竞赛 A 赛道"
+authors:
+  - name: "MathorCup Team MCB2603302"
+version: "1.0.0"
+repository-code: "https://github.com/xiajiadi/mathorcup-beer-flavor"
+keywords:
+  - sensory science
+  - missing data
+  - machine learning
+  - beer
