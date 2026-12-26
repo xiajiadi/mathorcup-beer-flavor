@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron">
+  <diagram name="f01_framework">
+    <mxGraphModel page="1" pageWidth="920" pageHeight="520">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;dashed=1;dashPattern=6 4;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="12" y="20" width="888" height="79" />
+        </mxCell>
+        <mxCell id="3" value="数据核对" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontSize=22;fontStyle=1;align=left;spacing=0;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="25" y="7" width="96" height="24" />
+        </mxCell>
+        <mxCell id="4" value="统一酒款编号、核对测量尺度与缺失、恢复感官均分" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="47" width="783" height="33" />
+        </mxCell>
+        <mxCell id="5" value="" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;dashed=1;dashPattern=6 4;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="26" y="125" width="415" height="244" />
+        </mxCell>
+        <mxCell id="6" value="问题一　低醇风味瓶颈" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontSize=22;fontStyle=1;align=left;spacing=0;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="39" y="112" width="228" height="24" />
+        </mxCell>
+        <mxCell id="7" value="" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;dashed=1;dashPattern=6 4;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="470" y="125" width="415" height="244" />
+        </mxCell>
+        <mxCell id="8" value="问题二　缺测条件下的质量预警" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontSize=22;fontStyle=1;align=left;spacing=0;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="483" y="112" width="316" height="24" />
+        </mxCell>
+        <mxCell id="9" value="核验低醇与全醇参照" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="47" y="150" width="373" height="35" />
+        </mxCell>
+        <mxCell id="10" value="化学模块与感官尺度" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="47" y="203" width="373" height="35" />
+        </mxCell>
+        <mxCell id="11" value="拟合差分解与支持域" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="47" y="256" width="373" height="35" />
+        </mxCell>
+        <mxCell id="12" value="留风格反证与外部秩对照" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="47" y="309" width="373" height="35" />
+        </mxCell>
+        <mxCell id="13" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="9" target="10">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="14" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="10" target="11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="15" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="11" target="12">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="16" value="折内秩变换与化学恢复" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="491" y="150" width="373" height="35" />
+        </mxCell>
+        <mxCell id="17" value="风格、评分与代理风险" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="491" y="203" width="373" height="35" />
+        </mxCell>
+        <mxCell id="18" value="联合校准与缺测压力检验" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="491" y="256" width="373" height="35" />
+        </mxCell>
+        <mxCell id="19" value="有限预算下的自适应选测" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="491" y="309" width="373" height="35" />
+        </mxCell>
+        <mxCell id="20" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="16" target="17">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="21" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="17" target="18">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="22" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="18" target="19">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="23" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.28607918263090676;exitY=1;entryX=0.6487935656836461;entryY=0;" edge="1" parent="1" source="4" target="9">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="24" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.9731800766283525;exitY=1;entryX=0.900804289544236;entryY=0;" edge="1" parent="1" source="4" target="16">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="25" value="" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;dashed=1;dashPattern=6 4;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="12" y="398" width="888" height="78" />
+        </mxCell>
+        <mxCell id="26" value="证据汇总" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontSize=22;fontStyle=1;align=left;spacing=0;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="25" y="385" width="96" height="24" />
+        </mxCell>
+        <mxCell id="27" value="报告诊断范围、预测误差与覆盖，说明生产验证所需证据" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;whiteSpace=wrap;fillColor=#FFFFFF;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="423" width="783" height="34" />
+        </mxCell>
+        <mxCell id="28" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.215;entryY=0;" edge="1" parent="1" source="12" target="27">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="29" style="fontFamily=SimSun;fontColor=#000000;strokeColor=#111111;strokeWidth=1.5;rounded=0;html=0;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.783;entryY=0;" edge="1" parent="1" source="19" target="27">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
