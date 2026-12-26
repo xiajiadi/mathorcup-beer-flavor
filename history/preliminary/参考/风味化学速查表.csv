@@ -1,0 +1,262 @@
+﻿化合物英文名,列名_1csv,来源,单位,感知阈值,阈值中位数,是否异味,异味描述,陈化趋势,有校准浓度
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,其他/包装,,,,,,,
+3-methylbenzothiophene,,其他/包装,,,,,,,
+Benzyl benzoate,benzyl.benzoate,其他/包装,,,,,,,
+Butylated hydroxytoluene,butylated.hydroxytoluene,其他/包装,,,,,,,
+Caloric value,kcalperc,其他/包装,kcal%,,,,,,是
+Carbon dioxide,CO2.PSI.,其他/包装,PSI,,,,,,是
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,其他/包装,mg/L,,,,,,是
+E-2-nonenal,X.E..2.nonenal,其他/包装,mg/L,,,,,陈化升高,是
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,其他/包装,mg/L,0.027,0.027,,,陈化升高,是
+Ethyl 3-methylbutyrate,ethyl_isovalerate,其他/包装,mg/L,0.1,0.1,,,陈化升高,是
+Ethyl cinnamate,ethyl..E..cinnamate,其他/包装,,,,,,,
+Ethyl lactate,ethyl.lactate,其他/包装,,,,,,陈化升高,
+Ethyl nicotinate,ethyl.nicotinate,其他/包装,mg/L,6.0,6.0,,,陈化升高,是
+Furfuryl alcohol,X2.furanmethanol,其他/包装,,,,,,陈化升高,
+Iron,iron,其他/包装,mg/L,0.1,0.1,,,,是
+Isoborneol,isoborneol,其他/包装,,,,,,,
+Methionol,X3.methylthio.propanol,其他/包装,,,,,,陈化升高,
+Phenylacetaldehyde,phenylacetaldehyde,其他/包装,mg/L,,,,,陈化升高,是
+Propylene glycol,propylene.glycol,其他/包装,,,,,,,
+Protein,protein.g.L.,其他/包装,g/L,1.023933,0.846,,,,是
+Vanillin,vanillin,其他/包装,,,,,,,
+pH,pH,其他/包装,pH,,,,,,是
+"2,3-hexanedione",,内标（实验用，非啤酒成分）,,,,,,,
+2-heptanol,,内标（实验用，非啤酒成分）,,,,,,,
+3-methyl-2-butenal,X3.methyl.2.butenal,内标（实验用，非啤酒成分）,,,,,,,
+4-fluorobenzaldehyde,,内标（实验用，非啤酒成分）,,,,,,,
+Guaiacol,,内标（实验用，非啤酒成分）,,,,,,,
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,酒花,,,,,,,
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,酒花,,,,,,,
+14-hydroxy-Î±-humulene,X14.hydroxy.alpha.humulene,酒花,,,,,,,
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,酒花,,,,,,,
+2-nonanol,nonan.2.ol,酒花,,,,,,,
+2-undecanol,X2.undecanol,酒花,,,,,,,
+2-undecanone,X2.undecanone,酒花,A.U.,,,,,,
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,酒花,,,,,,,
+"4,8-Î±-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,酒花,,,,,,,
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,酒花,,,,,,,
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,酒花,,,,,,,
+Alpha-humulene,alpha.humulene,酒花,mg/L,0.625,0.625,,,,是
+Alpha-terpineol,X1.alpha.terpineol,酒花,mg/L,1.5,1.5,,,,是
+Benzyl alcohol,benzyl.alcohol,酒花,mg/L,,,,,,是
+Beta-phellandrene,beta.phellandrene,酒花,,,,,,,
+Cadalene,cadalene,酒花,,,,,,,
+Car-3-en-2-one,car.3.en.2.one,酒花,,,,,,,
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,酒花,,,,,,,
+Caryophyllene,E.caryophyllene,酒花,mg/L,0.28,0.23,,,,是
+Caryophyllene acetate,caryophyllene.acetate,酒花,,,,,,,
+Caryophyllene alcohol,caryophyllene.alcohol,酒花,,,,,,,
+Caryophyllene oxide,caryophyllene.oxide,酒花,,,,,,,
+Cis-3-hexenol,X3Z.hexenol,酒花,mg/L,,,,,,是
+Cis-dihydro-Î²-terpineol,cis.dihydro.beta.terpineol,酒花,,,,,,,
+Cis-linalool oxide,cis.linalool.oxide,酒花,,,,,,,
+Cis-Î²-terpineol,cis.beta.terpineol,酒花,,,,,,,
+Citronellol,citronellol,酒花,mg/L,0.0245,0.0245,,,,是
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,酒花,,,,,,,
+Dimethoxy-E-citral,dimethoxy..E..citral,酒花,,,,,,,
+"E,E-Î±-farnesene",,酒花,,,,,,,
+"E,Z-farnesal",X2E.6Z.farnesal,酒花,,,,,,,
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,酒花,,,,,,,
+E-nerolidol,E.nerolidol,酒花,,,,,,,
+E-Î±-ionone,X.E..alpha.ionone,酒花,,,,,,,
+E-Î²-damascenone,X.E..beta.damascenone,酒花,mg/L,,,,,陈化升高,是
+E-Î²-farnesene,X.E..beta.farnesene,酒花,,,,,,,
+E-Î²-ionone,X.E..beta.ionone,酒花,,,,,,,
+E-Î²-ocimene,X.E..beta.ocimene,酒花,mg/L,,,,,,是
+Epicubenol,X1.10.di.epi.cubenol,酒花,,,,,,,
+Ethyl linalool,ethyl..E..linalool,酒花,,,,,,,
+Eucalyptol,eucalyptol,酒花,,,,,,,
+Gamma-terpinene,,酒花,,,,,,,
+Geraniol,geraniol,酒花,mg/L,0.0315,0.023,,,陈化降低,是
+Germacrene D,germacrene.D,酒花,,,,,,,
+Humulene epoxide II,humulene.epoxide.II,酒花,,,,,,,
+Iso-alpha acids,bitterness,酒花,IBU,5.0,5.0,,,,是
+Kongol,selin.11.en.4.alpha.ol,酒花,,,,,,,
+Limonene,limonene,酒花,,,,,,,
+Linalool,linalool,酒花,mg/L,0.027285,0.0045,,,陈化降低,是
+Linalool acetate,,酒花,,,,,,,
+Linalool isovalerate,linalool.isovalerate,酒花,,,,,,,
+Meta-cymenene,meta.cymenene,酒花,,,,,,,
+Methyl chavicol,,酒花,,,,,,,
+Methyl geranate,methyl.geranate,酒花,,,,,,,
+Myrcene,,酒花,,,,,,陈化降低,
+Myrcenol,,酒花,,,,,,,
+Neo-allo-ocimene,neo.allo.ocimene,酒花,,,,,,,
+Nerol,nerol,酒花,,,,,,,
+Nerol oxide,nerol.oxide,酒花,,,,,,,
+Neryl formate,neryl.formate,酒花,,,,,,,
+Neryl isobutanoate,neryl.isobutanoate,酒花,,,,,,,
+Neryl isovalerate,neryl.isovalerate,酒花,,,,,,,
+Neryl propanoate,neryl.propanoate,酒花,,,,,,,
+Ocimenone,E.ocimenone,酒花,,,,,,,
+S-methyl 3-methylbutanethioate,,酒花,,,,,,,
+Tau-cadinol,tau.cadinol,酒花,,,,,,,
+Tau-muurolol,tau.muurolol,酒花,,,,,,,
+Terpenoid,,酒花,,,,,,,
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,酒花,,,,,,,
+Terpiryl acetate,delta.terpinyl.acetate,酒花,,,,,,,
+Tobacarol,dihydroisocaryophyllene.epoxide,酒花,,,,,,,
+Trans-dihydro-Î±-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,酒花,,,,,,,
+Trans-para-menth-2-en-1ol,,酒花,,,,,,,
+"Z,E-farnesal",X2Z.6E.farnesal,酒花,,,,,,,
+"Z,E-farnesol",X2Z.6E.farnesol,酒花,,,,,,,
+"Z,Z-farnesol",X2Z.6Z.farnesol,酒花,,,,,,,
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,酒花,,,,,,,
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,酒花,,,,,,,
+Z-nerolidol,Z.nerolidol,酒花,mg/L,25.0,25.0,,,,是
+Z-Î²-farnesene,X.Z..beta.farnesene,酒花,,,,,,,
+Î±-calacorene,alpha.calacorene,酒花,,,,,,,
+Î±-copaene,,酒花,,,,,,,
+Î±-muurolol,alpha.muurolol,酒花,A.U.,,,,,,
+Î±-phellandrene,alpha.phellandrene,酒花,A.U.,,,,,,
+Î±-terpinen-7-al,,酒花,,,,,,,
+Î±-terpinene,,酒花,A.U.,,,,,,
+Î±-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,酒花,,,,,,,
+Î²-cyclohomocitral,beta.cyclohomocitral,酒花,,,,,,,
+Î²-humulene,beta.humulene,酒花,,,,,,,
+Î²-sesquiphellandrene,,酒花,,,,,,,
+1-octen-3-ol,X1.octen.3.ol,酵母代谢,,,,,,,
+1-propanol,X1.propanol,酵母代谢,,,,,,,
+"2,3-butanediol",,酵母代谢,,,,,,,
+2-butyl octanoate,X2.butyloctanoate,酵母代谢,,,,,,,
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,酵母代谢,,,,,,,
+2-methyl-1-butanol,X2.methyl.1.butanol,酵母代谢,,,,,,,
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,酵母代谢,,,,,,,
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,酵母代谢,,,,,,,
+3-methyl-2-hexanol,X3.methyl.2.hexanol,酵母代谢,,,,,,,
+4-methyl-1-pentanol,X4.methyl.1.pentanol,酵母代谢,,,,,,,
+4-vinylguaiacol,X4VG,酵母代谢,mg/L,0.206333333,0.2,,,,是
+Acetaldehyde,acetaldehyde,酵母代谢,mg/L,50.0,50.0,是,"pungent, rotten-apples, green apple",陈化升高,是
+Acetophenone,,酵母代谢,,,,,,,
+Amyl acetate,amyl.acetate,酵母代谢,mg/L,,,,,,是
+Benzaldehyde,benzaldehyde,酵母代谢,mg/L,,,,,陈化升高,是
+Butyl acetate,butyl.acetate,酵母代谢,,,,,,,
+Carbon disulfide,CS2,酵母代谢,ug/L,50.0,50.0,,,,是
+Diacetyl,X2.3.butanedione,酵母代谢,mg/L,0.29925,0.09,是,"butterscotch, popcorn, oily, milky",陈化升高,是
+Diethyl succinate,diethyl.succinate,酵母代谢,mg/L,,,,,,是
+Diethyl sulfide,DES,酵母代谢,ug/L,1.2,1.2,是,rotting vegetables,,是
+Ethanol,ethanol..v.v.,酵母代谢,v/v,1.757256,1.737199,,,,是
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,酵母代谢,,,,,,,
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,酵母代谢,,,,,,,
+Ethyl 4-decenoate,,酵母代谢,,,,,,,
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,酵母代谢,,,,,,,
+Ethyl 9-decenoate,ethyl..9..decenoate,酵母代谢,,,,,,,
+Ethyl acetate,ethyl_acetate,酵母代谢,mg/L,24.0,23.0,,,陈化降低,是
+Ethyl benzoate,ethyl.benzoate,酵母代谢,,,,,,,
+Ethyl butyrate,ethyl.butyrate,酵母代谢,mg/L,0.45,0.45,,,,是
+Ethyl decanoate,ethyl_decanoate,酵母代谢,mg/L,1.035,1.035,,,陈化降低,是
+Ethyl hexadecanoate,ethyl.hexadecanoate,酵母代谢,,,,,,,
+Ethyl hexanoate,ethyl_hexanoate,酵母代谢,mg/L,0.23,0.225,,,陈化降低,是
+Ethyl isobutyrate,ethyl.isobutyrate,酵母代谢,mg/L,2.6,2.6,,,,是
+Ethyl octadecanoate,ethyl.octadecanoate,酵母代谢,,,,,,,
+Ethyl octanoate,ethyl_octanoate,酵母代谢,mg/L,0.7,0.75,,,陈化降低,是
+Ethyl pentadecanoate,ethyl.pentadecanoate,酵母代谢,,,,,,,
+Ethyl pentanoate,ethyl.pentanoate,酵母代谢,,,,,,,
+Ethyl phenylacetate,ethyl.phenylacetate,酵母代谢,,,,,,,
+Ethyl propionate,ethyl_propionate,酵母代谢,mg/L,10.0,10.0,,,,是
+Ethyl tetradecanoate,ethyl.tetradecanoate,酵母代谢,,,,,,,
+Ethyl tiglate,ethyl.tiglate,酵母代谢,,,,,,,
+Gamma-nonalactone,gamma.nonalactone,酵母代谢,mg/L,,,,,陈化升高,是
+Glycerol,glycerol,酵母代谢,g/L,4.433333333,2.0,,,,是
+Heptyl acetate,heptyl.acetate,酵母代谢,,,,,,,
+Hexyl acetate,hexyl.acetate,酵母代谢,mg/L,,,,,,是
+Hydrogen sulfide,H2S,酵母代谢,ug/L,3.5,3.5,是,"sulfidic, rotten eggs",,是
+Isoamyl acetate,isopentyl_acetate,酵母代谢,mg/L,0.603333333,0.6,,,陈化降低,是
+Isoamyl alcohol,isoamyl_alcohol,酵母代谢,mg/L,40.015,45.0,,,,是
+Isobutanol,isobutanol,酵母代谢,mg/L,80.0,100.0,,,陈化升高,是
+Isobutyl acetate,isobutyl_acetate,酵母代谢,mg/L,1.0,1.0,,,,是
+Isobutyl hexanoate,isobutyl.hexanoate,酵母代谢,,,,,,,
+Isopentyl butanoate,isopentyl.butanoate,酵母代谢,,,,,,,
+Isopentyl formate,isopentyl.formate,酵母代谢,,,,,,,
+Isopentyl hexanoate,isopentyl.hexanoate,酵母代谢,,,,,,,
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,酵母代谢,,,,,,,
+Isopropyl laurate,isopropyl.laurate,酵母代谢,,,,,,,
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,酵母代谢,,,,,,,
+Methanethiol,MeSH,酵母代谢,ug/L,,,是,"putrefaction, drains, rotting vegetables, estery",,是
+Methyl heptenone,X6.methyl.5.hepten.2.one,酵母代谢,,,,,,,
+Methyl hexadecanoate,methyl.hexadecanoate,酵母代谢,,,,,,,
+N-decanol,n.decanol,酵母代谢,,,,,,,
+N-dodecanol,n.dodecanol,酵母代谢,,,,,,,
+N-heptanol,n.heptanol,酵母代谢,,,,,,,
+N-hexanol,n.hexanol,酵母代谢,mg/L,,,,,,是
+N-nonanal,n.nonanal,酵母代谢,,,,,,,
+N-nonanol,n.nonanol,酵母代谢,,,,,,,
+N-octanal,,酵母代谢,,,,,,,
+N-octanol,n.octanol,酵母代谢,,,,,,,
+N-pentanol,n.pentanol,酵母代谢,,,,,,,
+N-propyl acetate,propyl.acetate,酵母代谢,,,,,,,
+N-tetradecanol,n.tetradecanol,酵母代谢,,,,,,,
+O-cresol,ortho.cresol,酵母代谢,,,,,,,
+Octyl acetate,octyl_acetate,酵母代谢,mg/L,0.5,0.5,,,,是
+Pentyl octanoate,pentyl.octanoate,酵母代谢,,,,,,,
+Phenethyl acetate,phenethyl_acetate,酵母代谢,mg/L,1.763333333,1.29,,,,是
+Phenethyl alcohol,phenethyl_alcohol,酵母代谢,mg/L,35.01,32.5,,,,是
+Prenyl isobutyrate,prenyl.isobutyrate,酵母代谢,,,,,,,
+Styrene,styrene,酵母代谢,mg/L,,,,,,是
+Sulfur dioxide,SO2.mg.L.,酵母代谢,mg/L,15.33333333,11.0,是,Burnt matches,,是
+Vinyl caprylate,vinyl.caprylate,酵母代谢,,,,,,,
+X-methyl-1-octanol,x.methyl.1.octanol,酵母代谢,,,,,,,
+Y-methyl-1-octanol,y.methyl.1.octanol,酵母代谢,,,,,,,
+4-ethyl-guaiacol,X4.ethyl.guaiacol,野生菌群,A.U.,,,,,,
+4-ethyl-phenol,X4.ethyl.phenol,野生菌群,A.U.,,,,,,
+Acetic acid,acetic_acid.g.L.,野生菌群,g/L,0.14025,0.145,,,,是
+Geosmin,geosmin,野生菌群,,,,,,,
+Isoamyl lactate,isoamyl.lactate,野生菌群,,,,,,,
+Lactic acid,lactic_acid.mg.L.,野生菌群,mg/L,416.6666667,400.0,,,,是
+13-epi manool oxide,X13.epi.manool.oxide,香料,,,,,,,
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,香料,,,,,,,
+Ambroxide,ambroxide,香料,,,,,,,
+Anethole,,香料,,,,,,,
+Camphene,,香料,,,,,,,
+Camphor,camphor,香料,,,,,,,
+Cinnamaldehyde,E.cinnamaldehyde,香料,,,,,,,
+Cinnamyl alcohol,,香料,,,,,,,
+Cumin aldehyde,cumin.aldehyde,香料,,,,,,,
+Delta-2-carene,,香料,,,,,,,
+Dodecanal,dodecanal,香料,,,,,,,
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,香料,,,,,,,
+Eoeniculin,foeniculin,香料,,,,,,,
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,香料,,,,,,,
+Eugenol,eugenol,香料,mg/L,,,,,,是
+Gamma-eudesmol,gamma.eudesmol,香料,,,,,,,
+Manool,manool,香料,,,,,,,
+Manool oxide,manool.oxide,香料,,,,,,,
+Methyl isoeugenol,E.methyl.isoeugenol,香料,,,,,,,
+Methyl para-anisate,methyl.para.anisate,香料,,,,,,,
+O-cymene,,香料,,,,,,,
+Perillyl acetate,perillyl.acetate,香料,,,,,,,
+Spathulenol,spathulenol,香料,,,,,,,
+Terpinen-4-ol,terpinen.4.ol,香料,,,,,,,
+Terpinolene,terpinolene,香料,,,,,,,
+Trans-dihydro-Î²-terpineol,trans.dihydro.beta.terpineol,香料,,,,,,,
+Valencene,valencene,香料,,,,,,,
+Î±-eudesmol,alpha.eudesmol,香料,,,,,,,
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,麦芽,A.U.,,,,,,
+2-acetylfuran,X2.acetylfuran,麦芽,,,,,,,
+2-acetylpyrrole,X2.acetylpyrrole,麦芽,A.U.,,,,,,
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,麦芽,A.U.,,,,,,
+2-methyl-benzofuran,X2.methyl.benzofuran,麦芽,,,,,,,
+2-methylbutanal,,麦芽,mg/L,,,,,陈化升高,是
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,麦芽,mg/L,,,,,,是
+2-pentyl furan,X2.pentyl.furan,麦芽,,,,,,,
+3-furanmethanol,X3.furanmethanol,麦芽,,,,,,,
+3-methylbutanal,X3.methylbutanal,麦芽,A.U.,,,,,陈化升高,
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,麦芽,,,,,,,
+5-methyl-2-furanmethanol,,麦芽,,,,,,,
+5-methylfurfural,X5.methylfurfural,麦芽,mg/L,,,,,,是
+Ammonia,ammonia.mg.L.,麦芽,mg/L,2.6,2.6,,,,是
+Betaglucan,betaglucan.mg.L.,麦芽,mg/L,,,,,,是
+Color,color.EBC.,麦芽,EBC,,,,,,是
+Dimethyl sulfide,DMS,麦芽,ug/L,17.25,19.0,是,"cooked vegetables, onion, garlic, corn, black currant, sulfidic, cabbage, tinned tomato, baked beans",陈化升高,是
+Ethyl furoate,ethyl.furoate,麦芽,,,,,,,
+Furfural,furfural,麦芽,mg/L,60.0,37.5,,,陈化升高,是
+Isomaltol,isomaltol,麦芽,,,,,,,
+Methylpyrazine,methylpyrazine,麦芽,mg/L,1.0,1.0,,,,是
+O-(phenylmethyl)-hydroxylamine,,麦芽,,,,,,,
+Sugars,GFS,麦芽,g/L,2.9,2.9,,,,是
+Unfermentables,unfermentables,麦芽,,,,,,,是
+Total acids,acids_sum,,,,,,,,
+Total ester compounds,esters_sum,,,,,,,,
+Total hop aroma compounds,aroma_hops_sum,,,,,,,,
+Total sulfur compounds,sulfur_sum,,,,,,,,

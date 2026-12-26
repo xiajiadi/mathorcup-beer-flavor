@@ -1,0 +1,269 @@
+{
+  "core": {
+    "status": "passed",
+    "checks": {
+      "barcode_precision": {
+        "exact_strings": 37,
+        "rounded_strings": 213,
+        "all_within_written_precision": true,
+        "join_uses_unique_exact_beer_not_rounded_barcode": true
+      },
+      "canonical_data": {
+        "X_shape": [
+          250,
+          231
+        ],
+        "Y_shape": [
+          250,
+          50
+        ],
+        "attachment_1_values_exact": true,
+        "attachment_4_values_exact": true,
+        "beer_keys_and_order_exact": true,
+        "raw_grade_range": [
+          0,
+          6
+        ],
+        "observed_raw_hierarchy_violations": 0
+      },
+      "outer_splits": {
+        "test_beers_each_fold": [
+          84,
+          83,
+          83
+        ],
+        "disjoint_complete_coverage": true
+      },
+      "q1": {
+        "models": 8,
+        "target_groups": 400,
+        "fold_metric_rows": 24,
+        "main_csv_metrics_max_abs_error": 2.220446049250313e-16,
+        "outer_model_reproduction_max_abs_error": 8.881784197001252e-16,
+        "fullfit_first5_max_abs_error": 2.220446049250313e-16,
+        "strong_baseline_same_truth_and_splits": true,
+        "strong_baseline_author_recomputed": {
+          "r2_macro": 0.19589165828270882,
+          "mae_macro": 0.34474244092968853,
+          "rmse_macro": 0.4903160710940257
+        }
+      },
+      "q3_generation": {
+        "rows_each": 360,
+        "styles": {
+          "q3_generated.csv": {
+            "Tripel": 120,
+            "Kriek": 120,
+            "Lambic": 120
+          },
+          "q3_generated_joint.csv": {
+            "Tripel": 120,
+            "Kriek": 120,
+            "Lambic": 120
+          }
+        },
+        "features_each": 231,
+        "internal_standard_fields": [
+          "X3.methyl.2.butenal"
+        ],
+        "internal_standard_fixed_to_median": true
+      },
+      "q3_migration": {
+        "rows": 66,
+        "sources": 11,
+        "methods": [
+          "gaussian_ot_anchor",
+          "gaussian_ot_sparse",
+          "mean_shift_baseline"
+        ],
+        "variants": [
+          "exceedance_nonincrease",
+          "strict_nonincrease"
+        ],
+        "internal_standard_retained": true,
+        "chemical_constraints": {
+          "strict_rows_checked": 132,
+          "exceedance_rows_checked": 132,
+          "thresholds_used": {
+            "DMS": {
+              "field": "DMS",
+              "threshold": 19.0,
+              "unit": "ug/l",
+              "model_scale_cap": 1.2787536009528289
+            },
+            "4VG": {
+              "field": "X4VG",
+              "threshold": 0.2,
+              "unit": "mg/l",
+              "model_scale_cap": -0.6989700043360187
+            }
+          }
+        },
+        "outer_migration_rows": 44,
+        "outer_predictor_fold_match": true,
+        "outer_sensory_proxy": {
+          "rows": 220,
+          "sources": 11,
+          "all_upper_after_le_source": true,
+          "proxy_not_real_assay": true
+        },
+        "q2_q3_q1_join_rows": 3300,
+        "join_keys_unique": true,
+        "proxy_is_not_real_tasting_evidence": true
+      }
+    },
+    "summary": "Canonical data, Q1 same-split predictions/metrics, and Q3 generated/transfer artifacts are consistent."
+  },
+  "q2": {
+    "status": "passed",
+    "checks": {
+      "final_top3": {
+        "rows": 150,
+        "targets": 50,
+        "rows_per_target": 3,
+        "candidate_pool": 217,
+        "all_eligible_compounds": true
+      },
+      "bootstrap_indices": {
+        "replicates": 100,
+        "samples_each": 250,
+        "style_counts_preserved": true,
+        "style_count_map": {
+          "Amber": 12,
+          "Blond": 31,
+          "Brett/cofermented": 6,
+          "Brown": 12,
+          "Brut": 4,
+          "Christmas": 9,
+          "Dubbel": 10,
+          "Faro": 3,
+          "Flanders old brown": 5,
+          "Fruitbeer": 8,
+          "Hoppy": 17,
+          "Kriek": 10,
+          "Lambic": 11,
+          "Low/No alcohol": 8,
+          "Pils/Lager": 11,
+          "Saison": 10,
+          "Scotch": 5,
+          "Stout/Porter": 13,
+          "Strong ale": 18,
+          "Tripel": 28,
+          "West Flanders ale": 7,
+          "Wheat": 12
+        }
+      },
+      "bootstrap_rerank": {
+        "source_rows": 1265000,
+        "candidate_pool_per_target": 217,
+        "selections_recomputed": 15000,
+        "summary_rows": 10850,
+        "summary_frequency_max_abs_error": 0.0,
+        "final_150_frequency_max_abs_error": 0.0,
+        "legacy_top3_flags_used": false
+      },
+      "compound_only_refit": {
+        "targets": 50,
+        "features_per_target": 217,
+        "outer_folds_per_target_feature": 3
+      },
+      "oof_metrics": {
+        "tag_target_groups": 150,
+        "beers_per_group": 250,
+        "recomputed_max_abs_error_r2_rmse_mae": 0.0
+      },
+      "network": {
+        "nodes": 231,
+        "each_node_once": true,
+        "attachment_fields_aligned": 231,
+        "recomputed_correlation_max_abs_error": 6.661338147750939e-16,
+        "recorded_correlation_max_abs_error": 6.661338147750939e-16
+      },
+      "figures": {
+        "count": 9,
+        "formats_each": [
+          "png",
+          "pdf",
+          "svg"
+        ],
+        "files": {
+          "14": {
+            "png": "fig14_q2_network.png",
+            "pdf": "fig14_q2_network.pdf",
+            "svg": "fig14_q2_network.svg"
+          },
+          "15": {
+            "png": "fig15_q2_corr_heatmap.png",
+            "pdf": "fig15_q2_corr_heatmap.pdf",
+            "svg": "fig15_q2_corr_heatmap.svg"
+          },
+          "16": {
+            "png": "fig16_q2_top3_frequency.png",
+            "pdf": "fig16_q2_top3_frequency.pdf",
+            "svg": "fig16_q2_top3_frequency.svg"
+          },
+          "17": {
+            "png": "fig17_q2_target_substitution.png",
+            "pdf": "fig17_q2_target_substitution.pdf",
+            "svg": "fig17_q2_target_substitution.svg"
+          },
+          "18": {
+            "png": "fig18_q2_method_agreement.png",
+            "pdf": "fig18_q2_method_agreement.pdf",
+            "svg": "fig18_q2_method_agreement.svg"
+          },
+          "19": {
+            "png": "fig19_q2_shap_examples.png",
+            "pdf": "fig19_q2_shap_examples.pdf",
+            "svg": "fig19_q2_shap_examples.svg"
+          },
+          "20": {
+            "png": "fig20_q2_style_confounding.png",
+            "pdf": "fig20_q2_style_confounding.pdf",
+            "svg": "fig20_q2_style_confounding.svg"
+          },
+          "21": {
+            "png": "fig21_q2_bootstrap_convergence.png",
+            "pdf": "fig21_q2_bootstrap_convergence.pdf",
+            "svg": "fig21_q2_bootstrap_convergence.svg"
+          },
+          "22": {
+            "png": "fig22_q2_network_sensitivity.png",
+            "pdf": "fig22_q2_network_sensitivity.pdf",
+            "svg": "fig22_q2_network_sensitivity.svg"
+          }
+        }
+      }
+    },
+    "summary": "Q2 candidate eligibility, stratified bootstrap, OOF metrics, correlation/network coverage, and figure exports verified."
+  },
+  "derived_models_type": "dict",
+  "fold_sizes": [
+    [
+      166,
+      84
+    ],
+    [
+      167,
+      83
+    ],
+    [
+      167,
+      83
+    ]
+  ],
+  "style_mean_oof_r2_macro": 0.1426118691978276,
+  "cli_without_raw_data": {
+    "outputs": 150,
+    "seconds_including_startup": 9.056770500028506,
+    "maximum_deviations": {
+      "predicted_z": 5.551115123125783e-17,
+      "predicted_raw_mean": 4.440892098500626e-16,
+      "consensus_grade": 0.0,
+      "lower95_raw": 0.0,
+      "upper95_raw": 0.0
+    },
+    "rejects_unknown_schema": true
+  },
+  "elapsed_seconds": 35.22895820008125
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "n_jobs": 258,
+  "unique_beers": 32,
+  "source_pair_instances_per_seed": 43,
+  "n_method_comparison_rows": 24,
+  "n_macro_rows": 12,
+  "n_seed_comparison_rows": 12,
+  "q1_calls": 0,
+  "native_solver_calls": 0,
+  "completion_status": "complete_recovered",
+  "checks": [
+    "258 metadata/candidate/locked-endpoint/B rows and per-source fields",
+    "24 method cells and full/conditional denominators",
+    "three vs four pairs macro and source-instance weighted means",
+    "seed-by-beer pairing and Jaccard",
+    "Q1 and prior frozen controls and code/protocol hashes"
+  ],
+  "limits": [
+    "same beer may appear across pairs; repeated seeds and model jobs are not independent people",
+    "target-specific Mahalanobis gains are descriptive, not shared physical units",
+    "B output is diagnostic after endpoint selection and was not used to select endpoints",
+    "relies on previously passed independent full-candidate and frozen Q1 replay audit"
+  ]
+}

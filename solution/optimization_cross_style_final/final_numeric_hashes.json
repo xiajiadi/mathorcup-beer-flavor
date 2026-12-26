@@ -1,0 +1,122 @@
+[
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\active_constraints.csv",
+    "sha256": "f72f15172a6fd768e10b413a6356bf0f6e6fc12386349257a38e8eefa10d62ea",
+    "bytes": 554079
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\complete_computation_ledger.csv",
+    "sha256": "5de1983772cd8a513f7f58dfc8254b77098b574ff0dc9cc5a4e958a08dfe6a2c",
+    "bytes": 437
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\macro_weighted_comparison.csv",
+    "sha256": "ad89157613903eeb98afe56d8684594b5b7013ac0e1f1eb79d7344ada98008e8",
+    "bytes": 4709
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\measurement_subset_sensitivity.csv",
+    "sha256": "1eb9f33e56ee2558b2593d57ef0fce8f2b0a2706f1db9b557aafb1a0f03611e5",
+    "bytes": 18647
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\method_comparison.csv",
+    "sha256": "ff0b616de5b0cbc4381b0bbfc1997eb49e8a84ed40e36ca09911198ddeb435e2",
+    "bytes": 6358
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\native_vs_shared_repair.csv",
+    "sha256": "34b504c4fc525dc5cf15cc747ad9fa94f2dfa8a12e9da0b1b10452c98d802100",
+    "bytes": 22950
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\numeric_output_hashes.csv",
+    "sha256": "a82c83fec910cff7f0f689f8b067a5e466288cf977e39d96e9a18de6e6ca5c77",
+    "bytes": 1744
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\per_source_results.csv",
+    "sha256": "a0bce80b9c5d97a2fbd8950abd72a2afaa6571ccc739a5a427d139a4cd060d12",
+    "bytes": 114457
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\seed_consistency.csv",
+    "sha256": "879e929dd19d8c698e8a85d13a6265d548a490f7331760ca548b636daa2e8bf2",
+    "bytes": 1560
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\solver_diagnostics.csv",
+    "sha256": "5a72f09873f6cbb1169cd6e65389d1c6dd8486446ad608af5994f4fda5a2077e",
+    "bytes": 29297
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\source_risk_OOF_diagnostics.csv",
+    "sha256": "5c78d7034f5c73cb6c9afc074fcf82836a71458d2ffce85af828a1a189a2c6cb",
+    "bytes": 39164
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\source_risk_OOF_summary.csv",
+    "sha256": "9ca3ab502a9fdfcb134226b6486504a834c8c7f42f0e8d2608fee555acdaccf0",
+    "bytes": 1138
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\training_style_geometry.csv",
+    "sha256": "695a816bbaa6868d9b3f02c77832366790a910f1964a4dd4b5bff81db08421e4",
+    "bytes": 3398
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\macro_weighted_comparison.json",
+    "sha256": "2b41630312d144130abe1e2137a7e672a860bebabc8ee15d58a59889d6e98d40",
+    "bytes": 9411
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\measurement_subset_sensitivity.json",
+    "sha256": "bdb0417636da54fd3a5aefaacfe4199c5829f6239834522fead812c1ed3e6f68",
+    "bytes": 41484
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\method_comparison.json",
+    "sha256": "28526b715e0e3f5a6356368f247b0315cb469c349098bfc55c0f2b858a18700a",
+    "bytes": 29556
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\per_source_results.json",
+    "sha256": "1b69ec915f3ec8cbce7b89358bc0cf6dda19b72822cca58b8a1effc3918d550a",
+    "bytes": 546836
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\seed_consistency.json",
+    "sha256": "e6718710f4c6227a714943ef4e20f6dc698aea9adf3d52d595ef59b86bc0942f",
+    "bytes": 5238
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analysis\\summary.json",
+    "sha256": "a5374e0f06402c51323e97875ea115944c46bf4704f7c7235b71da329a5757cf",
+    "bytes": 3309
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\RESEARCH_CONCLUSIONS.md",
+    "sha256": "0534f009529ddf19c81a57c53cc86d72d984c7753d2b3c3c5f9d80838532de35",
+    "bytes": 11945
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\SPEC.md",
+    "sha256": "551923158297ab3ec7096dcd8c78d9c5d1b9cf3c21e636fdfd49b916c0233950",
+    "bytes": 4140
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\protocol_final.json",
+    "sha256": "f953eea967bdbf03f29fdb011a7e7349d27a6951f12b8dfa226a7a115aaac8fa",
+    "bytes": 6656
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\analyze_results.py",
+    "sha256": "dbe6b2478b74964ebf117ce912e2954ed3aac7e1f3b1715670fb167181edb6ad",
+    "bytes": 16404
+  },
+  {
+    "path": "D:\\Dev\\projects\\mathorCup\\solution\\optimization_cross_style_final\\finish_report.py",
+    "sha256": "688a11b6e9ef8516c6400816a55ddc045a188572bf29940bdee40df4b41c7501",
+    "bytes": 15349
+  }
+]

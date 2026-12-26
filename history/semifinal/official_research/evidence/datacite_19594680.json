@@ -1,0 +1,357 @@
+{
+  "data": {
+    "id": "10.5281/zenodo.19594680",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.5281/zenodo.19594680",
+      "prefix": "10.5281",
+      "suffix": "zenodo.19594680",
+      "identifiers": [],
+      "alternateIdentifiers": [],
+      "creators": [
+        {
+          "name": "Schreurs, Michiel",
+          "nameType": "Personal",
+          "givenName": "Michiel",
+          "familyName": "Schreurs",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-9449-5619",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Piampongsant, Supinya",
+          "nameType": "Personal",
+          "givenName": "Supinya",
+          "familyName": "Piampongsant",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-5727-3523",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Thesseling, Florian",
+          "nameType": "Personal",
+          "givenName": "Florian",
+          "familyName": "Thesseling",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-7868-6204",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Mazzotti, Giuseppe",
+          "nameType": "Personal",
+          "givenName": "Giuseppe",
+          "familyName": "Mazzotti",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0009-0008-9787-616X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Telini, Bianca",
+          "nameType": "Personal",
+          "givenName": "Bianca",
+          "familyName": "Telini",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie",
+            "Universidade Federal do Rio Grande do Sul"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0009-0005-8823-5588",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Schreurs, Christoph",
+          "nameType": "Personal",
+          "givenName": "Christoph",
+          "familyName": "Schreurs",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Cool, Lloyd",
+          "nameType": "Personal",
+          "givenName": "Lloyd",
+          "familyName": "Cool",
+          "affiliation": [
+            "Vlaams Instituut voor Biotechnologie",
+            "Katholieke Universiteit Leuven"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0001-9936-3124",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Herrera-Malaver, Beatriz",
+          "nameType": "Personal",
+          "givenName": "Beatriz",
+          "familyName": "Herrera-Malaver",
+          "affiliation": [
+            "KU Leuven",
+            "Vlaams Instituut voor Biotechnologie"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-5096-9974",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Vanderaa, Christophe",
+          "nameType": "Personal",
+          "givenName": "Christophe",
+          "familyName": "Vanderaa",
+          "affiliation": [
+            "Katholieke Universiteit Leuven"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0001-7443-5427",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Wenseleers, Tom",
+          "nameType": "Personal",
+          "givenName": "Tom",
+          "familyName": "Wenseleers",
+          "affiliation": [
+            "KU Leuven"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-1434-861X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Verstrepen, Kevin",
+          "nameType": "Personal",
+          "givenName": "Kevin",
+          "familyName": "Verstrepen",
+          "affiliation": [
+            "Tianjin Institute for Industrial Biotechnology",
+            "VIB",
+            "University of Nottingham",
+            "Leuven Institute for Beer Research (LIBR)",
+            "VIB Center for Microbiology",
+            "KU Leuven"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-3077-6219",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "title": "Data from: Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages"
+        }
+      ],
+      "publisher": "Zenodo",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [],
+      "contributors": [],
+      "dates": [
+        {
+          "date": "2026-10-14",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.19594681",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.19729708",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.23353985",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.21811627",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "Figure S4: High resolution version of the Supplemental Figure S4.\n\nSource Data.xlsx: An MS Excel file containing all data of the publication. This includes the complete beer dataset, except for the RateBeer scores (these are proprietary data owned by RateBeer - contact the authors and RateBeer to gain full access), with compound/sensory attribute names in the format used in the paper, all source data underlying the figures and supplemental figures and all tables and supplemental tables.\n\nR Figure Generator.Rmd: The R script used to generate all main and supplemental figures of this work. This script was written in R version 4.4.1 and executed with RStudio version 2023.06.1. This script uses the \"Source Data.xlsx\" to calculate statistics and generate all figures available in the manuscript.This script can be run in any standard R environment, but will also require the appropriate R-tools to be installed for all functionalities.Running the code using the supplied datasets serves as a demo for all the analyses and figure generations. Running the entire script may take a handful of hours to complete (on a 16-core device).\n\nFINAL DATASET.CSV: The complete beer dataset of this work (chemical + sensory), except for the RateBeer scores (these are proprietary data owned by RateBeer - contact the authors and RateBeer to gain full access), in the format used to train our model using the included python script.\n\nmy_nested_cv_regressor_XGBR.pkl: Python joblib pickle file containing the best performing model trained with nested cross-validation on the \"FINAL DATASET.CSV\".\n\nrun_models.py: The Python script used to train, evaluate and interpret (explainable AI) the machine learning models discussed in this paper. This model was run on Python version 3.9.0. The BorutaShap package had slight issues from version incompatibility that were manually edited in the package code. This script uses the \"FINAL_DATASET.CSV\" dataset to generate \"my_nested_cv_regressor_XGBR.pkl\" and some of the data in \"Source Data.xlsx\" (Figure 3A, 3B and 3C). It can easily be customized to train similar machine learning models for different intents and purposes.This script can be run in any standard python environment.Running the model on the \"FINAL_DATASET.CSV\" file should recreate all models from this work, and serves as a demo for how the code functions. Running the entire script for all models may take a couple of hours to complete (on a 72-core device).",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTI4MS9aRU5PRE8uMTk1OTQ2ODA8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlNjaHJldXJzLCBNaWNoaWVsPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NaWNoaWVsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlNjaHJldXJzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTk0NDktNTYxOTwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNWY5NTAzMTAiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5LVSBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN4cmhtazM5IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VmxhYW1zIEluc3RpdHV1dCB2b29yIEJpb3RlY2hub2xvZ2llPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5QaWFtcG9uZ3NhbnQsIFN1cGlueWE8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlN1cGlueWE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+UGlhbXBvbmdzYW50PC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTU3MjctMzUyMzwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNWY5NTAzMTAiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5LVSBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN4cmhtazM5IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VmxhYW1zIEluc3RpdHV1dCB2b29yIEJpb3RlY2hub2xvZ2llPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5UaGVzc2VsaW5nLCBGbG9yaWFuPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5GbG9yaWFuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlRoZXNzZWxpbmc8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj4wMDAwLTAwMDItNzg2OC02MjA0PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Zjk1MDMxMCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiPktVIExldXZlbjwvYWZmaWxpYXRpb24+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wM3hyaG1rMzkiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5WbGFhbXMgSW5zdGl0dXV0IHZvb3IgQmlvdGVjaG5vbG9naWU8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk1henpvdHRpLCBHaXVzZXBwZTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+R2l1c2VwcGU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWF6em90dGk8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj4wMDA5LTAwMDgtOTc4Ny02MTZYPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Zjk1MDMxMCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiPktVIExldXZlbjwvYWZmaWxpYXRpb24+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wM3hyaG1rMzkiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5WbGFhbXMgSW5zdGl0dXV0IHZvb3IgQmlvdGVjaG5vbG9naWU8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlRlbGluaSwgQmlhbmNhPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5CaWFuY2E8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VGVsaW5pPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwOS0wMDA1LTg4MjMtNTU4ODwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNWY5NTAzMTAiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5LVSBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN4cmhtazM5IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VmxhYW1zIEluc3RpdHV1dCB2b29yIEJpb3RlY2hub2xvZ2llPC9hZmZpbGlhdGlvbj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA0MXlrMmQ2NCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiPlVuaXZlcnNpZGFkZSBGZWRlcmFsIGRvIFJpbyBHcmFuZGUgZG8gU3VsPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5TY2hyZXVycywgQ2hyaXN0b3BoPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5DaHJpc3RvcGg8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2NocmV1cnM8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNWY5NTAzMTAiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5LVSBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN4cmhtazM5IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VmxhYW1zIEluc3RpdHV1dCB2b29yIEJpb3RlY2hub2xvZ2llPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Db29sLCBMbG95ZDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TGxveWQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q29vbDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSIiPjAwMDAtMDAwMS05OTM2LTMxMjQ8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN4cmhtazM5IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VmxhYW1zIEluc3RpdHV1dCB2b29yIEJpb3RlY2hub2xvZ2llPC9hZmZpbGlhdGlvbj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iZWRtbzoyMjQ4IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9Ik9USEVSIj5LYXRob2xpZWtlIFVuaXZlcnNpdGVpdCBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkhlcnJlcmEtTWFsYXZlciwgQmVhdHJpejwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QmVhdHJpejwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5IZXJyZXJhLU1hbGF2ZXI8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj4wMDAwLTAwMDItNTA5Ni05OTc0PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Zjk1MDMxMCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiPktVIExldXZlbjwvYWZmaWxpYXRpb24+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wM3hyaG1rMzkiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5WbGFhbXMgSW5zdGl0dXV0IHZvb3IgQmlvdGVjaG5vbG9naWU8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlZhbmRlcmFhLCBDaHJpc3RvcGhlPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5DaHJpc3RvcGhlPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlZhbmRlcmFhPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAxLTc0NDMtNTQyNzwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9ImVkbW86MjI0OCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJPVEhFUiI+S2F0aG9saWVrZSBVbml2ZXJzaXRlaXQgTGV1dmVuPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5XZW5zZWxlZXJzLCBUb208L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlRvbTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5XZW5zZWxlZXJzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTE0MzQtODYxWDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNWY5NTAzMTAiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5LVSBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlZlcnN0cmVwZW4sIEtldmluPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5LZXZpbjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5WZXJzdHJlcGVuPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTMwNzctNjIxOTwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5UaWFuamluIEluc3RpdHV0ZSBmb3IgSW5kdXN0cmlhbCBCaW90ZWNobm9sb2d5PC9hZmZpbGlhdGlvbj4KICAgICAgPGFmZmlsaWF0aW9uPlZJQjwvYWZmaWxpYXRpb24+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMWVlOWFyNTgiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5Vbml2ZXJzaXR5IG9mIE5vdHRpbmdoYW08L2FmZmlsaWF0aW9uPgogICAgICA8YWZmaWxpYXRpb24+TGV1dmVuIEluc3RpdHV0ZSBmb3IgQmVlciBSZXNlYXJjaCAoTElCUik8L2FmZmlsaWF0aW9uPgogICAgICA8YWZmaWxpYXRpb24+VklCIENlbnRlciBmb3IgTWljcm9iaW9sb2d5PC9hZmZpbGlhdGlvbj4KICAgICAgPGFmZmlsaWF0aW9uPktVIExldXZlbjwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkRhdGEgZnJvbTogTWFjaGluZSBsZWFybmluZyBtb2RlbHMgaWRlbnRpZnkgY29tcG91bmRzIHRoYXQgbWltaWMgYWxjb2hvbGljIGZsYXZvciBwZXJjZXB0aW9uIGluIGFsY29ob2wtZnJlZSBiZXZlcmFnZXM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+WmVub2RvPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ii8+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNi0xMC0xNDwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSGFzVmVyc2lvbiI+MTAuNTI4MS96ZW5vZG8uMTk1OTQ2ODE8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9Ikhhc1ZlcnNpb24iPjEwLjUyODEvemVub2RvLjE5NzI5NzA4PC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJIYXNWZXJzaW9uIj4xMC41MjgxL3plbm9kby4yMzM1Mzk4NTwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSGFzVmVyc2lvbiI+MTAuNTI4MS96ZW5vZG8uMjE4MTE2Mjc8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcy8+CiAgPGZvcm1hdHMvPgogIDx2ZXJzaW9uLz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wL2xlZ2FsY29kZSIgcmlnaHRzSWRlbnRpZmllcj0iY2MtYnktNC4wIiByaWdodHNJZGVudGlmaWVyU2NoZW1lPSJTUERYIiBzY2hlbWVVUkk9Imh0dHBzOi8vc3BkeC5vcmcvbGljZW5zZXMvIj5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+RmlndXJlIFM0OiBIaWdoIHJlc29sdXRpb24gdmVyc2lvbiBvZiB0aGUgU3VwcGxlbWVudGFsIEZpZ3VyZSBTNC4KClNvdXJjZSBEYXRhLnhsc3g6IEFuIE1TIEV4Y2VsIGZpbGUgY29udGFpbmluZyBhbGwgZGF0YSBvZiB0aGUgcHVibGljYXRpb24uIFRoaXMgaW5jbHVkZXMgdGhlIGNvbXBsZXRlIGJlZXIgZGF0YXNldCwgZXhjZXB0IGZvciB0aGUgUmF0ZUJlZXIgc2NvcmVzICh0aGVzZSBhcmUgcHJvcHJpZXRhcnkgZGF0YSBvd25lZCBieSBSYXRlQmVlciAtIGNvbnRhY3QgdGhlIGF1dGhvcnMgYW5kIFJhdGVCZWVyIHRvIGdhaW4gZnVsbCBhY2Nlc3MpLCB3aXRoIGNvbXBvdW5kL3NlbnNvcnkgYXR0cmlidXRlIG5hbWVzIGluIHRoZSBmb3JtYXQgdXNlZCBpbiB0aGUgcGFwZXIsIGFsbCBzb3VyY2UgZGF0YSB1bmRlcmx5aW5nIHRoZSBmaWd1cmVzIGFuZCBzdXBwbGVtZW50YWwgZmlndXJlcyBhbmQgYWxsIHRhYmxlcyBhbmQgc3VwcGxlbWVudGFsIHRhYmxlcy4KClIgRmlndXJlIEdlbmVyYXRvci5SbWQ6IFRoZSBSIHNjcmlwdCB1c2VkIHRvIGdlbmVyYXRlIGFsbCBtYWluIGFuZCBzdXBwbGVtZW50YWwgZmlndXJlcyBvZiB0aGlzIHdvcmsuIFRoaXMgc2NyaXB0IHdhcyB3cml0dGVuIGluIFIgdmVyc2lvbiA0LjQuMSBhbmQgZXhlY3V0ZWQgd2l0aCBSU3R1ZGlvIHZlcnNpb24gMjAyMy4wNi4xLiBUaGlzIHNjcmlwdCB1c2VzIHRoZSAiU291cmNlIERhdGEueGxzeCIgdG8gY2FsY3VsYXRlIHN0YXRpc3RpY3MgYW5kIGdlbmVyYXRlIGFsbCBmaWd1cmVzIGF2YWlsYWJsZSBpbiB0aGUgbWFudXNjcmlwdC5UaGlzIHNjcmlwdCBjYW4gYmUgcnVuIGluIGFueSBzdGFuZGFyZCBSIGVudmlyb25tZW50LCBidXQgd2lsbCBhbHNvIHJlcXVpcmUgdGhlIGFwcHJvcHJpYXRlIFItdG9vbHMgdG8gYmUgaW5zdGFsbGVkIGZvciBhbGwgZnVuY3Rpb25hbGl0aWVzLlJ1bm5pbmcgdGhlIGNvZGUgdXNpbmcgdGhlIHN1cHBsaWVkIGRhdGFzZXRzIHNlcnZlcyBhcyBhIGRlbW8gZm9yIGFsbCB0aGUgYW5hbHlzZXMgYW5kIGZpZ3VyZSBnZW5lcmF0aW9ucy4gUnVubmluZyB0aGUgZW50aXJlIHNjcmlwdCBtYXkgdGFrZSBhIGhhbmRmdWwgb2YgaG91cnMgdG8gY29tcGxldGUgKG9uIGEgMTYtY29yZSBkZXZpY2UpLgoKRklOQUwgREFUQVNFVC5DU1Y6IFRoZSBjb21wbGV0ZSBiZWVyIGRhdGFzZXQgb2YgdGhpcyB3b3JrIChjaGVtaWNhbCArIHNlbnNvcnkpLCBleGNlcHQgZm9yIHRoZSBSYXRlQmVlciBzY29yZXMgKHRoZXNlIGFyZSBwcm9wcmlldGFyeSBkYXRhIG93bmVkIGJ5IFJhdGVCZWVyIC0gY29udGFjdCB0aGUgYXV0aG9ycyBhbmQgUmF0ZUJlZXIgdG8gZ2FpbiBmdWxsIGFjY2VzcyksIGluIHRoZSBmb3JtYXQgdXNlZCB0byB0cmFpbiBvdXIgbW9kZWwgdXNpbmcgdGhlIGluY2x1ZGVkIHB5dGhvbiBzY3JpcHQuCgpteV9uZXN0ZWRfY3ZfcmVncmVzc29yX1hHQlIucGtsOiBQeXRob24gam9ibGliIHBpY2tsZSBmaWxlIGNvbnRhaW5pbmcgdGhlIGJlc3QgcGVyZm9ybWluZyBtb2RlbCB0cmFpbmVkIHdpdGggbmVzdGVkIGNyb3NzLXZhbGlkYXRpb24gb24gdGhlICJGSU5BTCBEQVRBU0VULkNTViIuCgpydW5fbW9kZWxzLnB5OiBUaGUgUHl0aG9uIHNjcmlwdCB1c2VkIHRvIHRyYWluLCBldmFsdWF0ZSBhbmQgaW50ZXJwcmV0IChleHBsYWluYWJsZSBBSSkgdGhlIG1hY2hpbmUgbGVhcm5pbmcgbW9kZWxzIGRpc2N1c3NlZCBpbiB0aGlzIHBhcGVyLiBUaGlzIG1vZGVsIHdhcyBydW4gb24gUHl0aG9uIHZlcnNpb24gMy45LjAuIFRoZSBCb3J1dGFTaGFwIHBhY2thZ2UgaGFkIHNsaWdodCBpc3N1ZXMgZnJvbSB2ZXJzaW9uIGluY29tcGF0aWJpbGl0eSB0aGF0IHdlcmUgbWFudWFsbHkgZWRpdGVkIGluIHRoZSBwYWNrYWdlIGNvZGUuIFRoaXMgc2NyaXB0IHVzZXMgdGhlICJGSU5BTF9EQVRBU0VULkNTViIgZGF0YXNldCB0byBnZW5lcmF0ZSAibXlfbmVzdGVkX2N2X3JlZ3Jlc3Nvcl9YR0JSLnBrbCIgYW5kIHNvbWUgb2YgdGhlIGRhdGEgaW4gIlNvdXJjZSBEYXRhLnhsc3giIChGaWd1cmUgM0EsIDNCIGFuZCAzQykuIEl0IGNhbiBlYXNpbHkgYmUgY3VzdG9taXplZCB0byB0cmFpbiBzaW1pbGFyIG1hY2hpbmUgbGVhcm5pbmcgbW9kZWxzIGZvciBkaWZmZXJlbnQgaW50ZW50cyBhbmQgcHVycG9zZXMuVGhpcyBzY3JpcHQgY2FuIGJlIHJ1biBpbiBhbnkgc3RhbmRhcmQgcHl0aG9uIGVudmlyb25tZW50LlJ1bm5pbmcgdGhlIG1vZGVsIG9uIHRoZSAiRklOQUxfREFUQVNFVC5DU1YiIGZpbGUgc2hvdWxkIHJlY3JlYXRlIGFsbCBtb2RlbHMgZnJvbSB0aGlzIHdvcmssIGFuZCBzZXJ2ZXMgYXMgYSBkZW1vIGZvciBob3cgdGhlIGNvZGUgZnVuY3Rpb25zLiBSdW5uaW5nIHRoZSBlbnRpcmUgc2NyaXB0IGZvciBhbGwgbW9kZWxzIG1heSB0YWtlIGEgY291cGxlIG9mIGhvdXJzIHRvIGNvbXBsZXRlIChvbiBhIDcyLWNvcmUgZGV2aWNlKS48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPgo=",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19594680",
+      "contentUrl": null,
+      "metadataVersion": 11,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "api",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "viewsOverTime": [],
+      "downloadCount": 0,
+      "downloadsOverTime": [],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 8,
+      "versionOfCount": 1,
+      "created": "2026-04-15T14:33:43.000Z",
+      "registered": "2026-04-15T14:33:43.000Z",
+      "published": "2026",
+      "updated": "2026-10-14T00:12:43.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cern.zenodo",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cern",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.5281/zenodo.19594680",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": [
+          {
+            "id": "10.5281/zenodo.21811627",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.23353985",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.19729708",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.19594681",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.23319435",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.22864140",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.22863772",
+            "type": "dois"
+          },
+          {
+            "id": "10.5281/zenodo.19594680",
+            "type": "dois"
+          }
+        ]
+      },
+      "versionOf": {
+        "data": [
+          {
+            "id": "10.5281/zenodo.19594680",
+            "type": "dois"
+          }
+        ]
+      }
+    }
+  }
+}

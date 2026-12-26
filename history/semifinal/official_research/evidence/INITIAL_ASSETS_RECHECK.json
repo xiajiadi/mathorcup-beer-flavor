@@ -1,0 +1,52 @@
+{
+  "local_upload_candidates": [
+    {
+      "path": "deliverables/MCB2603302_正式上传_20261029/1_参赛论文/AMCB2603302.pdf",
+      "actual_sha256": "fec7c5df16c4bba0c410e17a6ac9f52a136afb4dab248ba31d6d36ce91ac4ba4",
+      "matches": true
+    },
+    {
+      "path": "deliverables/MCB2603302_正式上传_20261029/3_计算结果/AMCB2603302计算结果.xlsx",
+      "actual_sha256": "489b503f990cb2403c165053ba651f4835c11788fb05bf5b7cf5df8c7c14726c",
+      "matches": true
+    },
+    {
+      "path": "deliverables/MCB2603302_正式上传_20261029/4_支撑材料_仅源代码/AMCB2603302附件.zip",
+      "actual_sha256": "9794669ae2112598b8e3ecaf9386a3fb4cc8a3b68de9ceb7c4f21de9123d7962",
+      "matches": true
+    }
+  ],
+  "bad_zip_member": null,
+  "zip_python_files": 75,
+  "zip_entries": 85,
+  "current_source_checks": {
+    "common.py": {
+      "sha256": "c5476d2ec6cc158e5a0bd681122c7522533b30f541c9ff6fb46c4bfc63476ea6",
+      "parses": true
+    },
+    "data.py": {
+      "sha256": "519856ece2b108851ac30d14b2249670080062d7d7a70800abacdd2be7f7bdef",
+      "parses": true
+    },
+    "q1.py": {
+      "sha256": "1ad37ef385b09de793093195c6f2bbb23d792d3fd0e340b7aafde0339ce918a5",
+      "parses": true
+    },
+    "q1_sensitivity.py": {
+      "sha256": "955a9dd94724007bf86748f2589c99934b01259a096badb5ff79f5fd6ccb8907",
+      "parses": true
+    },
+    "q2.py": {
+      "sha256": "45ef1b0c8b255ce77a2b5c103a2f00d3c5817d2afee1ae3d082fe992372e9b70",
+      "parses": true
+    },
+    "q3.py": {
+      "sha256": "b7da0912cc593de079fe65c26df0bc20384ae619a238157f48406b7076872a86",
+      "parses": true
+    },
+    "run_all.py": {
+      "sha256": "9742e0fe230d85b366aa970600c3aaa54eb33bd19e51bd84a21366da8a29c90d",
+      "parses": true
+    }
+  }
+}

@@ -1,0 +1,8 @@
+模型,参数,平均R2
+随机森林,max_depth=3,0.126
+随机森林,max_depth=4,0.144
+随机森林,max_depth=6,0.174
+随机森林,max_depth=8,0.176
+梯度提升,n_estimators=40,0.195
+梯度提升,n_estimators=80,0.211
+梯度提升,n_estimators=120,0.209

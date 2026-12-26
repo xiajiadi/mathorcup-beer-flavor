@@ -1,0 +1,127 @@
+{
+  "status": "frozen_before_full_batch",
+  "version": "cross_style_final_v1",
+  "authoritative_scope": "SPEC.md",
+  "native_methods_definition": {
+    "version": "v2 pre-smoke",
+    "scope": "exploratory; no full batch authorized at this checkpoint",
+    "pairs": [
+      "Pils/Lager -> Tripel",
+      "Kriek -> Tripel",
+      "Pils/Lager -> Kriek",
+      "Lambic -> Tripel"
+    ],
+    "smoke_sources": [
+      119,
+      230
+    ],
+    "seed": 20261028,
+    "budget": "600 actual Q1 prediction rows per job: 1 anchor + 599 proposals; no cache; solver does not query Q1",
+    "A": {
+      "support": "64 free fields by absolute target training median minus source divided by training robust scale; stable feature index ties",
+      "support_is_engineering_ceiling": true,
+      "smooth_l0_weight": 0.01,
+      "smooth_l0_tau": 0.1,
+      "smooth_l1_weight": 0.02,
+      "squared_step_weight": 0.02,
+      "latent_hard_threshold": 0.05,
+      "solver": "SLSQP and Powell optimize identical smooth latent objective; choose lower finite objective",
+      "proposals": "512 scrambled Sobol + 87 local around selected solver center"
+    },
+    "B": {
+      "conditioning": "fixed/derived coordinates and chemical coordinates whose OT latent values exceed source; covariance-based conditional adjustment of free coordinates",
+      "conditional_lambdas": [
+        0.25,
+        1,
+        4
+      ],
+      "eigen_floor": 1e-07,
+      "proposals": "512 scrambled Sobol + 87 random mixing adjusted OT and conditional minimum-change anchors"
+    },
+    "A_and_B_inverse": "source + empirical_quantile(new latent) - empirical_quantile(source latent); unchanged latent stays source; not an exact distribution pushforward",
+    "C": "unchanged historical three-direction native generator",
+    "constraints": "unchanged original four chemicals, ten proxy risks, source fixed/internal and derived residual, movement >= .01 and fixed empirical trust; selection by best strict feasible distance gain then movement then candidate id; source fallback",
+    "style_B": "post-selection exploratory audit only; not used for method or endpoint selection",
+    "code_sha256": {
+      "methods.py": "3b17319cae156a7c700f20210e7d39638c3a7f9ba6de2c979efd38a768812ad4",
+      "engine.py": "747182be945f832cc9dad0b92b44b0505da7ab6bd3dc0b1098abbc1100a1e623",
+      "run_experiments.py": "7359667116e35607932807f8de2b00c7f0ba9af64de122da325a2ee2cb683d22"
+    }
+  },
+  "code_sha256": {
+    "engine.py": "747182be945f832cc9dad0b92b44b0505da7ab6bd3dc0b1098abbc1100a1e623",
+    "methods.py": "3b17319cae156a7c700f20210e7d39638c3a7f9ba6de2c979efd38a768812ad4",
+    "run_experiments.py": "7359667116e35607932807f8de2b00c7f0ba9af64de122da325a2ee2cb683d22"
+  },
+  "pairs": [
+    {
+      "source": "Pils/Lager",
+      "target": "Tripel",
+      "role": "anchor",
+      "n_source": 11,
+      "n_target": 28,
+      "min_training_source": 7,
+      "min_training_target": 18
+    },
+    {
+      "source": "Kriek",
+      "target": "Tripel",
+      "role": "main",
+      "n_source": 10,
+      "n_target": 28,
+      "min_training_source": 6,
+      "min_training_target": 18
+    },
+    {
+      "source": "Pils/Lager",
+      "target": "Kriek",
+      "role": "main",
+      "n_source": 11,
+      "n_target": 10,
+      "min_training_source": 7,
+      "min_training_target": 6
+    },
+    {
+      "source": "Lambic",
+      "target": "Tripel",
+      "role": "sensitivity",
+      "n_source": 11,
+      "n_target": 28,
+      "min_training_source": 7,
+      "min_training_target": 18
+    }
+  ],
+  "seeds": [
+    20261028,
+    20261029
+  ],
+  "source_style_instances_per_seed": 43,
+  "methods": [
+    "A_sparse_copula",
+    "B_conditional_ot",
+    "C_legacy_sparse"
+  ],
+  "n_source_method_seed_jobs": 258,
+  "search_q1_budget_per_job": 600,
+  "n_source_anchor_rows_per_job": 1,
+  "n_new_proposals_per_job": 599,
+  "search_q1_total_rows": 154800,
+  "budget_rule": "All actual complete Q1 search rows including repeated spectra and source count; no cache, no free solver/probe Q1. Independent replay rows logged separately and never used in selection.",
+  "covariate_policy": "All fitted imputation, copula, covariance, derived, scale and trust quantities from original training fold only. Heldout source chemistry permitted for design, no heldout sensory response.",
+  "classification_policy": "No style classifier drives candidate selection in these three methods. Previously examined RBF-SVM family B is fit only after all endpoints frozen. Observed smoke B cannot tune full methods/endpoints; all are exploratory, not a blind test.",
+  "nonzero_threshold": {
+    "mean_absolute_training_scale": 0.01,
+    "training_scale": "max(IQR,.1SD)"
+  },
+  "tolerance": 1e-08,
+  "endpoint_selection": "Four chemical nonincrease + ten mean/upper proxy nonincrease + fixed + residual-derived + same fixed train trust + movement>=.01 + distance gain>1e-8; minimal target distance, then movement, then candidate_id; else retain source and all-source gain0.",
+  "metrics": "per source all distinct layers, four pairs/seed/method: mean all-source gain failure0, conditional success mean, B direction/support, counts/scale/OOD/missing, constraints and budgets; macro across primary3 pairs, source-count weighted, separate sensitivity4pair overview; seeds are repeats not new subjects.",
+  "C_selection_rationale": "Audited simple historical three-direction V3 reference with complete implementation. No historical algorithm jointly dominates distance, coverage and independent style evidence, so C is not asserted universally best. Historical original11/600-proposal results remain separate from new600-row ledger.",
+  "prespecified_descriptive_sensitivity": "Without reselecting endpoints, mark max per-field scaled movement>1/3/5/10 and total adjusted fields; report unit-verified vs unverified and source missing/floor-code. Do not retrospectively modify main feasibility thresholds.",
+  "exclusions": "None of the four prespecified pairs failed engineering sample gate; Kriek target small6--7 training samples explicitly uncertain.",
+  "smoke_review": "review/smoke_v2_verification.json",
+  "preflight_sha256": "dd49d28a00443ef406299fffb213b85da6f50a30c13b1235e2aa9b8a58dda77b",
+  "prior_controls_manifest_sha256": "11a8bb7536b0a026312e6b94de586adf805fd086d18bd9237bfed4858794acae",
+  "scope_sha256": "551923158297ab3ec7096dcd8c78d9c5d1b9cf3c21e636fdfd49b916c0233950",
+  "restriction": "Numerical results and research conclusions only; paper/PDF/Word/formal plots/support packaging remain paused."
+}

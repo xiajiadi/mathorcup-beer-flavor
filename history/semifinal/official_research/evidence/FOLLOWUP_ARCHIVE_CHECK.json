@@ -1,0 +1,22 @@
+{
+  "followup_doi": "10.5281/zenodo.23353985",
+  "followup_sha256": "a85129c1c7dc0e8cb5f9d9fde6b5ea2e548b8ac0852c3f6307026a874704c039",
+  "rows": 174,
+  "columns": 305,
+  "styles": 12,
+  "published_groups": {
+    "BEER": 136,
+    "NABLAB": 38
+  },
+  "rows_strictly_below_0_5_abv": 37,
+  "group_and_strict_cut_disagree": [
+    {
+      "sample": 322,
+      "style": "Blond",
+      "ABV": 0.615,
+      "low_non_alcohol": "NABLAB"
+    }
+  ],
+  "same_md5_initial_local_and_v5_source_workbook": true,
+  "scope": "Public archive schema and group counts. Local sample numbers have no documented product identity link."
+}

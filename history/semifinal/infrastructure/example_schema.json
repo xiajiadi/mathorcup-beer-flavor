@@ -1,0 +1,9 @@
+{
+  "key": ["sample_id"],
+  "columns": {
+    "sample_id": {"type": "id", "required": true},
+    "concentration": {"type": "numeric", "unit": "mg/L", "min": 0, "required": true},
+    "batch": {"type": "category", "required": true},
+    "rating": {"type": "numeric", "unit": "0–6 grade", "min": 0, "max": 6}
+  }
+}

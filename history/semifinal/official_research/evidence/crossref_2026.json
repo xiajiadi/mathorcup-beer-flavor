@@ -1,0 +1,1485 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ],
+      "date-time": "2026-12-01T16:07:27Z",
+      "timestamp": 1796141247369,
+      "version": "4.11.3"
+    },
+    "reference-count": 109,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2026-12-01T00:00:00Z",
+          "timestamp": 1796083200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2026-12-01T00:00:00Z",
+          "timestamp": 1796083200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004040",
+        "name": "KU Leuven",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "C16/17/006"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "C16/17/006"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004040",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100004040",
+        "name": "KU Leuven",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "C16/17/006"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "C16/17/006"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004040",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003130",
+        "name": "Fonds Wetenschappelijk Onderzoek",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "1S08821N"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "1S08821N"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003130",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003130",
+        "name": "Fonds Wetenschappelijk Onderzoek",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "G.0A51.15"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "G.0A51.15"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003130",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100004727",
+        "name": "Vlaams Instituut voor Biotechnologie",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100004727",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100012331",
+        "name": "Agentschap Innoveren en Ondernemen",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100012331",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100010563",
+        "name": "Fonds Baillet Latour",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100010563",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nat Commun"
+    ],
+    "DOI": "10.1038/s41467-026-79234-w",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ],
+      "date-time": "2026-12-01T16:03:09Z",
+      "timestamp": 1796140989000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages"
+    ],
+    "prefix": "10.1038",
+    "volume": "17",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9449-5619",
+        "authenticated-orcid": false,
+        "given": "Michiel",
+        "family": "Schreurs",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Supinya",
+        "family": "Piampongsant",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Florian Alexander",
+        "family": "Theßeling",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Giuseppe",
+        "family": "Mazzotti",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-8823-5588",
+        "authenticated-orcid": false,
+        "given": "Bianca",
+        "family": "de Paula Telini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Christoph",
+        "family": "Schreurs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9936-3124",
+        "authenticated-orcid": false,
+        "given": "Lloyd",
+        "family": "Cool",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5096-9974",
+        "authenticated-orcid": false,
+        "given": "Beatriz",
+        "family": "Herrera-Malaver",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7443-5427",
+        "authenticated-orcid": false,
+        "given": "Christophe",
+        "family": "Vanderaa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1434-861X",
+        "authenticated-orcid": false,
+        "given": "Tom",
+        "family": "Wenseleers",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3077-6219",
+        "authenticated-orcid": false,
+        "given": "Kevin J.",
+        "family": "Verstrepen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "79234_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "e6",
+        "DOI": "10.1016/S2468-2667(22)00317-6",
+        "volume": "8",
+        "author": "BO Anderson",
+        "year": "2023",
+        "unstructured": "Anderson, B. O. et al. Health and cancer risks associated with low levels of alcohol consumption. Lancet Public Health 8, e6–e7 (2023).",
+        "journal-title": "Lancet Public Health"
+      },
+      {
+        "key": "79234_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "968",
+        "DOI": "10.1111/add.13757",
+        "volume": "112",
+        "author": "J Rehm",
+        "year": "2017",
+        "unstructured": "Rehm, J. et al. The relationship between different dimensions of alcohol use and the burden of disease—an update. Addiction 112, 968–1001 (2017).",
+        "journal-title": "Addiction"
+      },
+      {
+        "key": "79234_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "290",
+        "DOI": "10.1038/d41586-025-00729-5",
+        "volume": "639",
+        "author": "H Pearson",
+        "year": "2025",
+        "unstructured": "Pearson, H. Alcohol and cancer risk: what you need to know. Nature 639, 290–292 (2025).",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "79234_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "155",
+        "DOI": "10.35946/arcr.v35.2.06",
+        "volume": "35",
+        "author": "KD Shield",
+        "year": "2013",
+        "unstructured": "Shield, K. D., Parry, C. & Rehm, J. Chronic diseases and conditions related to alcohol use. Alcohol Res. Curr. Rev. 35, 155–173 (2013).",
+        "journal-title": "Alcohol Res. Curr. Rev."
+      },
+      {
+        "key": "79234_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "830",
+        "DOI": "10.1001/archpsyc.64.7.830",
+        "volume": "64",
+        "author": "DS Hasin",
+        "year": "2007",
+        "unstructured": "Hasin, D. S., Stinson, F. S., Ogburn, E. & Grant, B. F. Prevalence, correlates, disability, and comorbidity of DSM-IV alcohol abuse and dependence in the United States: results from the National Epidemiologic Survey on Alcohol and Related Conditions. Arch. Gen. Psychiatry 64, 830–842 (2007).",
+        "journal-title": "Arch. Gen. Psychiatry"
+      },
+      {
+        "key": "79234_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "100886",
+        "DOI": "10.1016/j.ijgfs.2024.100886",
+        "volume": "35",
+        "author": "I Day",
+        "year": "2024",
+        "unstructured": "Day, I. et al. Australian consumer perception of non-alcoholic beer, white wine, red wine, and spirits. Int. J. Gastron. Food Sci. 35, 100886 (2024).",
+        "journal-title": "Int. J. Gastron. Food Sci."
+      },
+      {
+        "key": "79234_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "550",
+        "DOI": "10.1111/dar.13429",
+        "volume": "41",
+        "author": "D Kokole",
+        "year": "2022",
+        "unstructured": "Kokole, D., Jané Llopis, E. & Anderson, P. Non-alcoholic beer in the European Union and UK: availability and apparent consumption. Drug Alcohol Rev. 41, 550–560 (2022).",
+        "journal-title": "Drug Alcohol Rev."
+      },
+      {
+        "key": "79234_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "1356",
+        "DOI": "10.3390/foods14081356",
+        "volume": "14",
+        "author": "S Afonso",
+        "year": "2025",
+        "unstructured": "Afonso, S., Teixeira, A. L., Escobar, E., Inês, A. & Vilela, A. Non-alcoholic wines: sensory pleasantness and health benefits. Foods 14, 1356 (2025).",
+        "journal-title": "Foods"
+      },
+      {
+        "key": "79234_CR9",
+        "unstructured": "Conway, J. Global beer industry—statistics & facts. Statista https://www.statista.com/topics/7974/global-beer-industry/ (2024)."
+      },
+      {
+        "key": "79234_CR10",
+        "unstructured": "Richter, F. Infographic: buzz-free drinking? The rise of non-alcoholic beer. Statista https://www.statista.com/chart/27913/global-sales-of-non-alcoholic-beer (2024)."
+      },
+      {
+        "key": "79234_CR11",
+        "unstructured": "Non-alcoholic beer—worldwide Statista market forecast. Statista https://www.statista.com/outlook/cmo/alcoholic-drinks/beer/non-alcoholic-beer/worldwide (2023)."
+      },
+      {
+        "key": "79234_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "233",
+        "DOI": "10.1111/1541-4337.13068",
+        "volume": "22",
+        "author": "JA Piornos",
+        "year": "2022",
+        "unstructured": "Piornos, J. A., Koussissi, E., Balagiannis, D. P., Brouwer, E. & Parker, J. K. Alcohol-free and low-alcohol beers: aroma chemistry and sensory characteristics. Compr. Rev. Food Sci. Food Saf. 22, 233–259 (2022).",
+        "journal-title": "Compr. Rev. Food Sci. Food Saf."
+      },
+      {
+        "key": "79234_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "273",
+        "DOI": "10.1590/fst.32318",
+        "volume": "40",
+        "author": "C Muller",
+        "year": "2020",
+        "unstructured": "Muller, C., Neves, L. E., Gomes, L., Guimarães, M. & Ghesti, G. Processes for alcohol-free beer production: a review. Food Sci. Technol. 40, 273–281 (2020).",
+        "journal-title": "Food Sci. Technol."
+      },
+      {
+        "key": "79234_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "493",
+        "DOI": "10.1016/j.jfoodeng.2011.09.020",
+        "volume": "108",
+        "author": "T Brányik",
+        "year": "2012",
+        "unstructured": "Brányik, T., Silva, D. P., Baszczyňski, M., Lehnert, R. & Almeida e Silva, J. B. A review of methods of low alcohol and alcohol-free beer production. J. Food Eng. 108, 493–506 (2012).",
+        "journal-title": "J. Food Eng."
+      },
+      {
+        "key": "79234_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "335",
+        "DOI": "10.1080/87559129.2010.496022",
+        "volume": "26",
+        "author": "S Sohrabvandi",
+        "year": "2010",
+        "unstructured": "Sohrabvandi, S., Mousavi, S. M., Razavi, S. H., Mortazavian, A. M. & Rezaei, K. Alcohol-free beer: methods of production, sensorial defects, and healthful effects. Food Rev. Int. 26, 335–352 (2010).",
+        "journal-title": "Food Rev. Int."
+      },
+      {
+        "key": "79234_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "1382",
+        "DOI": "10.3390/pr8111382",
+        "volume": "8",
+        "author": "LC Salanță",
+        "year": "2020",
+        "unstructured": "Salanță, L. C. et al. Non-alcoholic and craft beer production and challenges. Processes 8, 1382 (2020).",
+        "journal-title": "Processes"
+      },
+      {
+        "key": "79234_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "1379",
+        "DOI": "10.1080/10408398.2012.733979",
+        "volume": "56",
+        "author": "CA Blanco",
+        "year": "2016",
+        "unstructured": "Blanco, C. A., Andrés-Iglesias, C. & Montero, O. Low-alcohol beers: flavor compounds, defects, and improvement strategies. Crit. Rev. Food Sci. Nutr. 56, 1379–1388 (2016).",
+        "journal-title": "Crit. Rev. Food Sci. Nutr."
+      },
+      {
+        "key": "79234_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "103525",
+        "DOI": "10.1016/j.copbio.2026.103525",
+        "volume": "100",
+        "author": "I Cibin",
+        "year": "2026",
+        "unstructured": "Cibin, I., Spaepen, S., Steensels, J. & Verstrepen, K. J. Next-generation brewing yeasts for non-alcoholic beers. Curr. Opin. Biotechnol. 100, 103525 (2026).",
+        "journal-title": "Curr. Opin. Biotechnol."
+      },
+      {
+        "key": "79234_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "4",
+        "DOI": "10.3390/beverages8010004",
+        "volume": "8",
+        "author": "N Rettberg",
+        "year": "2022",
+        "unstructured": "Rettberg, N. et al. Effect of production technique on Pilsner-style non-alcoholic beer (NAB) chemistry and flavor. Beverages 8, 4 (2022).",
+        "journal-title": "Beverages"
+      },
+      {
+        "key": "79234_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "120821",
+        "DOI": "10.1016/j.seppur.2022.120821",
+        "volume": "290",
+        "author": "DA Figueroa Paredes",
+        "year": "2022",
+        "unstructured": "Figueroa Paredes, D. A., Sánchez, R. J., Magariño, M. & Espinosa, J. Pervaporative recovery of aroma compounds in the production of non-alcoholic beers: incorporation of different condensation strategies into the conceptual design of the process. Sep. Purif. Technol. 290, 120821 (2022).",
+        "journal-title": "Sep. Purif. Technol."
+      },
+      {
+        "key": "79234_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "1488",
+        "DOI": "10.1007/s13197-020-04662-5",
+        "volume": "58",
+        "author": "G De Francesco",
+        "year": "2021",
+        "unstructured": "De Francesco, G. et al. Influence of the dealcoholisation by osmotic distillation on the sensory properties of different beer types. J. Food Sci. Technol. 58, 1488–1498 (2021).",
+        "journal-title": "J. Food Sci. Technol."
+      },
+      {
+        "key": "79234_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "1602",
+        "DOI": "10.3390/foods10071602",
+        "volume": "10",
+        "author": "M Müller",
+        "year": "2021",
+        "unstructured": "Müller, M., Becker, T. & Gastl, M. Transfer of ethanol and aroma compounds by varying specific process parameters in the thermal dealcoholisation of beer. Foods 10, 1602 (2021).",
+        "journal-title": "Foods"
+      },
+      {
+        "key": "79234_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "100114",
+        "DOI": "10.1016/j.fochx.2021.100114",
+        "volume": "9",
+        "author": "I Ramsey",
+        "year": "2021",
+        "unstructured": "Ramsey, I., Yang, Q., Fisk, I. & Ford, R. Understanding the sensory and physicochemical differences between commercially produced non-alcoholic lagers, and their influence on consumer liking. Food Chem. X 9, 100114 (2021).",
+        "journal-title": "Food Chem. X"
+      },
+      {
+        "key": "79234_CR24",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Myncke, E. et al. Navigating yeast selection for NABLAB production: comparative study of commercial maltose- and maltotriose-negative strains. Food Chem. 143486 https://doi.org/10.1016/j.foodchem.2025.143486 (2025).",
+        "DOI": "10.1016/j.foodchem.2025.143486"
+      },
+      {
+        "key": "79234_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "385",
+        "DOI": "10.1002/jib.664",
+        "volume": "127",
+        "author": "J Bauwens",
+        "year": "2021",
+        "unstructured": "Bauwens, J. et al. Comprehensive analytical and sensory profiling of non-alcoholic beers and their pale lager beer counterparts. J. Inst. Brew. 127, 385–405 (2021).",
+        "journal-title": "J. Inst. Brew."
+      },
+      {
+        "key": "79234_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "116257",
+        "DOI": "10.1016/j.carbpol.2020.116257",
+        "volume": "239",
+        "author": "NA Langenaeken",
+        "year": "2020",
+        "unstructured": "Langenaeken, N. A., De Schutter, D. P. & Courtin, C. M. Arabinoxylan from non-malted cereals can act as mouthfeel contributor in beer. Carbohydr. Polym. 239, 116257 (2020).",
+        "journal-title": "Carbohydr. Polym."
+      },
+      {
+        "key": "79234_CR27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-024-46346-0",
+        "volume": "15",
+        "author": "M Schreurs",
+        "year": "2024",
+        "unstructured": "Schreurs, M. et al. Predicting and improving complex beer flavor through machine learning. Nat. Commun. 15, 2368 (2024).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "79234_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "104456",
+        "DOI": "10.1016/j.foodqual.2021.104456",
+        "volume": "98",
+        "author": "R Moss",
+        "year": "2022",
+        "unstructured": "Moss, R., Barker, S. & McSweeney, M. B. An analysis of the sensory properties, emotional responses and social settings associated with non-alcoholic beer. Food Qual. Prefer. 98, 104456 (2022).",
+        "journal-title": "Food Qual. Prefer."
+      },
+      {
+        "key": "79234_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "33",
+        "DOI": "10.1111/joss.12079",
+        "volume": "29",
+        "author": "ES King",
+        "year": "2014",
+        "unstructured": "King, E. S. & Heymann, H. The effect of reduced alcohol on the sensory profiles and consumer preferences of white wine. J. Sens. Stud. 29, 33–42 (2014).",
+        "journal-title": "J. Sens. Stud."
+      },
+      {
+        "key": "79234_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "42",
+        "DOI": "10.5344/ajev.2010.61.1.42",
+        "volume": "61",
+        "author": "S Meillon",
+        "year": "2010",
+        "unstructured": "Meillon, S., Dugas, V., Urbano, C. & Schlich, P. Preference and acceptability of partially dealcoholized white and red wines by consumers and professionals. Am. J. Enol. Vitic. 61, 42–52 (2010).",
+        "journal-title": "Am. J. Enol. Vitic."
+      },
+      {
+        "key": "79234_CR31",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Zucca, F. Alcohol reduction: product challenges, approaches, and application of flavors. In Flavor-Associated Applications in Health and Wellness Food Products (eds Du, X. & Yang, J.) 225–250 (Springer International Publishing, 2024). https://doi.org/10.1007/978-3-031-51808-9_10.",
+        "DOI": "10.1007/978-3-031-51808-9_10"
+      },
+      {
+        "key": "79234_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "10088",
+        "DOI": "10.1021/acs.jafc.0c03902",
+        "volume": "68",
+        "author": "JA Piornos",
+        "year": "2020",
+        "unstructured": "Piornos, J. A. et al. Elucidating the odor-active aroma compounds in alcohol-free beer and their contribution to the worty flavor. J. Agric. Food Chem. 68, 10088–10096 (2020).",
+        "journal-title": "J. Agric. Food Chem."
+      },
+      {
+        "key": "79234_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "105004",
+        "DOI": "10.1016/j.foodqual.2023.105004",
+        "volume": "112",
+        "author": "N Ivanova",
+        "year": "2023",
+        "unstructured": "Ivanova, N. et al. The impact of varying key sensory attributes on consumer perception of beer body. Food Qual. Prefer. 112, 105004 (2023).",
+        "journal-title": "Food Qual. Prefer."
+      },
+      {
+        "key": "79234_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "106",
+        "DOI": "10.23763/BRSC24-08LIU",
+        "volume": "102",
+        "author": "J Liu",
+        "year": "2024",
+        "unstructured": "Liu, J. et al. The impact of ethanol on the sensory perception and aroma release of alcohol-free beers. BrewingScience 102, 106, https://doi.org/10.23763/BRSC24-08LIU (2024).",
+        "journal-title": "BrewingScience"
+      },
+      {
+        "key": "79234_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "292",
+        "DOI": "10.1016/j.foodqual.2018.03.019",
+        "volume": "68",
+        "author": "I Ramsey",
+        "year": "2018",
+        "unstructured": "Ramsey, I. et al. Using a combined temporal approach to evaluate the influence of ethanol concentration on liking and sensory attributes of lager beer. Food Qual. Prefer. 68, 292–303 (2018).",
+        "journal-title": "Food Qual. Prefer."
+      },
+      {
+        "key": "79234_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "142523",
+        "DOI": "10.1016/j.foodchem.2024.142523",
+        "volume": "469",
+        "author": "L Bossaerts",
+        "year": "2025",
+        "unstructured": "Bossaerts, L., Van Opstaele, F., Wouters, A. G. B., Courtin, C. M. & Langenaeken, N. A. Study of the influence of beer composition on the amount of bubbles in beer: CO2, alcohol, protein and iso-alpha-acid contents as primary predictors. Food Chem. 469, 142523 (2025).",
+        "journal-title": "Food Chem."
+      },
+      {
+        "key": "79234_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "42",
+        "DOI": "10.1007/s12078-011-9087-3",
+        "volume": "4",
+        "author": "RA Clark",
+        "year": "2011",
+        "unstructured": "Clark, R. A., Hewson, L., Bealin-Kelly, F. & Hort, J. The interactions of CO2, ethanol, hop acids and sweetener on flavour perception in a model beer. Chemosens. Percept. 4, 42–54 (2011).",
+        "journal-title": "Chemosens. Percept."
+      },
+      {
+        "key": "79234_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "119",
+        "DOI": "10.1007/s12078-017-9238-2",
+        "volume": "10",
+        "author": "CM Ickes",
+        "year": "2017",
+        "unstructured": "Ickes, C. M. & Cadwallader, K. R. Effects of ethanol on flavor perception in alcoholic beverages. Chemosens. Percept. 10, 119–134 (2017).",
+        "journal-title": "Chemosens. Percept."
+      },
+      {
+        "key": "79234_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "8328",
+        "DOI": "10.1021/jf051202n",
+        "volume": "53",
+        "author": "M Tsachaki",
+        "year": "2005",
+        "unstructured": "Tsachaki, M., Linforth, R. S. T. & Taylor, A. J. Dynamic headspace analysis of the release of volatile organic compounds from ethanolic systems by direct APCI-MS. J. Agric. Food Chem. 53, 8328–8333 (2005).",
+        "journal-title": "J. Agric. Food Chem."
+      },
+      {
+        "key": "79234_CR40",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Taylor, A. J. et al. Odorant Release from alcoholic beverages. In Flavors in Noncarbonated Beverages (ed. Da Costa, N. C. & Cannon, R. J.) Vol. 1036, 161–175 (American Chemical Society, 2010).",
+        "DOI": "10.1021/bk-2010-1036.ch012"
+      },
+      {
+        "key": "79234_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "38",
+        "DOI": "10.1016/j.foodres.2012.09.037",
+        "volume": "50",
+        "author": "RR Villamor",
+        "year": "2013",
+        "unstructured": "Villamor, R. R., Evans, M. A., Mattinson, D. S. & Ross, C. F. Effects of ethanol, tannin and fructose on the headspace concentration and potential sensory significance of odorants in a model wine. Food Res. Int. 50, 38–45 (2013).",
+        "journal-title": "Food Res. Int."
+      },
+      {
+        "key": "79234_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "197",
+        "DOI": "10.1016/j.foodchem.2013.10.098",
+        "volume": "149",
+        "author": "M Petrozziello",
+        "year": "2014",
+        "unstructured": "Petrozziello, M. et al. Influence of the matrix composition on the volatility and sensory perception of 4-ethylphenol and 4-ethylguaiacol in model wine solutions. Food Chem. 149, 197–202 (2014).",
+        "journal-title": "Food Chem."
+      },
+      {
+        "key": "79234_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "74",
+        "DOI": "10.1002/j.2050-0416.2011.tb00446.x",
+        "volume": "117",
+        "author": "RA Clark",
+        "year": "2011",
+        "unstructured": "Clark, R. A., Linforth, R., Bealin-Kelly, F. & Hort, J. Effects of ethanol, carbonation and hop acids on volatile delivery in a model beer system. J. Inst. Brew. 117, 74–81 (2011).",
+        "journal-title": "J. Inst. Brew."
+      },
+      {
+        "key": "79234_CR44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41598-020-77697-5",
+        "volume": "10",
+        "author": "I Ramsey",
+        "year": "2020",
+        "unstructured": "Ramsey, I. et al. Understanding the lost functionality of ethanol in non-alcoholic beer using sensory evaluation, aroma release and molecular hydrodynamics. Sci. Rep. 10, 20855 (2020).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "79234_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "901",
+        "DOI": "10.1016/j.foodqual.2007.02.004",
+        "volume": "18",
+        "author": "E Le Berre",
+        "year": "2007",
+        "unstructured": "Le Berre, E., Atanasova, B., Langlois, D., Etiévant, P. & Thomas-Danguin, T. Impact of ethanol on the perception of wine odorant mixtures. Food Qual. Prefer. 18, 901–908 (2007).",
+        "journal-title": "Food Qual. Prefer."
+      },
+      {
+        "key": "79234_CR46",
+        "doi-asserted-by": "publisher",
+        "first-page": "317",
+        "DOI": "10.1016/j.foodres.2019.04.034",
+        "volume": "123",
+        "author": "JA Piornos",
+        "year": "2019",
+        "unstructured": "Piornos, J. A. et al. Orthonasal and retronasal detection thresholds of 26 aroma compounds in a model alcohol-free beer: Effect of threshold calculation method. Food Res. Int. 123, 317–326 (2019).",
+        "journal-title": "Food Res. Int."
+      },
+      {
+        "key": "79234_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "02007",
+        "DOI": "10.1051/bioconf/20235602007",
+        "volume": "56",
+        "author": "M Schmitt",
+        "year": "2023",
+        "unstructured": "Schmitt, M., Freund, M., Schuessler, C., Rauhut, D. & Brezina, S. Strategies for the sensorial optimization of alcohol-free wines. BIO Web Conf. 56, 02007 (2023).",
+        "journal-title": "BIO Web Conf."
+      },
+      {
+        "key": "79234_CR48",
+        "doi-asserted-by": "publisher",
+        "first-page": "3707",
+        "DOI": "10.1007/s13197-019-03839-x",
+        "volume": "56",
+        "author": "L Liguori",
+        "year": "2019",
+        "unstructured": "Liguori, L., Albanese, D., Crescitelli, A., Di Matteo, M. & Russo, P. Impact of dealcoholization on quality properties in white wine at various alcohol content levels. J. Food Sci. Technol. 56, 3707–3720 (2019).",
+        "journal-title": "J. Food Sci. Technol."
+      },
+      {
+        "key": "79234_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "2498",
+        "DOI": "10.3390/foods10102498",
+        "volume": "10",
+        "author": "FE Sam",
+        "year": "2021",
+        "unstructured": "Sam, F. E. et al. Techniques for dealcoholization of wines: their impact on wine phenolic composition, volatile composition, and sensory characteristics. Foods 10, 2498 (2021).",
+        "journal-title": "Foods"
+      },
+      {
+        "key": "79234_CR50",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Salta, D. & Du, X. Role of flavor in health and wellness food products. In Flavor-Associated Applications in Health and Wellness Food Products (eds Du, X. & Yang, J.) 21–46 (Springer International Publishing, 2024). https://doi.org/10.1007/978-3-031-51808-9_2.",
+        "DOI": "10.1007/978-3-031-51808-9_2"
+      },
+      {
+        "key": "79234_CR51",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Sinding, C., Saint-Eve, A. & Thomas-Danguin, T. 7- Multimodal sensory interactions. In Flavor 2nd edn (eds Guichard, E. & Salles, C.) 205–231 (Woodhead Publishing, 2023). https://doi.org/10.1016/B978-0-323-89903-1.00001-3.",
+        "DOI": "10.1016/B978-0-323-89903-1.00001-3"
+      },
+      {
+        "key": "79234_CR52",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lawless, H. T. & Heymann, H. Sensory Evaluation of Food: Principles and Practices (Springer Science & Business Media, 2010).",
+        "DOI": "10.1007/978-1-4419-6488-5"
+      },
+      {
+        "key": "79234_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "144000",
+        "DOI": "10.1016/j.foodchem.2025.144000",
+        "volume": "483",
+        "author": "H Luo",
+        "year": "2025",
+        "unstructured": "Luo, H., Akkermans, S. & Van Impe, J. F. M. Demystifying food flavor: flavor data interpretation through machine learning. Food Chem. 483, 144000 (2025).",
+        "journal-title": "Food Chem."
+      },
+      {
+        "key": "79234_CR54",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hastie, T., Tibshirani, R. & Friedman, J. The Elements of Statistical Learning (Springer, 2009). https://doi.org/10.1007/978-0-387-84858-7.",
+        "DOI": "10.1007/978-0-387-84858-7"
+      },
+      {
+        "key": "79234_CR55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1073/pnas.2115865119",
+        "volume": "119",
+        "author": "V Colantonio",
+        "year": "2022",
+        "unstructured": "Colantonio, V. et al. Metabolomic selection for enhanced fruit flavor. Proc. Natl. Acad. Sci. USA 119, e2115865119 (2022).",
+        "journal-title": "Proc. Natl. Acad. Sci. USA"
+      },
+      {
+        "key": "79234_CR56",
+        "unstructured": "Roncoroni, M. & Verstrepen, K. J. Belgian Beer Tested and Tasted (Lannoo, 2018)."
+      },
+      {
+        "key": "79234_CR57",
+        "unstructured": "Garrett, O. Non-alcoholic ‘beer’. In The Oxford Companion to Beer (Oxford University Press, 2013)."
+      },
+      {
+        "key": "79234_CR58",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Schreurs, M. et al. Data from: machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages. Zenodo https://doi.org/10.5281/zenodo.19594680 (2026).",
+        "DOI": "10.5281/zenodo.19594680"
+      },
+      {
+        "key": "79234_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "066138",
+        "DOI": "10.1103/PhysRevE.69.066138",
+        "volume": "69",
+        "author": "A Kraskov",
+        "year": "2004",
+        "unstructured": "Kraskov, A., Stögbauer, H. & Grassberger, P. Estimating mutual information. Phys. Rev. E 69, 066138 (2004).",
+        "journal-title": "Phys. Rev. E"
+      },
+      {
+        "key": "79234_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "022404",
+        "DOI": "10.1103/PhysRevE.100.022404",
+        "volume": "100",
+        "author": "CM Holmes",
+        "year": "2019",
+        "unstructured": "Holmes, C. M. & Nemenman, I. Estimation of mutual information for real-valued data with error bars and controlled bias. Phys. Rev. E 100, 022404 (2019).",
+        "journal-title": "Phys. Rev. E"
+      },
+      {
+        "key": "79234_CR61",
+        "doi-asserted-by": "publisher",
+        "first-page": "364",
+        "DOI": "10.1080/01621459.1972.10482387",
+        "volume": "67",
+        "author": "CR Blyth",
+        "year": "1972",
+        "unstructured": "Blyth, C. R. On Simpson’s paradox and the sure-thing principle. J. Am. Stat. Assoc. 67, 364–366 (1972).",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "79234_CR62",
+        "doi-asserted-by": "publisher",
+        "first-page": "238",
+        "DOI": "10.1111/j.2517-6161.1951.tb00088.x",
+        "volume": "13",
+        "author": "EH Simpson",
+        "year": "1951",
+        "unstructured": "Simpson, E. H. The interpretation of interaction in contingency tables. J. R. Stat. Soc. Ser. B Methodol. 13, 238–241 (1951).",
+        "journal-title": "J. R. Stat. Soc. Ser. B Methodol."
+      },
+      {
+        "key": "79234_CR63",
+        "unstructured": "Lundberg, S. & Lee, S. A Unified Approach to Interpreting Model Predictions. ArXiv https://arxiv.org/abs/1705.07874 (2017)."
+      },
+      {
+        "key": "79234_CR64",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Akiba, T., Sano, S., Yanase, T., Ohta, T. & Koyama, M. Optuna: a next-generation hyperparameter optimization framework. In Proc. of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining 2623–2631 (Association for Computing Machinery, 2019). https://doi.org/10.1145/3292500.3330701.",
+        "DOI": "10.1145/3292500.3330701"
+      },
+      {
+        "key": "79234_CR65",
+        "doi-asserted-by": "crossref",
+        "unstructured": "McGorrin, R. J. The significance of volatile sulfur compounds in food flavors: an overview. In ACS Symposium Series (eds Qian, M. C., Fan, X. & Mahattanatawee, K.) Vol. 1068, 3–31 (American Chemical Society, 2011).",
+        "DOI": "10.1021/bk-2011-1068.ch001"
+      },
+      {
+        "key": "79234_CR66",
+        "doi-asserted-by": "publisher",
+        "first-page": "31",
+        "DOI": "10.1002/j.2050-0416.1993.tb01143.x",
+        "volume": "99",
+        "author": "SA Langstaff",
+        "year": "1993",
+        "unstructured": "Langstaff, S. A. & Lewis, M. J. The mouthfeel of beer—a review. J. Inst. Brew. 99, 31–37 (1993).",
+        "journal-title": "J. Inst. Brew."
+      },
+      {
+        "key": "79234_CR67",
+        "doi-asserted-by": "publisher",
+        "first-page": "342",
+        "DOI": "10.1002/jib.569",
+        "volume": "125",
+        "author": "A Dysvik",
+        "year": "2019",
+        "unstructured": "Dysvik, A. et al. Pre-fermentation with lactic acid bacteria in sour beer production. J. Inst. Brew. 125, 342–356 (2019).",
+        "journal-title": "J. Inst. Brew."
+      },
+      {
+        "key": "79234_CR68",
+        "unstructured": "The Good Scents Company. Isobutyl Alcohol, 78-83-1. http://www.thegoodscentscompany.com/data/rw1028231.html (2025)."
+      },
+      {
+        "key": "79234_CR69",
+        "unstructured": "The Good Scents Company. 2-Methyl-1-Butanol, 137-32-6. http://www.thegoodscentscompany.com/data/rw1059521.html (2025)."
+      },
+      {
+        "key": "79234_CR70",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Spence, C. The king of spices: on pepper’s pungent pleasure. Int. J. Gastron. Food Sci. 35, 100900 (2024).",
+        "DOI": "10.1016/j.ijgfs.2024.100900"
+      },
+      {
+        "key": "79234_CR71",
+        "doi-asserted-by": "publisher",
+        "first-page": "754a",
+        "DOI": "10.1016/j.bpj.2013.11.4151",
+        "volume": "106",
+        "author": "L Ma",
+        "year": "2014",
+        "unstructured": "Ma, L. et al. Nicotinic acid activates the capsaicin receptor TRPV1—a potential mechanism for cutaneous flushing. Biophys. J. 106, 754a (2014).",
+        "journal-title": "Biophys. J."
+      },
+      {
+        "key": "79234_CR72",
+        "doi-asserted-by": "publisher",
+        "first-page": "371",
+        "DOI": "10.1111/j.1467-9892.1994.tb00200.x",
+        "volume": "15",
+        "author": "C Granger",
+        "year": "1994",
+        "unstructured": "Granger, C. & Lin, J.-L. Using the mutual information coefficient to identify lags in nonlinear models. J. Time Ser. Anal. 15, 371–384 (1994).",
+        "journal-title": "J. Time Ser. Anal."
+      },
+      {
+        "key": "79234_CR73",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Borisov, V. et al. Deep neural networks and tabular data: a survey. IEEE Trans. Neural Netw. Learn. Syst. 1–21 https://doi.org/10.1109/TNNLS.2022.3229161 (2022).",
+        "DOI": "10.1109/TNNLS.2022.3229161"
+      },
+      {
+        "key": "79234_CR74",
+        "doi-asserted-by": "publisher",
+        "first-page": "507",
+        "DOI": "10.52202/068431-0037",
+        "volume": "35",
+        "author": "L Grinsztajn",
+        "year": "2022",
+        "unstructured": "Grinsztajn, L., Oyallon, E. & Varoquaux, G. Why do tree-based models still outperform deep learning on typical tabular data? Adv. Neural Inf. Process. Syst. 35, 507–520 (2022).",
+        "journal-title": "Adv. Neural Inf. Process. Syst."
+      },
+      {
+        "key": "79234_CR75",
+        "doi-asserted-by": "publisher",
+        "first-page": "S95",
+        "DOI": "10.1093/femsre/fux031",
+        "volume": "41",
+        "author": "MC Dzialo",
+        "year": "2017",
+        "unstructured": "Dzialo, M. C., Park, R., Steensels, J., Lievens, B. & Verstrepen, K. J. Physiology, ecology and industrial applications of aroma formation in yeast. FEMS Microbiol. Rev. 41, S95–S128 (2017).",
+        "journal-title": "FEMS Microbiol. Rev."
+      },
+      {
+        "key": "79234_CR76",
+        "doi-asserted-by": "publisher",
+        "first-page": "313",
+        "DOI": "10.1016/j.yrtph.2007.12.008",
+        "volume": "50",
+        "author": "DW Lachenmeier",
+        "year": "2008",
+        "unstructured": "Lachenmeier, D. W., Haupt, S. & Schulz, K. Defining maximum levels of higher alcohols in alcoholic beverages and surrogate alcohol products. Regul. Toxicol. Pharmacol. 50, 313–321 (2008).",
+        "journal-title": "Regul. Toxicol. Pharmacol."
+      },
+      {
+        "key": "79234_CR77",
+        "doi-asserted-by": "publisher",
+        "first-page": "3057",
+        "DOI": "10.1021/jf035149j",
+        "volume": "52",
+        "author": "Y Tan",
+        "year": "2004",
+        "unstructured": "Tan, Y. & Siebert, K. J. Quantitative structure−activity relationship modeling of alcohol, ester, aldehyde, and ketone flavor thresholds in beer from molecular features. J. Agric. Food Chem. 52, 3057–3064 (2004).",
+        "journal-title": "J. Agric. Food Chem."
+      },
+      {
+        "key": "79234_CR78",
+        "doi-asserted-by": "publisher",
+        "first-page": "203",
+        "DOI": "10.1007/s10068-021-01026-3",
+        "volume": "31",
+        "author": "SM Lee",
+        "year": "2022",
+        "unstructured": "Lee, S. M., Pyeon, Y.-K., Chung, M. S. & Kim, Y.-S. Determination of methanol and fusel oils in various types of wines distributed in Korea. Food Sci. Biotechnol. 31, 203–209 (2022).",
+        "journal-title": "Food Sci. Biotechnol."
+      },
+      {
+        "key": "79234_CR79",
+        "doi-asserted-by": "publisher",
+        "first-page": "575",
+        "DOI": "10.1134/S1061934807060147",
+        "volume": "62",
+        "author": "SA Savchuk",
+        "year": "2007",
+        "unstructured": "Savchuk, S. A., Kolesov, G. M. & Nuzhnyi, V. P. Chromatographic study of the chemical composition and potential toxicity of spirits and alcoholic beverages. J. Anal. Chem. 62, 575–582 (2007).",
+        "journal-title": "J. Anal. Chem."
+      },
+      {
+        "key": "79234_CR80",
+        "first-page": "248",
+        "volume": "74",
+        "author": "LA Wilson",
+        "year": "1991",
+        "unstructured": "Wilson, L. A., Ding, J. H. & Woods, A. E. Gas chromatographic determination and pattern recognition analysis of methanol and fusel oil concentrations in whiskeys. J. Assoc. Off. Anal. Chem. 74, 248–256 (1991).",
+        "journal-title": "J. Assoc. Off. Anal. Chem."
+      },
+      {
+        "key": "79234_CR81",
+        "unstructured": "National Institutes of Health. Office of Dietary Supplements—Niacin. https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/."
+      },
+      {
+        "key": "79234_CR82",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Tiefenbacher, K. F. Technology of main ingredients—sweeteners and lipids. In Wafer and Waffle (ed. Tiefenbacher, K. F.) Ch. 3, 123–225 (Academic Press, 2017). https://doi.org/10.1016/B978-0-12-809438-9.00003-X.",
+        "DOI": "10.1016/B978-0-12-809438-9.00003-X"
+      },
+      {
+        "key": "79234_CR83",
+        "doi-asserted-by": "publisher",
+        "first-page": "176",
+        "DOI": "10.58430/jib.v129i3.27",
+        "volume": "129",
+        "author": "P Michiels",
+        "year": "2023",
+        "unstructured": "Michiels, P., Debyser, W., Courtin, C. & Langenaeken, N. Filtration enzymes applied during mashing affect beer composition and viscosity. J. Inst. Brew. 129, 176–191 (2023).",
+        "journal-title": "J. Inst. Brew."
+      },
+      {
+        "key": "79234_CR84",
+        "doi-asserted-by": "publisher",
+        "first-page": "117",
+        "DOI": "10.1016/j.foodqual.2018.11.015",
+        "volume": "73",
+        "author": "SR Jaeger",
+        "year": "2019",
+        "unstructured": "Jaeger, S. R. et al. Supplementing hedonic and sensory consumer research on beer with cognitive and emotional measures, and additional insights via consumer segmentation. Food Qual. Prefer. 73, 117–134 (2019).",
+        "journal-title": "Food Qual. Prefer."
+      },
+      {
+        "key": "79234_CR85",
+        "first-page": "49",
+        "volume": "73",
+        "author": "C Chaya",
+        "year": "2015",
+        "unstructured": "Chaya, C., Pacoud, J., Ng, M., Fenton, A. & Hort, J. Measuring the emotional response to beer and the relative impact of sensory and packaging cues. J. Am. Soc. Brew. Chem. 73, 49–60 (2015).",
+        "journal-title": "J. Am. Soc. Brew. Chem."
+      },
+      {
+        "key": "79234_CR86",
+        "doi-asserted-by": "publisher",
+        "first-page": "523",
+        "DOI": "10.1016/j.talanta.2013.09.027",
+        "volume": "117",
+        "author": "N Moreira",
+        "year": "2013",
+        "unstructured": "Moreira, N., Meireles, S., Brandão, T. & de Pinho, P. G. Optimization of the HS-SPME–GC–IT/MS method using a central composite design for volatile carbonyl compounds determination in beers. Talanta 117, 523–531 (2013).",
+        "journal-title": "Talanta"
+      },
+      {
+        "key": "79234_CR87",
+        "first-page": "266",
+        "volume": "73",
+        "author": "RM Ortiz",
+        "year": "2015",
+        "unstructured": "Ortiz, R. M. Analysis of selected aldehydes in packaged beer by solid-phase microextraction (SPME)–gas chromatography (GC)–negative chemical ionization mass spectrometry (NCIMS). J. Am. Soc. Brew. Chem. 73, 266–274 (2015).",
+        "journal-title": "J. Am. Soc. Brew. Chem."
+      },
+      {
+        "key": "79234_CR88",
+        "doi-asserted-by": "publisher",
+        "first-page": "5061",
+        "DOI": "10.1016/j.chroma.2009.04.077",
+        "volume": "1216",
+        "author": "D Saison",
+        "year": "2009",
+        "unstructured": "Saison, D., De Schutter, D. P., Delvaux, F. & Delvaux, F. R. Determination of carbonyl compounds in beer by derivatisation and headspace solid-phase microextraction in combination with gas chromatography and mass spectrometry. J. Chromatogr. A 1216, 5061–5068 (2009).",
+        "journal-title": "J. Chromatogr. A"
+      },
+      {
+        "key": "79234_CR89",
+        "doi-asserted-by": "publisher",
+        "first-page": "133863",
+        "DOI": "10.1016/j.foodchem.2022.133863",
+        "volume": "398",
+        "author": "R Wauters",
+        "year": "2023",
+        "unstructured": "Wauters, R. et al. Novel Saccharomyces cerevisiae variants slow down the accumulation of staling aldehydes and improve beer shelf-life. Food Chem. 398, 133863 (2023).",
+        "journal-title": "Food Chem."
+      },
+      {
+        "key": "79234_CR90",
+        "doi-asserted-by": "publisher",
+        "first-page": "1415",
+        "DOI": "10.1111/oik.07301",
+        "volume": "129",
+        "author": "T Goelen",
+        "year": "2020",
+        "unstructured": "Goelen, T. et al. Bacterial phylogeny predicts volatile organic compound composition and olfactory response of an aphid parasitoid. Oikos 129, 1415–1428 (2020).",
+        "journal-title": "Oikos"
+      },
+      {
+        "key": "79234_CR91",
+        "doi-asserted-by": "publisher",
+        "first-page": "104839",
+        "DOI": "10.1016/j.cropro.2019.05.033",
+        "volume": "124",
+        "author": "T Reher",
+        "year": "2019",
+        "unstructured": "Reher, T. et al. Evaluation of hop (Humulus lupulus) as a repellent for the management of Drosophila suzukii. Crop Prot. 124, 104839 (2019).",
+        "journal-title": "Crop Prot."
+      },
+      {
+        "key": "79234_CR92",
+        "doi-asserted-by": "publisher",
+        "first-page": "770",
+        "DOI": "10.1016/S1044-0305(99)00047-1",
+        "volume": "10",
+        "author": "SE Stein",
+        "year": "1999",
+        "unstructured": "Stein, S. E. An integrated method for spectrum extraction and compound identification from gas chromatography/mass spectrometry data. J. Am. Soc. Mass Spectrom. 10, 770–781 (1999).",
+        "journal-title": "J. Am. Soc. Mass Spectrom."
+      },
+      {
+        "key": "79234_CR93",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lee, Y. Rönnegård, L. & Noh, M. Double HGLMs - Using the dhglm Package. In Data Analysis Using Hierarchical Generalized Linear Models with R. vol 1, 165–204 (Chapman and Hall/CRC, 2017).",
+        "DOI": "10.1201/9781315211060-1"
+      },
+      {
+        "key": "79234_CR94",
+        "unstructured": "Christensen, R. H. B. ordinal—Regression Models for Ordinal Data. (2023)."
+      },
+      {
+        "key": "79234_CR95",
+        "doi-asserted-by": "publisher",
+        "first-page": "772",
+        "DOI": "10.21105/joss.00772",
+        "volume": "3",
+        "author": "D Lüdecke",
+        "year": "2018",
+        "unstructured": "Lüdecke, D. ggeffects: tidy data frames of marginal effects from regression models. J. Open Source Softw. 3, 772 (2018).",
+        "journal-title": "J. Open Source Softw."
+      },
+      {
+        "key": "79234_CR96",
+        "unstructured": "RateBeer score calculation guide. RateBeer https://www.ratebeer.com/our-scores (2024)."
+      },
+      {
+        "key": "79234_CR97",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Davison, A. C. & Hinkley, D. V. Bootstrap Methods and Their Applications (Cambridge University Press, 1997).",
+        "DOI": "10.1017/CBO9780511802843"
+      },
+      {
+        "key": "79234_CR98",
+        "unstructured": "Canty, A. & Ripley, B. D. boot: Bootstrap R (S-Plus) Functions. R Package Version 1.3-28.1 https://cran.r-project.org/web/packages/boot/boot.pdf (2024)."
+      },
+      {
+        "key": "79234_CR99",
+        "unstructured": "R. Core Team. R: A Language and Environment for Statistical Computing (R Foundation for Statistical Computing, 2025)."
+      },
+      {
+        "key": "79234_CR100",
+        "unstructured": "Christensen, R. H. B. & Brockhoff, P. B. sensR: Thurstonian Models for Sensory Discrimination. (2023)."
+      },
+      {
+        "key": "79234_CR101",
+        "unstructured": "Alina Beygelzimer et al. FNN: Fast Nearest Neighbor Search Algorithms and Applications https://github.com/aigorahub/sensR (2024)."
+      },
+      {
+        "key": "79234_CR102",
+        "first-page": "2825",
+        "volume": "12",
+        "author": "F Pedregosa",
+        "year": "2011",
+        "unstructured": "Pedregosa, F. et al. Scikit-learn: machine learning in Python. J. Mach. Learn. Res. 12, 2825–2830 (2011).",
+        "journal-title": "J. Mach. Learn. Res."
+      },
+      {
+        "key": "79234_CR103",
+        "doi-asserted-by": "publisher",
+        "first-page": "357",
+        "DOI": "10.1038/s41586-020-2649-2",
+        "volume": "585",
+        "author": "Harris",
+        "year": "2020",
+        "unstructured": "Harris et al. Array programming with NumPy. Nature 585, 357–362 (2020).",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "79234_CR104",
+        "unstructured": "McKinney, W. et al. pandas: Powerful data structures for data analysis, time series, and statistics. Python https://pandas.pydata.org/ (2024)."
+      },
+      {
+        "key": "79234_CR105",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Keany, E. BorutaShap: a wrapper feature selection method which combines the Boruta feature selection algorithm with Shapley values. Zenodo https://doi.org/10.5281/zenodo.4247618 (2020).",
+        "DOI": "10.5281/zenodo.4247618"
+      },
+      {
+        "key": "79234_CR106",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Chen, T. & Guestrin, C. XGBoost: a scalable tree boosting system. In Proc. 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, New York, NY, USA, 785–794 https://doi.org/10.1145/2939672.2939785 (2016).",
+        "DOI": "10.1145/2939672.2939785"
+      },
+      {
+        "key": "79234_CR107",
+        "unstructured": "Biecek, P. et al. ibreakdown 0.0.1a4: ibreakdown—model agnostic explanations with interactions https://github.com/ModelOriented/iBreakDown (2019)."
+      },
+      {
+        "key": "79234_CR108",
+        "doi-asserted-by": "publisher",
+        "first-page": "1686",
+        "DOI": "10.21105/joss.01686",
+        "volume": "4",
+        "author": "H Wickham",
+        "year": "2019",
+        "unstructured": "Wickham, H. et al. Welcome to the tidyverse. J. Open Source Softw. 4, 1686 (2019).",
+        "journal-title": "J. Open Source Softw."
+      },
+      {
+        "key": "79234_CR109",
+        "unstructured": "O’Leary, R. Method of Analysis for Correcting Dissolved CO2 Content for Specific Gravity and Alcohol Variations in Beer—Creating a Dynamic Henry’s Law Equation (BevSense, LLC, 2008)."
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-79234-w.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-79234-w",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-79234-w.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ],
+      "date-time": "2026-12-01T16:03:29Z",
+      "timestamp": 1796141009000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41467-026-79234-w"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "references-count": 109,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "79234"
+    ],
+    "URL": "https://doi.org/10.1038/s41467-026-79234-w",
+    "relation": {},
+    "ISSN": [
+      "2041-1723"
+    ],
+    "issn-type": [
+      {
+        "value": "2041-1723",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "15 April 2026",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "14 October 2026",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "1 December 2026",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The composition of the mixture, mainly the use of nicotinic acid and piperine to provide a warm sensation, was included in the filing of a patent application: Applicants: VIB vzw and Katholieke Universiteit Leuven; Inventors: Kevin Verstrepen, Michiel Schreurs, Jan Steensels, Stijn Spaepen; Application number: PCT/EP2025/078511; Status of application: PCT phase; European Patent Office. The authors declare no other competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "label": "Competing interests",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics"
+        }
+      }
+    ],
+    "article-number": "12004"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "seeds": [
+    1701,
+    1702,
+    1703
+  ],
+  "seconds": 8.831363699981011,
+  "results": {
+    "1701": {
+      "grouped_prediction": {
+        "random_rows": {
+          "shared_batches_per_fold": [
+            11,
+            12,
+            11,
+            12
+          ],
+          "scores": {
+            "mean": {
+              "macro_r2": -0.012513855199480192,
+              "macro_mae": 2.6855948006807835
+            },
+            "ridge": {
+              "macro_r2": 0.9268098240644992,
+              "macro_mae": 0.7036055886779367
+            },
+            "pls2": {
+              "macro_r2": 0.9564454172652784,
+              "macro_mae": 0.5493031538812357
+            }
+          }
+        },
+        "held_out_batches": {
+          "shared_batches_per_fold": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": {
+            "mean": {
+              "macro_r2": -0.02019663975730031,
+              "macro_mae": 2.700039129722352
+            },
+            "ridge": {
+              "macro_r2": 0.555980053235828,
+              "macro_mae": 1.7817146601915133
+            },
+            "pls2": {
+              "macro_r2": 0.5561738731000303,
+              "macro_mae": 1.7755992440500232
+            }
+          }
+        }
+      },
+      "offline_design": {
+        "unbounded_by_data": {
+          "x": 3.0,
+          "proxy": 3.58094882482992,
+          "oracle": -5.002500000000001
+        },
+        "observed_range": {
+          "x": 0.9700000000000002,
+          "proxy": 1.3851754412676727,
+          "oracle": 0.8235999999999999
+        }
+      }
+    },
+    "1702": {
+      "grouped_prediction": {
+        "random_rows": {
+          "shared_batches_per_fold": [
+            12,
+            12,
+            11,
+            11
+          ],
+          "scores": {
+            "mean": {
+              "macro_r2": -0.019118698372759257,
+              "macro_mae": 2.4745078424801377
+            },
+            "ridge": {
+              "macro_r2": 0.9181997758165208,
+              "macro_mae": 0.6644110624842323
+            },
+            "pls2": {
+              "macro_r2": 0.9487256070571508,
+              "macro_mae": 0.5263915251310509
+            }
+          }
+        },
+        "held_out_batches": {
+          "shared_batches_per_fold": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": {
+            "mean": {
+              "macro_r2": -0.18399435832234526,
+              "macro_mae": 2.678092824551749
+            },
+            "ridge": {
+              "macro_r2": 0.3634854063213219,
+              "macro_mae": 1.9741054793473138
+            },
+            "pls2": {
+              "macro_r2": 0.3875207516174058,
+              "macro_mae": 1.938939517651668
+            }
+          }
+        }
+      },
+      "offline_design": {
+        "unbounded_by_data": {
+          "x": 3.0,
+          "proxy": 3.623439705258817,
+          "oracle": -5.002500000000001
+        },
+        "observed_range": {
+          "x": 0.9300000000000002,
+          "proxy": 1.3316526864492542,
+          "oracle": 0.8555999999999999
+        }
+      }
+    },
+    "1703": {
+      "grouped_prediction": {
+        "random_rows": {
+          "shared_batches_per_fold": [
+            12,
+            12,
+            11,
+            12
+          ],
+          "scores": {
+            "mean": {
+              "macro_r2": -0.011367866329126008,
+              "macro_mae": 2.634421159615948
+            },
+            "ridge": {
+              "macro_r2": 0.9373011499444747,
+              "macro_mae": 0.6745681578653714
+            },
+            "pls2": {
+              "macro_r2": 0.9580580573102669,
+              "macro_mae": 0.5524434127340293
+            }
+          }
+        },
+        "held_out_batches": {
+          "shared_batches_per_fold": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": {
+            "mean": {
+              "macro_r2": -0.09226012804706889,
+              "macro_mae": 2.7180854388008377
+            },
+            "ridge": {
+              "macro_r2": 0.458614049238915,
+              "macro_mae": 1.8164396353365613
+            },
+            "pls2": {
+              "macro_r2": 0.4682343638174203,
+              "macro_mae": 1.795532973208427
+            }
+          }
+        }
+      },
+      "offline_design": {
+        "unbounded_by_data": {
+          "x": 3.0,
+          "proxy": 3.4581827516208894,
+          "oracle": -5.002500000000001
+        },
+        "observed_range": {
+          "x": 0.9100000000000001,
+          "proxy": 1.2915766091683178,
+          "oracle": 0.8704
+        }
+      }
+    }
+  }
+}

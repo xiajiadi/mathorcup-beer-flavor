@@ -1,0 +1,3 @@
+方向,样本数,MMD(迁移前),MMD(迁移后),缺陷压回总数
+Pils/Lager → Tripel,11,0.2341,0.0475,6
+Tripel → Pils/Lager,28,0.2341,0.0432,0

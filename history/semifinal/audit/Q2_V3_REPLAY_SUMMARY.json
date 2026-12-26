@@ -1,0 +1,61 @@
+{
+  "status": "complete",
+  "n_beers": 250,
+  "n_raw_features": 253,
+  "n_style_features": 22,
+  "n_candidates": 217,
+  "n_targets": 50,
+  "n_replicates": 200,
+  "n_estimators": 40,
+  "permutation_repeats": 3,
+  "selector": "mean candidate rank across same-fit ExtraTrees MDI, OOB mean-absolute TreeSHAP, and style-conditional OOB permutation delta-MSE; lower is preferred",
+  "pure_mdi_baseline": "same 200 fitted models and same bootstrap draws; top 3 by candidate-only MDI",
+  "oob_prediction_note": "Repeated stratified-bootstrap out-of-bag ensemble; each prediction uses fits whose bootstrap draw excluded that beer. Descriptive, not an independent outer-CV estimate.",
+  "stability_note": "Resampling selection frequencies and within-target pairwise Jaccard; no classical stability-selection false-discovery guarantee.",
+  "mean_mdi_pairwise_jaccard": 0.19400371859296484,
+  "mean_consensus_pairwise_jaccard": 0.15374442211055275,
+  "mean_paired_target_gain": -0.040259296482412055,
+  "gain_target_quantiles_025_975": [
+    -0.243067336683417,
+    0.04864849246231156
+  ],
+  "passes_research_expectation": false,
+  "median_target_oob_ensemble_r2": 0.22493816333242328,
+  "legacy_q2_bootstrap_sha256_before": {
+    "q2_bootstrap_importance_long.csv": "192c2369644dd6c66051ab97171ad72b1d818ae31598b65e731e6dfda26f322d",
+    "q2_bootstrap_indices.npz": "e134ca9b221c5268fed7646e4a7abb27e1004a9b2ea2be5f9c2a4873c396c710",
+    "q2_bootstrap_progress.json": "56090ddc3349e6b01861f660179eac1aa74b701c64e8f3adb47921d6f59eb06c",
+    "q2_bootstrap_top3_compounds.csv": "33b0c7edf2b1aa5ab237678221c786a290317204aa5710eb301fc5854f762398",
+    "q2_bootstrap_jaccard_by_target.csv": "18cea669690e659422af9adfa9d2327bb13eacd7a862fdeba2acc86250a078da",
+    "q2_bootstrap_module_stability.csv": "db50ee5e317c70d0df1546df0ae7cb29d1719c02375eb862ffaff53055ee9459"
+  },
+  "legacy_q2_bootstrap_sha256_after": {
+    "q2_bootstrap_importance_long.csv": "192c2369644dd6c66051ab97171ad72b1d818ae31598b65e731e6dfda26f322d",
+    "q2_bootstrap_indices.npz": "e134ca9b221c5268fed7646e4a7abb27e1004a9b2ea2be5f9c2a4873c396c710",
+    "q2_bootstrap_progress.json": "56090ddc3349e6b01861f660179eac1aa74b701c64e8f3adb47921d6f59eb06c",
+    "q2_bootstrap_top3_compounds.csv": "33b0c7edf2b1aa5ab237678221c786a290317204aa5710eb301fc5854f762398",
+    "q2_bootstrap_jaccard_by_target.csv": "18cea669690e659422af9adfa9d2327bb13eacd7a862fdeba2acc86250a078da",
+    "q2_bootstrap_module_stability.csv": "db50ee5e317c70d0df1546df0ae7cb29d1719c02375eb862ffaff53055ee9459"
+  },
+  "legacy_q2_bootstrap_unchanged": true,
+  "calculation_runtime_seconds": 2610.696671199985,
+  "legacy_100_candidate_mdi_max_abs_diff": 1.4651804547405334e-08,
+  "legacy_100_draws_identical": true,
+  "mean_module_pairwise_jaccard": 0.44679162479061973,
+  "verification_status": "passed",
+  "old_100_mdi_mean_jaccard": 0.2022509090909091,
+  "final_top3_grade_counts": {
+    "A": 22,
+    "B": 39,
+    "C": 74,
+    "D": 15
+  },
+  "predictability_gate_pass_targets": 45,
+  "old_and_new_top3_overlap_pairs": 72,
+  "old_top3_zero_mdi_frequency": 24,
+  "new_top3_zero_consensus_frequency": 0,
+  "new_top3_nonzero_consensus_frequency": 150,
+  "new_top3_two_method_frequency_median": 0.6525000000000001,
+  "median_target_incremental_skill": 0.0918096860625775,
+  "postprocessing_runtime_seconds": 2.2825667000142857
+}

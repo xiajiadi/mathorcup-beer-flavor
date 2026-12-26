@@ -1,0 +1,42 @@
+panel_col,consumer_col,concept,rho,rho2,spearman_brown,model_r2
+alcohol,taste_alcohol,Alcohol,0.699,0.489,0.823,0.5871094211971964
+bitternes,taste_bitter,Bitterness,0.645,0.415,0.784,0.5107947733146325
+A_malt_cara,aroma_caramel,Malt aroma - caramel,0.599,0.359,0.749,0.2121410770850754
+sweetness,taste_sweet,Sweetness,0.524,0.275,0.688,0.2002529143396334
+F_malt_cara,taste_caramel,Malt taste - caramel,0.521,0.271,0.685,0.2176161089255365
+F_malt_all,taste_malt,Malt taste,0.506,0.256,0.672,
+X4vg,aroma_clove,4-vinyl guaiacol,0.491,0.241,0.659,0.1353937334468824
+acidity,taste_sour,Acidity,0.461,0.213,0.631,0.6541174463470751
+A_malt_all,aroma_malt,Malt aroma,0.448,0.201,0.619,
+F_hops_all,taste_hoppy,Hops taste,0.446,0.199,0.617,
+A_hops_citrus,aroma_citrus,Hops aroma - citrus,0.395,0.156,0.566,0.1286862764925208
+F_hops_citrus,taste_citrus,Hops taste - citrus,0.366,0.134,0.536,0.1522257333168538
+metallic,taste_metallic,Metallic,0.364,0.132,0.533,0.0798395632887963
+A_hops_all,aroma_hoppy,Hops aroma,0.28,0.078,0.438,
+F_hops_noble,taste_grass,Hops taste - grassy,0.274,0.075,0.43,0.3001955632871131
+A_hops_tropical,aroma_tropical,Hops aroma - tropical fruit,0.263,0.069,0.417,0.1098917628174539
+F_malt_bread,taste_bread,Malt taste - bread,0.246,0.06,0.395,0.1788616695907126
+A_hops_noble,aroma_grass,Hops aroma - grassy,0.239,0.057,0.386,0.2445592719823219
+co2,palate_carbonation,Carbonation,0.237,0.056,0.383,0.2577350828530657
+A_malt_burn,aroma_smoky,Malt aroma - smoked,0.228,0.052,0.372,0.1580955524502466
+barnyard,taste_barnyard,Barnyard,0.199,0.04,0.332,0.0185443345287321
+A_esters_isoaa,aroma_banana,Esters aroma - banana,0.196,0.038,0.328,0.0676036731260399
+F_malt_burn,taste_smoky,Malt taste - smoked,0.187,0.035,0.315,0.2617805434691568
+F_hops_tropical,taste_tropical,Hops taste - tropical fruit,0.18,0.032,0.305,0.1321472656196795
+diacetyl,aroma_buttery,Diacetyl,0.156,0.024,0.27,0.0442734711487324
+A_malt_bread,aroma_bread,Malt aroma - bread,0.14,0.02,0.245,0.1077569320930226
+F_esters_isoaa,taste_banana,Esters taste - banana,0.137,0.019,0.241,0.108079826821944
+F_esters_ethac,taste_fruity,Esters taste - nail polish,0.129,0.017,0.229,0.1756397418734402
+coriander,aroma_coriander,Coriander,0.124,0.015,0.22,0.1213501715531363
+A_esters_all,aroma_estery,Esters aroma,0.121,0.015,0.216,
+A_esters_ethac,aroma_fruity,Esters aroma - nail polish,0.113,0.013,0.203,0.1275876889367391
+A_esters_flower,aroma_flower,Esters aroma - floral,0.108,0.012,0.195,0.0399976989028082
+dms,taste_corn,Dimethyl sulfide,0.085,0.007,0.156,0.0367838193615992
+F_malt_grain,taste_grainy,Malt taste - grain,0.062,0.004,0.118,0.0577619161648479
+F_esters_all,taste_estery,Esters taste,0.062,0.004,0.117,
+F_esters_flower,taste_flower,Esters taste - floral,0.036,0.001,0.07,0.0115870112251649
+A_esters_fruity,aroma_pear,Esters aroma - fruity,0.005,0.0,0.01,0.0464606986984054
+F_hops_woody,taste_woody,Hops taste - woody,0.005,0.0,0.011,0.1256692022419729
+A_hops_woody,aroma_woody,Hops aroma - woody,-0.001,0.0,-0.002,0.051339689720848
+A_malt_grain,aroma_grainy,Malt aroma - grain,-0.003,0.0,-0.006,0.0168768704151153
+F_esters_fruity,taste_pear,Esters taste - fruity,-0.005,0.0,-0.011,0.1149938185824366

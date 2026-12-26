@@ -1,0 +1,16 @@
+target,compound,unit_ok,threshold,oav_median,frac_gt1
+A_malt_grain,citronellol,在校准表,0.0245,8.789,0.924
+A_malt_bread,X2.acetylfuran,无阈值,,,
+A_malt_cara,protein.g.L.,在校准表,1.023933,7.325,0.996
+A_malt_burn,ethyl.hydrocinnamate,无阈值,,,
+A_hops_citrus,isopentyl.butanoate,无阈值,,,
+A_hops_noble,glycerol,在校准表,4.433333,0.575,0.028
+A_esters_flower,lactic_acid.mg.L.,在校准表,416.666667,0.332,0.172
+A_esters_fruity,ortho.cresol,无阈值,,,
+dms,pH,无阈值,,,
+orange,x.methyl.1.octanol,无阈值,,,
+coriander,cis.linalool.oxide,无阈值,,,
+clove,caryophyllene.alcohol,无阈值,,,
+overall,isoamyl_alcohol,在校准表,40.015,1.013,0.516
+F_malt_grain,eugenol,无阈值,,,
+diacetyl,phenethyl_acetate,在校准表,1.763333,0.111,0.0

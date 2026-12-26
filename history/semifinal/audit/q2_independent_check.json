@@ -1,0 +1,123 @@
+{
+  "status": "passed",
+  "checks": {
+    "final_top3": {
+      "rows": 150,
+      "targets": 50,
+      "rows_per_target": 3,
+      "candidate_pool": 217,
+      "all_eligible_compounds": true
+    },
+    "bootstrap_indices": {
+      "replicates": 100,
+      "samples_each": 250,
+      "style_counts_preserved": true,
+      "style_count_map": {
+        "Amber": 12,
+        "Blond": 31,
+        "Brett/cofermented": 6,
+        "Brown": 12,
+        "Brut": 4,
+        "Christmas": 9,
+        "Dubbel": 10,
+        "Faro": 3,
+        "Flanders old brown": 5,
+        "Fruitbeer": 8,
+        "Hoppy": 17,
+        "Kriek": 10,
+        "Lambic": 11,
+        "Low/No alcohol": 8,
+        "Pils/Lager": 11,
+        "Saison": 10,
+        "Scotch": 5,
+        "Stout/Porter": 13,
+        "Strong ale": 18,
+        "Tripel": 28,
+        "West Flanders ale": 7,
+        "Wheat": 12
+      }
+    },
+    "bootstrap_rerank": {
+      "source_rows": 1265000,
+      "candidate_pool_per_target": 217,
+      "selections_recomputed": 15000,
+      "summary_rows": 10850,
+      "summary_frequency_max_abs_error": 0.0,
+      "final_150_frequency_max_abs_error": 0.0,
+      "legacy_top3_flags_used": false
+    },
+    "compound_only_refit": {
+      "targets": 50,
+      "features_per_target": 217,
+      "outer_folds_per_target_feature": 3
+    },
+    "oof_metrics": {
+      "tag_target_groups": 150,
+      "beers_per_group": 250,
+      "recomputed_max_abs_error_r2_rmse_mae": 0.0
+    },
+    "network": {
+      "nodes": 231,
+      "each_node_once": true,
+      "attachment_fields_aligned": 231,
+      "recomputed_correlation_max_abs_error": 6.661338147750939e-16,
+      "recorded_correlation_max_abs_error": 6.661338147750939e-16
+    },
+    "figures": {
+      "count": 9,
+      "formats_each": [
+        "png",
+        "pdf",
+        "svg"
+      ],
+      "files": {
+        "14": {
+          "png": "fig14_q2_network.png",
+          "pdf": "fig14_q2_network.pdf",
+          "svg": "fig14_q2_network.svg"
+        },
+        "15": {
+          "png": "fig15_q2_corr_heatmap.png",
+          "pdf": "fig15_q2_corr_heatmap.pdf",
+          "svg": "fig15_q2_corr_heatmap.svg"
+        },
+        "16": {
+          "png": "fig16_q2_top3_frequency.png",
+          "pdf": "fig16_q2_top3_frequency.pdf",
+          "svg": "fig16_q2_top3_frequency.svg"
+        },
+        "17": {
+          "png": "fig17_q2_target_substitution.png",
+          "pdf": "fig17_q2_target_substitution.pdf",
+          "svg": "fig17_q2_target_substitution.svg"
+        },
+        "18": {
+          "png": "fig18_q2_method_agreement.png",
+          "pdf": "fig18_q2_method_agreement.pdf",
+          "svg": "fig18_q2_method_agreement.svg"
+        },
+        "19": {
+          "png": "fig19_q2_shap_examples.png",
+          "pdf": "fig19_q2_shap_examples.pdf",
+          "svg": "fig19_q2_shap_examples.svg"
+        },
+        "20": {
+          "png": "fig20_q2_style_confounding.png",
+          "pdf": "fig20_q2_style_confounding.pdf",
+          "svg": "fig20_q2_style_confounding.svg"
+        },
+        "21": {
+          "png": "fig21_q2_bootstrap_convergence.png",
+          "pdf": "fig21_q2_bootstrap_convergence.pdf",
+          "svg": "fig21_q2_bootstrap_convergence.svg"
+        },
+        "22": {
+          "png": "fig22_q2_network_sensitivity.png",
+          "pdf": "fig22_q2_network_sensitivity.pdf",
+          "svg": "fig22_q2_network_sensitivity.svg"
+        }
+      }
+    }
+  },
+  "summary": "Q2 candidate eligibility, stratified bootstrap, OOF metrics, correlation/network coverage, and figure exports verified."
+}

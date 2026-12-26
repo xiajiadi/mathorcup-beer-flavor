@@ -1,0 +1,46 @@
+{
+  "version": "v2 pre-smoke",
+  "scope": "exploratory; no full batch authorized at this checkpoint",
+  "pairs": [
+    "Pils/Lager -> Tripel",
+    "Kriek -> Tripel",
+    "Pils/Lager -> Kriek",
+    "Lambic -> Tripel"
+  ],
+  "smoke_sources": [
+    119,
+    230
+  ],
+  "seed": 20261028,
+  "budget": "600 actual Q1 prediction rows per job: 1 anchor + 599 proposals; no cache; solver does not query Q1",
+  "A": {
+    "support": "64 free fields by absolute target training median minus source divided by training robust scale; stable feature index ties",
+    "support_is_engineering_ceiling": true,
+    "smooth_l0_weight": 0.01,
+    "smooth_l0_tau": 0.1,
+    "smooth_l1_weight": 0.02,
+    "squared_step_weight": 0.02,
+    "latent_hard_threshold": 0.05,
+    "solver": "SLSQP and Powell optimize identical smooth latent objective; choose lower finite objective",
+    "proposals": "512 scrambled Sobol + 87 local around selected solver center"
+  },
+  "B": {
+    "conditioning": "fixed/derived coordinates and chemical coordinates whose OT latent values exceed source; covariance-based conditional adjustment of free coordinates",
+    "conditional_lambdas": [
+      0.25,
+      1,
+      4
+    ],
+    "eigen_floor": 1e-07,
+    "proposals": "512 scrambled Sobol + 87 random mixing adjusted OT and conditional minimum-change anchors"
+  },
+  "A_and_B_inverse": "source + empirical_quantile(new latent) - empirical_quantile(source latent); unchanged latent stays source; not an exact distribution pushforward",
+  "C": "unchanged historical three-direction native generator",
+  "constraints": "unchanged original four chemicals, ten proxy risks, source fixed/internal and derived residual, movement >= .01 and fixed empirical trust; selection by best strict feasible distance gain then movement then candidate id; source fallback",
+  "style_B": "post-selection exploratory audit only; not used for method or endpoint selection",
+  "code_sha256": {
+    "methods.py": "3b17319cae156a7c700f20210e7d39638c3a7f9ba6de2c979efd38a768812ad4",
+    "engine.py": "747182be945f832cc9dad0b92b44b0505da7ab6bd3dc0b1098abbc1100a1e623",
+    "run_experiments.py": "7359667116e35607932807f8de2b00c7f0ba9af64de122da325a2ee2cb683d22"
+  }
+}

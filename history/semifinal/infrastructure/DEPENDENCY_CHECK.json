@@ -1,0 +1,121 @@
+{
+  "python": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "D:\\Dev\\projects\\mathorCup\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "disk_free_bytes": 158961684480,
+  "direct_requirements": {
+    "numpy": {
+      "expected": "2.5.4",
+      "actual": "2.5.4",
+      "match": true
+    },
+    "pandas": {
+      "expected": "3.1.0",
+      "actual": "3.1.0",
+      "match": true
+    },
+    "scipy": {
+      "expected": "1.18.1",
+      "actual": "1.18.1",
+      "match": true
+    },
+    "scikit-learn": {
+      "expected": "1.9.1",
+      "actual": "1.9.1",
+      "match": true
+    },
+    "catboost": {
+      "expected": "1.2.10",
+      "actual": "1.2.10",
+      "match": true
+    },
+    "matplotlib": {
+      "expected": "3.11.2",
+      "actual": "3.11.2",
+      "match": true
+    },
+    "networkx": {
+      "expected": "3.7",
+      "actual": "3.7",
+      "match": true
+    },
+    "seaborn": {
+      "expected": "0.13.2",
+      "actual": "0.13.2",
+      "match": true
+    },
+    "joblib": {
+      "expected": "1.6.0",
+      "actual": "1.6.0",
+      "match": true
+    },
+    "threadpoolctl": {
+      "expected": "3.7.0",
+      "actual": "3.7.0",
+      "match": true
+    },
+    "openpyxl": {
+      "expected": "3.1.5",
+      "actual": "3.1.5",
+      "match": true
+    },
+    "Pillow": {
+      "expected": "13.0.0",
+      "actual": "13.0.0",
+      "match": true
+    },
+    "pypdf": {
+      "expected": "6.21.2",
+      "actual": "6.21.2",
+      "match": true
+    }
+  },
+  "successful_imports": [
+    "numpy",
+    "scipy",
+    "pandas",
+    "sklearn",
+    "catboost",
+    "networkx",
+    "openpyxl",
+    "PIL",
+    "joblib",
+    "threadpoolctl",
+    "matplotlib",
+    "seaborn",
+    "pypdf",
+    "optuna"
+  ],
+  "recursive_package_names": [
+    "Pillow",
+    "catboost",
+    "cloudpickle",
+    "contourpy",
+    "cycler",
+    "et-xmlfile",
+    "fonttools",
+    "graphviz",
+    "joblib",
+    "kiwisolver",
+    "matplotlib",
+    "narwhals",
+    "networkx",
+    "numpy",
+    "openpyxl",
+    "packaging",
+    "pandas",
+    "pillow",
+    "plotly",
+    "pyparsing",
+    "pypdf",
+    "python-dateutil",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+    "six",
+    "threadpoolctl",
+    "tzdata"
+  ],
+  "active_transitive_conflicts": [],
+  "scope": "base requirements (optional extras excluded); no clean install"
+}

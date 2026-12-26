@@ -1,0 +1,1412 @@
+{
+  "data": [
+    {
+      "id": "10.5281/zenodo.10441668",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.10441668",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Michiel",
+            "familyName": "Schreurs",
+            "name": "Schreurs, Michiel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-9449-5619"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Supinya",
+            "familyName": "Piampongsant",
+            "name": "Piampongsant, Supinya",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-5727-3523"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Miguel",
+            "familyName": "Roncoroni",
+            "name": "Roncoroni, Miguel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7461-1427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Lloyd",
+            "familyName": "Cool",
+            "name": "Cool, Lloyd",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-9936-3124"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Beatriz Herrera",
+            "familyName": "Malaver",
+            "name": "Malaver, Beatriz Herrera",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Christophe",
+            "familyName": "Vanderaa",
+            "name": "Vanderaa, Christophe",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7443-5427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Florian",
+            "familyName": "Thesseling",
+            "name": "Thesseling, Florian",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7868-6204"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Lukasz",
+            "familyName": "Kreft",
+            "name": "Kreft, Lukasz",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7620-4657"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Alexander",
+            "familyName": "Botzki",
+            "name": "Botzki, Alexander",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-6691-4233"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Philippe",
+            "familyName": "Malcorps",
+            "name": "Malcorps, Philippe",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Luk",
+            "familyName": "Daenen",
+            "name": "Daenen, Luk",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Tom",
+            "familyName": "Wenseleers",
+            "name": "Wenseleers, Tom",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-1434-861X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Kevin J.",
+            "familyName": "Verstrepen",
+            "name": "Verstrepen, Kevin J.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-3077-6219"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from: Predicting and improving complex beer flavor through machine learning"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-29",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "ScholarlyArticle",
+          "resourceTypeGeneral": "Text",
+          "citeproc": "article-journal",
+          "bibtex": "article",
+          "ris": "RPRT",
+          "resourceType": "Data paper"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.10441669",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.10653704",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23765927",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23624915",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "resourceTypeGeneral": "Collection",
+            "relatedIdentifier": "2041-1723",
+            "relatedIdentifierType": "ISSN"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This repository contains all the supplemental files and scripts for the Nature Communications paper 'Predicting and Improving Complex Beer Flavor through Machine Learning'.Init_modeling.py\n\nHelper script that contains some functions for model performance evaluation and storage.\n\n \n\nJupyter Notebook for training machine learning models.ipynb\n\nJupyter notebook containing the code to train the 10 different machine learning models of the research article, including hyperparameter optimization and model performance evaluation.\n\nThe 10 models included are:\n\n\n\nLinear regression\n\nLasso regression\n\nPartial least squares regression\n\nRandom Forest regression\n\nExtra-trees regression\n\nAdaboosted regression\n\nGradient boosting regression\n\nXGBoosting regression\n\nSupport vector regression\n\nMulti-layered perception\n\n\n \n\nMachine learning models transcript.py\n\nA direct copy of the Jupyter Notebook, as a regular Python script.\n\n \n\nMain figure generator.Rmd\n\nR Markdown file that generates the figures from the paper's main text.\n\n \n\nSensory data quality control - ANOVA on repeated samples.Rmd\n\nR Markdown file that performs ANOVA on the beer samples that were repeated in multiple sessions with the trained panel.\n\n \n\nSupplemental Figure generator.Rmd\n\nR Markdown file that generates the supplemental figures of the paper.\n\n \n\nSupplemental Files and Figure source files.xlsx\n\nExcel file containing all the supplemental files and tables, and the raw data underlying every figure (main and supplemental) in the manuscript.\n\n \n\nRaw sensory data anonymized.csv\n\nA CSV file containing the raw, unprocessed scores of our panel per panelist for each beer.\n\nThis corresponds to the anonymized version of \"Raw_Sensory_data_Trained_panel.csv\", which is referenced in one of the scripts.\n\nNOTE: A previous version of this depository (v4) contained mislabeled sample ID's. The latest version (v5) contains the correct file IDs.\n\n \n\nRateBeer_Appreciation_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting RateBeer Appreciation from chemical composition (Python version 3.9.16).\n\n \n\nRateBeer_Full_Model_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting all RateBeer scores, from beer chemical composition (Python version 3.9.16).\n\n \n\nSHAP analysis.ipynb\n\nJupyter Notebook that performs SHAP analysis on the models. It also extracts the SHAP values in a CSV file to make a customized SHAP plot in R with the \"Main Figure Generator.Rmd\" script.\n\n \n\nPartial Dependence Plots with SHAP.ipynb\n\nJupyter Notebook that generates Partial Dependence Plots of your model for compounds of your choice.\n\n \n\n \n\nSYSTEM REQUIREMENTS\n\nAny operating system capable of running Python v3.9.16 and R v4.2.2\n\nPython v3.9.16 packages:\n\nanaconda    2023.07conda    23.5.0joblib    1.2.0numpy    1.24.3pandas    1.5.3scikit-learn    1.2.2seaborn    0.12.2shap    0.41.0xgboost    1.7.3\n\nR v4.2.2 packages:factoextra    1.0.7forcats    1.0.0ggbeeswarm    0.7.1ggpmisc    0.5.2ggpubr    0.6.0ggsignif    0.6.4ggtext    0.1.2grid    4.2.2gridExtra    2.3Hmisc    4.8.0naniar    1.0.0psycho    0.6.1RColorBrewer    1.1.3shapes    1.2.7stats    4.2.2svglite    2.1.1tidyquant    1.0.6tidyverse    2.0.0\n\n \n\nINSTALLATION GUIDE\n\nDownload and install Python from Python or Anaconda.Download and install R from CRAN.\n\nPackages are installed with the built-in package installers.\n\n \n\nDEMO / INSTRUCTIONS FOR USE\n\nAll available data is included in the file \"Supplemental Files and Figure source files.xlsx\".Open the worksheet of your choise and save this as a .CSV file.\n\nAll scripts refer to the corresponding worksheet names whenever the data is required.\n\nThe expected output is identical to the figures, tables and supplemental files presented in the manuscript."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.10441668",
+        "contentUrl": null,
+        "metadataVersion": 8,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 3,
+        "versionOfCount": 0,
+        "created": "2024-01-15T13:55:41Z",
+        "registered": "2024-01-15T13:55:41Z",
+        "published": null,
+        "updated": "2026-10-29T13:00:40Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23765927",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23765927",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:23765927",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Michiel",
+            "familyName": "Schreurs",
+            "name": "Schreurs, Michiel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-9449-5619"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Supinya",
+            "familyName": "Piampongsant",
+            "name": "Piampongsant, Supinya",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-5727-3523"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Miguel",
+            "familyName": "Roncoroni",
+            "name": "Roncoroni, Miguel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7461-1427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Lloyd",
+            "familyName": "Cool",
+            "name": "Cool, Lloyd",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-9936-3124"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Beatriz Herrera",
+            "familyName": "Malaver",
+            "name": "Malaver, Beatriz Herrera",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Christophe",
+            "familyName": "Vanderaa",
+            "name": "Vanderaa, Christophe",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7443-5427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Florian",
+            "familyName": "Thesseling",
+            "name": "Thesseling, Florian",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7868-6204"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Lukasz",
+            "familyName": "Kreft",
+            "name": "Kreft, Lukasz",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7620-4657"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Alexander",
+            "familyName": "Botzki",
+            "name": "Botzki, Alexander",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-6691-4233"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Philippe",
+            "familyName": "Malcorps",
+            "name": "Malcorps, Philippe",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Luk",
+            "familyName": "Daenen",
+            "name": "Daenen, Luk",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Tom",
+            "familyName": "Wenseleers",
+            "name": "Wenseleers, Tom",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-1434-861X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Kevin J.",
+            "familyName": "Verstrepen",
+            "name": "Verstrepen, Kevin J.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-3077-6219"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from: Predicting and improving complex beer flavor through machine learning"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-29",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "ScholarlyArticle",
+          "resourceTypeGeneral": "Text",
+          "citeproc": "article-journal",
+          "bibtex": "article",
+          "ris": "RPRT",
+          "resourceType": "Data paper"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.10441668",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "resourceTypeGeneral": "Collection",
+            "relatedIdentifier": "2041-1723",
+            "relatedIdentifierType": "ISSN"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This repository contains all the supplemental files and scripts for the Nature Communications paper 'Predicting and Improving Complex Beer Flavor through Machine Learning'.Init_modeling.py\n\nHelper script that contains some functions for model performance evaluation and storage.\n\n \n\nJupyter Notebook for training machine learning models.ipynb\n\nJupyter notebook containing the code to train the 10 different machine learning models of the research article, including hyperparameter optimization and model performance evaluation.\n\nThe 10 models included are:\n\n\n\nLinear regression\n\nLasso regression\n\nPartial least squares regression\n\nRandom Forest regression\n\nExtra-trees regression\n\nAdaboosted regression\n\nGradient boosting regression\n\nXGBoosting regression\n\nSupport vector regression\n\nMulti-layered perception\n\n\n \n\nMachine learning models transcript.py\n\nA direct copy of the Jupyter Notebook, as a regular Python script.\n\n \n\nMain figure generator.Rmd\n\nR Markdown file that generates the figures from the paper's main text.\n\n \n\nSensory data quality control - ANOVA on repeated samples.Rmd\n\nR Markdown file that performs ANOVA on the beer samples that were repeated in multiple sessions with the trained panel.\n\n \n\nSupplemental Figure generator.Rmd\n\nR Markdown file that generates the supplemental figures of the paper.\n\n \n\nSupplemental Files and Figure source files.xlsx\n\nExcel file containing all the supplemental files and tables, and the raw data underlying every figure (main and supplemental) in the manuscript.\n\n \n\nRaw sensory data anonymized.csv\n\nA CSV file containing the raw, unprocessed scores of our panel per panelist for each beer.\n\nThis corresponds to the anonymized version of \"Raw_Sensory_data_Trained_panel.csv\", which is referenced in one of the scripts.\n\nNOTE: A previous version of this depository (v4) contained mislabeled sample ID's. The latest version (v5) contains the correct file IDs.\n\n \n\nRateBeer_Appreciation_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting RateBeer Appreciation from chemical composition (Python version 3.9.16).\n\n \n\nRateBeer_Full_Model_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting all RateBeer scores, from beer chemical composition (Python version 3.9.16).\n\n \n\nSHAP analysis.ipynb\n\nJupyter Notebook that performs SHAP analysis on the models. It also extracts the SHAP values in a CSV file to make a customized SHAP plot in R with the \"Main Figure Generator.Rmd\" script.\n\n \n\nPartial Dependence Plots with SHAP.ipynb\n\nJupyter Notebook that generates Partial Dependence Plots of your model for compounds of your choice.\n\n \n\n \n\nSYSTEM REQUIREMENTS\n\nAny operating system capable of running Python v3.9.16 and R v4.2.2\n\nPython v3.9.16 packages:\n\nanaconda    2023.07conda    23.5.0joblib    1.2.0numpy    1.24.3pandas    1.5.3scikit-learn    1.2.2seaborn    0.12.2shap    0.41.0xgboost    1.7.3\n\nR v4.2.2 packages:factoextra    1.0.7forcats    1.0.0ggbeeswarm    0.7.1ggpmisc    0.5.2ggpubr    0.6.0ggsignif    0.6.4ggtext    0.1.2grid    4.2.2gridExtra    2.3Hmisc    4.8.0naniar    1.0.0psycho    0.6.1RColorBrewer    1.1.3shapes    1.2.7stats    4.2.2svglite    2.1.1tidyquant    1.0.6tidyverse    2.0.0\n\n \n\nINSTALLATION GUIDE\n\nDownload and install Python from Python or Anaconda.Download and install R from CRAN.\n\nPackages are installed with the built-in package installers.\n\n \n\nDEMO / INSTRUCTIONS FOR USE\n\nAll available data is included in the file \"Supplemental Files and Figure source files.xlsx\".Open the worksheet of your choise and save this as a .CSV file.\n\nAll scripts refer to the corresponding worksheet names whenever the data is required.\n\nThe expected output is identical to the figures, tables and supplemental files presented in the manuscript."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23765927",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-10-29T13:00:39Z",
+        "registered": "2026-10-29T13:00:40Z",
+        "published": null,
+        "updated": "2026-10-29T13:00:40Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23624915",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23624915",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:23624915",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Michiel",
+            "familyName": "Schreurs",
+            "name": "Schreurs, Michiel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-9449-5619"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Supinya",
+            "familyName": "Piampongsant",
+            "name": "Piampongsant, Supinya",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-5727-3523"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Miguel",
+            "familyName": "Roncoroni",
+            "name": "Roncoroni, Miguel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7461-1427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Lloyd",
+            "familyName": "Cool",
+            "name": "Cool, Lloyd",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-9936-3124"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Beatriz Herrera",
+            "familyName": "Malaver",
+            "name": "Malaver, Beatriz Herrera",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Christophe",
+            "familyName": "Vanderaa",
+            "name": "Vanderaa, Christophe",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7443-5427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Florian",
+            "familyName": "Thesseling",
+            "name": "Thesseling, Florian",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7868-6204"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Lukasz",
+            "familyName": "Kreft",
+            "name": "Kreft, Lukasz",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7620-4657"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Alexander",
+            "familyName": "Botzki",
+            "name": "Botzki, Alexander",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-6691-4233"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Philippe",
+            "familyName": "Malcorps",
+            "name": "Malcorps, Philippe",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Luk",
+            "familyName": "Daenen",
+            "name": "Daenen, Luk",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Tom",
+            "familyName": "Wenseleers",
+            "name": "Wenseleers, Tom",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-1434-861X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Kevin J.",
+            "familyName": "Verstrepen",
+            "name": "Verstrepen, Kevin J.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-3077-6219"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from: Predicting and improving complex beer flavor through machine learning"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-24",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "ScholarlyArticle",
+          "resourceTypeGeneral": "Text",
+          "citeproc": "article-journal",
+          "bibtex": "article",
+          "ris": "RPRT",
+          "resourceType": "Data paper"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.10441668",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "resourceTypeGeneral": "Collection",
+            "relatedIdentifier": "2041-1723",
+            "relatedIdentifierType": "ISSN"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This repository contains all the supplemental files and scripts for the Nature Communications paper 'Predicting and Improving Complex Beer Flavor through Machine Learning'.Init_modeling.py\n\nHelper script that contains some functions for model performance evaluation and storage.\n\n \n\nJupyter Notebook for training machine learning models.ipynb\n\nJupyter notebook containing the code to train the 10 different machine learning models of the research article, including hyperparameter optimization and model performance evaluation.\n\nThe 10 models included are:\n\n\n\nLinear regression\n\nLasso regression\n\nPartial least squares regression\n\nRandom Forest regression\n\nExtra-trees regression\n\nAdaboosted regression\n\nGradient boosting regression\n\nXGBoosting regression\n\nSupport vector regression\n\nMulti-layered perception\n\n\n \n\nMachine learning models transcript.py\n\nA direct copy of the Jupyter Notebook, as a regular Python script.\n\n \n\nMain figure generator.Rmd\n\nR Markdown file that generates the figures from the paper's main text.\n\n \n\nSensory data quality control - ANOVA on repeated samples.Rmd\n\nR Markdown file that performs ANOVA on the beer samples that were repeated in multiple sessions with the trained panel.\n\n \n\nSupplemental Figure generator.Rmd\n\nR Markdown file that generates the supplemental figures of the paper.\n\n \n\nSupplemental Files and Figure source files.xlsx\n\nExcel file containing all the supplemental files and tables, and the raw data underlying every figure (main and supplemental) in the manuscript.\n\n \n\nRaw sensory data anonymized.csv\n\nA CSV file containing the raw, unprocessed scores of our panel per panelist for each beer.\n\nThis corresponds to the anonymized version of \"Raw_Sensory_data_Trained_panel.csv\", which is referenced in one of the scripts.\n\n \n\nRateBeer_Appreciation_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting RateBeer Appreciation from chemical composition (Python version 3.9.16).\n\n \n\nRateBeer_Full_Model_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting all RateBeer scores, from beer chemical composition (Python version 3.9.16).\n\n \n\nSHAP analysis.ipynb\n\nJupyter Notebook that performs SHAP analysis on the models. It also extracts the SHAP values in a CSV file to make a customized SHAP plot in R with the \"Main Figure Generator.Rmd\" script.\n\n \n\nPartial Dependence Plots with SHAP.ipynb\n\nJupyter Notebook that generates Partial Dependence Plots of your model for compounds of your choice.\n\n \n\n \n\nSYSTEM REQUIREMENTS\n\nAny operating system capable of running Python v3.9.16 and R v4.2.2\n\nPython v3.9.16 packages:\n\nanaconda    2023.07conda    23.5.0joblib    1.2.0numpy    1.24.3pandas    1.5.3scikit-learn    1.2.2seaborn    0.12.2shap    0.41.0xgboost    1.7.3\n\nR v4.2.2 packages:factoextra    1.0.7forcats    1.0.0ggbeeswarm    0.7.1ggpmisc    0.5.2ggpubr    0.6.0ggsignif    0.6.4ggtext    0.1.2grid    4.2.2gridExtra    2.3Hmisc    4.8.0naniar    1.0.0psycho    0.6.1RColorBrewer    1.1.3shapes    1.2.7stats    4.2.2svglite    2.1.1tidyquant    1.0.6tidyverse    2.0.0\n\n \n\nINSTALLATION GUIDE\n\nDownload and install Python from Python or Anaconda.Download and install R from CRAN.\n\nPackages are installed with the built-in package installers.\n\n \n\nDEMO / INSTRUCTIONS FOR USE\n\nAll available data is included in the file \"Supplemental Files and Figure source files.xlsx\".Open the worksheet of your choise and save this as a .CSV file.\n\nAll scripts refer to the corresponding worksheet names whenever the data is required.\n\nThe expected output is identical to the figures, tables and supplemental files presented in the manuscript."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23624915",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2026-10-24T19:44:06Z",
+        "registered": "2026-10-24T19:44:06Z",
+        "published": null,
+        "updated": "2026-10-26T11:48:14Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.10441669",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.10441669",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:10441669",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Michiel",
+            "familyName": "Schreurs",
+            "name": "Schreurs, Michiel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-9449-5619"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Supinya",
+            "familyName": "Piampongsant",
+            "name": "Piampongsant, Supinya",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-5727-3523"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Miguel",
+            "familyName": "Roncoroni",
+            "name": "Roncoroni, Miguel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7461-1427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Lloyd",
+            "familyName": "Cool",
+            "name": "Cool, Lloyd",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-9936-3124"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Beatriz Herrera",
+            "familyName": "Malaver",
+            "name": "Malaver, Beatriz Herrera",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Christophe",
+            "familyName": "Vanderaa",
+            "name": "Vanderaa, Christophe",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7443-5427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Florian",
+            "familyName": "Thesseling",
+            "name": "Thesseling, Florian",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7868-6204"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Lukasz",
+            "familyName": "Kreft",
+            "name": "Kreft, Lukasz",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7620-4657"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Alexander",
+            "familyName": "Botzki",
+            "name": "Botzki, Alexander",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-6691-4233"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Philippe",
+            "familyName": "Malcorps",
+            "name": "Malcorps, Philippe",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Luk",
+            "familyName": "Daenen",
+            "name": "Daenen, Luk",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Tom",
+            "familyName": "Wenseleers",
+            "name": "Wenseleers, Tom",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-1434-861X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Kevin J.",
+            "familyName": "Verstrepen",
+            "name": "Verstrepen, Kevin J.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-3077-6219"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from: Predicting and improving complex beer flavor through machine learning"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2024,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2024-01-15",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "ScholarlyArticle",
+          "resourceTypeGeneral": "Text",
+          "citeproc": "article-journal",
+          "bibtex": "article",
+          "ris": "RPRT",
+          "resourceType": "Data paper"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.10441668",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "resourceTypeGeneral": "Collection",
+            "relatedIdentifier": "2041-1723",
+            "relatedIdentifierType": "ISSN"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This repository contains all the supplemental files and scripts for the Nature Communications paper 'Predicting and Improving Complex Beer Flavor through Machine Learning'.Init_modeling.py\n\nHelper script that contains some functions for model performance evaluation and storage.\n\n \n\nJupyter Notebook for training machine learning models.ipynb\n\nJupyter notebook containing the code to train the 10 different machine learning models of the research article, including hyperparameter optimization and model performance evaluation.\n\nThe 10 models included are:\n\n\n\nLinear regression\n\nLasso regression\n\nPartial least squares regression\n\nRandom Forest regression\n\nExtra-trees regression\n\nAdaboosted regression\n\nGradient boosting regression\n\nXGBoosting regression\n\nSupport vector regression\n\nMulti-layered perception\n\n\n \n\nMachine learning models transcript.py\n\nA direct copy of the Jupyter Notebook, as a regular Python script.\n\n \n\nMain figure generator.Rmd\n\nR Markdown file that generates the figures from the paper's main text.\n\n \n\nSensory data quality control - ANOVA on repeated samples.Rmd\n\nR Markdown file that performs ANOVA on the beer samples that were repeated in multiple sessions with the trained panel.\n\n \n\nSupplemental Figure generator.Rmd\n\nR Markdown file that generates the supplemental figures of the paper.\n\n \n\nSupplemental Files and Figure source files.xlsx\n\nExcel file containing all the supplemental files and tables, and the raw data underlying every figure (main and supplemental) in the manuscript.\n\n \n\nRateBeer_Appreciation_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting RateBeer Appreciation from chemical composition (Python version 3.9.16).\n\n \n\nRateBeer_Full_Model_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting all RateBeer scores, from beer chemical composition (Python version 3.9.16).\n\n \n\nSHAP analysis.ipynb\n\nJupyter Notebook that performs SHAP analysis on the models. It also extracts the SHAP values in a CSV file to make a customized SHAP plot in R with the \"Main Figure Generator.Rmd\" script.\n\n \n\nPartial Dependence Plots with SHAP.ipynb\n\nJupyter Notebook that generates Partial Dependence Plots of your model for compounds of your choice.\n\n \n\n \n\nSYSTEM REQUIREMENTS\n\nAny operating system capable of running Python v3.9.16 and R v4.2.2\n\nPython v3.9.16 packages:\n\nanaconda    2023.07conda    23.5.0joblib    1.2.0numpy    1.24.3pandas    1.5.3scikit-learn    1.2.2seaborn    0.12.2shap    0.41.0xgboost    1.7.3\n\nR v4.2.2 packages:factoextra    1.0.7forcats    1.0.0ggbeeswarm    0.7.1ggpmisc    0.5.2ggpubr    0.6.0ggsignif    0.6.4ggtext    0.1.2grid    4.2.2gridExtra    2.3Hmisc    4.8.0naniar    1.0.0psycho    0.6.1RColorBrewer    1.1.3shapes    1.2.7stats    4.2.2svglite    2.1.1tidyquant    1.0.6tidyverse    2.0.0\n\n \n\nINSTALLATION GUIDE\n\nDownload and install Python from Python or Anaconda.Download and install R from CRAN.\n\nPackages are installed with the built-in package installers.\n\n \n\nDEMO / INSTRUCTIONS FOR USE\n\nAll available data is included in the file \"Supplemental Files and Figure source files.xlsx\".Open the worksheet of your choise and save this as a .CSV file.\n\nAll scripts refer to the corresponding worksheet names whenever the data is required.\n\nThe expected output is identical to the figures, tables and supplemental files presented in the manuscript."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.10441669",
+        "contentUrl": null,
+        "metadataVersion": 3,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2024-01-15T13:55:41Z",
+        "registered": "2024-01-15T13:55:41Z",
+        "published": null,
+        "updated": "2024-03-27T12:31:00Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.10653704",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.10653704",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:10653704",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Michiel",
+            "familyName": "Schreurs",
+            "name": "Schreurs, Michiel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-9449-5619"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Supinya",
+            "familyName": "Piampongsant",
+            "name": "Piampongsant, Supinya",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-5727-3523"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Miguel",
+            "familyName": "Roncoroni",
+            "name": "Roncoroni, Miguel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7461-1427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Lloyd",
+            "familyName": "Cool",
+            "name": "Cool, Lloyd",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-9936-3124"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Beatriz Herrera",
+            "familyName": "Malaver",
+            "name": "Malaver, Beatriz Herrera",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Christophe",
+            "familyName": "Vanderaa",
+            "name": "Vanderaa, Christophe",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7443-5427"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Florian",
+            "familyName": "Thesseling",
+            "name": "Thesseling, Florian",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7868-6204"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Lukasz",
+            "familyName": "Kreft",
+            "name": "Kreft, Lukasz",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-7620-4657"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB Bioinformatics Core"
+            ],
+            "givenName": "Alexander",
+            "familyName": "Botzki",
+            "name": "Botzki, Alexander",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0001-6691-4233"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Philippe",
+            "familyName": "Malcorps",
+            "name": "Malcorps, Philippe",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Anheuser-Busch InBev (Belgium)"
+            ],
+            "givenName": "Luk",
+            "familyName": "Daenen",
+            "name": "Daenen, Luk",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "KU Leuven"
+            ],
+            "givenName": "Tom",
+            "familyName": "Wenseleers",
+            "name": "Wenseleers, Tom",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-1434-861X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "VIB-KU Leuven Center for Microbiology"
+            ],
+            "givenName": "Kevin J.",
+            "familyName": "Verstrepen",
+            "name": "Verstrepen, Kevin J.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-3077-6219"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from: Predicting and improving complex beer flavor through machine learning"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2024,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2024-01-15",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "ScholarlyArticle",
+          "resourceTypeGeneral": "Text",
+          "citeproc": "article-journal",
+          "bibtex": "article",
+          "ris": "RPRT",
+          "resourceType": "Data paper"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.10441668",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "resourceTypeGeneral": "Collection",
+            "relatedIdentifier": "2041-1723",
+            "relatedIdentifierType": "ISSN"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This repository contains all the supplemental files and scripts for the Nature Communications paper 'Predicting and Improving Complex Beer Flavor through Machine Learning'.Init_modeling.py\n\nHelper script that contains some functions for model performance evaluation and storage.\n\n \n\nJupyter Notebook for training machine learning models.ipynb\n\nJupyter notebook containing the code to train the 10 different machine learning models of the research article, including hyperparameter optimization and model performance evaluation.\n\nThe 10 models included are:\n\n\n\nLinear regression\n\nLasso regression\n\nPartial least squares regression\n\nRandom Forest regression\n\nExtra-trees regression\n\nAdaboosted regression\n\nGradient boosting regression\n\nXGBoosting regression\n\nSupport vector regression\n\nMulti-layered perception\n\n\n \n\nMachine learning models transcript.py\n\nA direct copy of the Jupyter Notebook, as a regular Python script.\n\n \n\nMain figure generator.Rmd\n\nR Markdown file that generates the figures from the paper's main text.\n\n \n\nSensory data quality control - ANOVA on repeated samples.Rmd\n\nR Markdown file that performs ANOVA on the beer samples that were repeated in multiple sessions with the trained panel.\n\n \n\nSupplemental Figure generator.Rmd\n\nR Markdown file that generates the supplemental figures of the paper.\n\n \n\nSupplemental Files and Figure source files.xlsx\n\nExcel file containing all the supplemental files and tables, and the raw data underlying every figure (main and supplemental) in the manuscript.\n\n \n\nRateBeer_Appreciation_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting RateBeer Appreciation from chemical composition (Python version 3.9.16).\n\n \n\nRateBeer_Full_Model_Gradient_Boost_Regressor.pkl\n\nPickled version of the best-performing model for predicting all RateBeer scores, from beer chemical composition (Python version 3.9.16).\n\n \n\nSHAP analysis.ipynb\n\nJupyter Notebook that performs SHAP analysis on the models. It also extracts the SHAP values in a CSV file to make a customized SHAP plot in R with the \"Main Figure Generator.Rmd\" script.\n\n \n\nPartial Dependence Plots with SHAP.ipynb\n\nJupyter Notebook that generates Partial Dependence Plots of your model for compounds of your choice.\n\n \n\n \n\nSYSTEM REQUIREMENTS\n\nAny operating system capable of running Python v3.9.16 and R v4.2.2\n\nPython v3.9.16 packages:\n\nanaconda    2023.07conda    23.5.0joblib    1.2.0numpy    1.24.3pandas    1.5.3scikit-learn    1.2.2seaborn    0.12.2shap    0.41.0xgboost    1.7.3\n\nR v4.2.2 packages:factoextra    1.0.7forcats    1.0.0ggbeeswarm    0.7.1ggpmisc    0.5.2ggpubr    0.6.0ggsignif    0.6.4ggtext    0.1.2grid    4.2.2gridExtra    2.3Hmisc    4.8.0naniar    1.0.0psycho    0.6.1RColorBrewer    1.1.3shapes    1.2.7stats    4.2.2svglite    2.1.1tidyquant    1.0.6tidyverse    2.0.0\n\n \n\nINSTALLATION GUIDE\n\nDownload and install Python from Python or Anaconda.Download and install R from CRAN.\n\nPackages are installed with the built-in package installers.\n\n \n\nDEMO / INSTRUCTIONS FOR USE\n\nAll available data is included in the file \"Supplemental Files and Figure source files.xlsx\".Open the worksheet of your choise and save this as a .CSV file.\n\nAll scripts refer to the corresponding worksheet names whenever the data is required.\n\nThe expected output is identical to the figures, tables and supplemental files presented in the manuscript."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.10653704",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2024-02-13T16:31:09Z",
+        "registered": "2024-02-13T16:31:09Z",
+        "published": null,
+        "updated": "2024-03-27T12:31:00Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "totalPages": 1,
+    "page": 1
+  },
+  "links": {
+    "self": "https://api.datacite.org/dois/?query=titles.title%3A%22Data%20from%3A%20Predicting%20and%20improving%20complex%20beer%20flavor%20through%20machine%20learning%22&page%5Bsize%5D=30"
+  }
+}

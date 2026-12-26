@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-04",
+  "status": "PASS",
+  "checks": {
+    "required_deliverables_present": true,
+    "field_dictionary": true,
+    "field_dictionary_source_field_keys_unique": true,
+    "nine_attachments_match_all_three_fingerprints": true,
+    "v5_resolved_same_initial_mapping": true,
+    "v5_crosswalk_rows_and_direct_agreement": true,
+    "coarse_strata_no_overlap": true,
+    "card_map": true,
+    "complete_spearman_matrix_replay": true,
+    "separate_followup": true,
+    "test_environment_and_synthetic": true,
+    "original_frozen_files_intact": true,
+    "attachment_compare_report_no_parse_issues": true,
+    "all_local_links_resolve": true
+  },
+  "local_links_checked": 102,
+  "missing_links": [],
+  "python_files_parsed": [
+    "audit_attachments.py",
+    "check_readiness.py",
+    "readiness_tools.py"
+  ],
+  "literature_pdfs": {
+    "followup_fulltext.pdf": {
+      "pages": 18,
+      "sha256": "310c5d1dc9d302fae819146b80f9283410308ec4bb50934a612b6a477e8ee4dc"
+    },
+    "followup_supplement.pdf": {
+      "pages": 29,
+      "sha256": "2c8faf8fc3da2b3574c9d8fd08a1b8dce283327ea585cdbfeb07993cc1fadb6b"
+    },
+    "le_morvan_2021.pdf": {
+      "pages": 11,
+      "sha256": "1a5fa522bc72439c0217adb4550ff44ad6bb76fe68e93eb376a894fb5fd1f02d"
+    },
+    "piornos_2020.pdf": {
+      "pages": 11,
+      "sha256": "774bdb6f6c97445401a97fdcab53d6c515b2027f091656ac27332784516ac9dd"
+    },
+    "stuart_2010.pdf": {
+      "pages": 22,
+      "sha256": "6e4cc74e1a528e6d1137f8314a74b5e55558499d9b7c69a1ce676bb60ac7a7c1"
+    },
+    "zaffran_2023.pdf": {
+      "pages": 27,
+      "sha256": "80d2a6482a415d424e8cc77f4bcac0da0a4e45413cf77c2d60f00e858e0d5a15"
+    }
+  },
+  "deliverable_sha256": {
+    "STATE.md": "f5f745cb1cf61e2acd7e2619c965390810782f123e10d8a4513a222fdacd89f3",
+    "PROBLEM_ANALYSIS.md": "56ed5bcd9837c5c3534585c5b27eb159f606bf4436667ecfba213fc9007ab41d",
+    "DATA_AUDIT.md": "583b9b368376456ea7cb503edf5d9149114a045e78321a80e014013a5aaa25e8",
+    "DATA_DICTIONARY.csv": "428d0577f81be3f4cc32f0601a0346b1166e71b0145c17044ac23131b69002ad",
+    "Q1_RESEARCH.md": "3d35cb63ac182e6383d6fefae05eaac99453bc18f4d6a1000aee6a48e59f8762",
+    "Q2_RESEARCH.md": "477b95e207cee65c8a16e12ab51e541a5b346832a6337e2c497fe948c4d588d3",
+    "METHOD_ATLAS.md": "6d6f448b0702a350f5c5f38bdbe4230e399adfbd30a0d0258935593cd3dc82d0",
+    "LITERATURE_REVIEW.md": "38b46311ac3ce0a399a6274f7713a5de83122543055c3ad37a74bed48e071a30",
+    "EVALUATION_RESEARCH.md": "38ea9e6832e34d627d7264fc069c81eebee5df6425767a4c6a7671cc52a1ff7f",
+    "ENGINEERING_READINESS.md": "37e88c98f12ebd6e2c4f19533604b9e3c8642493993e9d53d15095642e5c3bd8",
+    "MODELING_READINESS_REPORT.md": "e1a7e4cd4a04d44de58abebb3caaba965a2cc10bbbf20f6debd43f18112908b9"
+  },
+  "ai_use_log": "team-owned per final scope",
+  "scope": "Deliverable integrity, numbers and reproducible data/engineering checks; no formal contest model performance."
+}

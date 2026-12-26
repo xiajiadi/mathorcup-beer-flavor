@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "all seeds and draw/oob identities",
+    "100 legacy draws and candidate importances",
+    "all candidate frequencies and final ranks",
+    "target-level pairwise jaccard",
+    "oob and incremental skill",
+    "150 target-candidate selections, 10850 evidence rows"
+  ],
+  "legacy_max_importance_difference": 1.4651804547405334e-08
+}

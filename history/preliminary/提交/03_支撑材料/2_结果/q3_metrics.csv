@@ -1,0 +1,4 @@
+style,n_real,method,w1_mean,mmd,out_of_range
+Tripel,28,gauss,0.3345,0.0525,0.0
+Kriek,10,gauss,0.2339,0.07195,0.0
+Lambic,11,gauss,0.1973,0.07077,0.0

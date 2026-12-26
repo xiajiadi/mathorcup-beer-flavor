@@ -1,0 +1,212 @@
+{
+  "status": "passed",
+  "case": "synthetic CSV reference + XLSX current",
+  "exit_codes": {
+    "issues": 2,
+    "duplicate_headers": 1
+  },
+  "report": {
+    "current": {
+      "file": "new.xlsx",
+      "sha256": "5b71de72580b752a25bb9d31e3ab564fab1654a3aa9df940776ca2088cbfdc33",
+      "rows": 3,
+      "columns": {
+        "sample_id": {
+          "type": "id",
+          "unit": null,
+          "unit_evidence": "unknown",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 2,
+          "finite_numeric_fraction": 1.0
+        },
+        "concentration": {
+          "type": "numeric",
+          "unit": "μg/L",
+          "unit_evidence": "schema",
+          "n_missing": 1,
+          "missing_fraction": 0.3333333333333333,
+          "distinct_observed": 2,
+          "finite_numeric_fraction": 0.5,
+          "quantiles": {
+            "min": 1000.0,
+            "p05": 1000.0,
+            "p25": 1000.0,
+            "median": 1000.0,
+            "p75": 1000.0,
+            "p95": 1000.0,
+            "max": 1000.0
+          },
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        "batch": {
+          "type": "category",
+          "unit": null,
+          "unit_evidence": "unknown",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 2,
+          "finite_numeric_fraction": 0.0
+        },
+        "rating": {
+          "type": "numeric",
+          "unit": "0–6 grade",
+          "unit_evidence": "schema",
+          "n_missing": 1,
+          "missing_fraction": 0.3333333333333333,
+          "distinct_observed": 2,
+          "finite_numeric_fraction": 1.0,
+          "quantiles": {
+            "min": 0.0,
+            "p05": 0.45,
+            "p25": 2.25,
+            "median": 4.5,
+            "p75": 6.75,
+            "p95": 8.549999999999999,
+            "max": 9.0
+          },
+          "zero_count": 1,
+          "negative_count": 0
+        },
+        "note": {
+          "type": "category",
+          "unit": null,
+          "unit_evidence": "unknown",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 3,
+          "finite_numeric_fraction": 0.0
+        }
+      },
+      "duplicate_complete_rows": 0,
+      "key": {
+        "columns": [
+          "sample_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 2
+      },
+      "issues": [
+        "concentration: 1 nonnumeric or non-finite observed values",
+        "rating: 1 values outside declared bounds",
+        "key has 0 incomplete rows and 2 duplicate rows"
+      ]
+    },
+    "reference": {
+      "file": "ref.csv",
+      "sha256": "0e1236bbda08c9af732b5524e3c6fd4448f480393bd248589256662432f77882",
+      "rows": 3,
+      "columns": {
+        "sample_id": {
+          "type": "id",
+          "unit": null,
+          "unit_evidence": "unknown",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 3,
+          "finite_numeric_fraction": 1.0
+        },
+        "concentration": {
+          "type": "numeric",
+          "unit": "mg/L",
+          "unit_evidence": "schema",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 3,
+          "finite_numeric_fraction": 1.0,
+          "quantiles": {
+            "min": 1.0,
+            "p05": 1.1,
+            "p25": 1.5,
+            "median": 2.0,
+            "p75": 2.5,
+            "p95": 2.9,
+            "max": 3.0
+          },
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        "batch": {
+          "type": "category",
+          "unit": null,
+          "unit_evidence": "unknown",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 2,
+          "finite_numeric_fraction": 0.0
+        },
+        "rating": {
+          "type": "numeric",
+          "unit": "0–6 grade",
+          "unit_evidence": "schema",
+          "n_missing": 0,
+          "missing_fraction": 0.0,
+          "distinct_observed": 3,
+          "finite_numeric_fraction": 1.0,
+          "quantiles": {
+            "min": 0.0,
+            "p05": 0.5,
+            "p25": 2.5,
+            "median": 5.0,
+            "p75": 5.5,
+            "p95": 5.9,
+            "max": 6.0
+          },
+          "zero_count": 1,
+          "negative_count": 0
+        }
+      },
+      "duplicate_complete_rows": 0,
+      "key": {
+        "columns": [
+          "sample_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      },
+      "issues": []
+    },
+    "comparison": {
+      "added": [
+        "note"
+      ],
+      "removed": [],
+      "relative_column_order_changed": false,
+      "shared": {
+        "batch": {
+          "type_change": null,
+          "unit_status": "unknown",
+          "reference_unit": null,
+          "current_unit": null,
+          "missing_fraction_delta": 0.0,
+          "category_total_variation": 0.6666666666666666,
+          "new_category_count": 1
+        },
+        "concentration": {
+          "type_change": null,
+          "unit_status": "mismatch",
+          "reference_unit": "mg/L",
+          "current_unit": "μg/L",
+          "missing_fraction_delta": 0.3333333333333333
+        },
+        "rating": {
+          "type_change": null,
+          "unit_status": "match",
+          "reference_unit": "0–6 grade",
+          "current_unit": "0–6 grade",
+          "missing_fraction_delta": 0.3333333333333333,
+          "observed_ks_distance": 0.5,
+          "median_delta": -0.5
+        },
+        "sample_id": {
+          "type_change": null,
+          "unit_status": "unknown",
+          "reference_unit": null,
+          "current_unit": null,
+          "missing_fraction_delta": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "dependency imports and synthetic interface tests",
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "Pillow": {
+        "installed": "13.0.0",
+        "expected": "13.0.0",
+        "import_error": null
+      },
+      "catboost": {
+        "installed": "1.2.10",
+        "expected": "1.2.10",
+        "import_error": null
+      },
+      "joblib": {
+        "installed": "1.6.0",
+        "expected": "1.6.0",
+        "import_error": null
+      },
+      "matplotlib": {
+        "installed": "3.11.2",
+        "expected": "3.11.2",
+        "import_error": null
+      },
+      "networkx": {
+        "installed": "3.7",
+        "expected": "3.7",
+        "import_error": null
+      },
+      "numpy": {
+        "installed": "2.5.4",
+        "expected": "2.5.4",
+        "import_error": null
+      },
+      "openpyxl": {
+        "installed": "3.1.5",
+        "expected": "3.1.5",
+        "import_error": null
+      },
+      "pandas": {
+        "installed": "3.1.0",
+        "expected": "3.1.0",
+        "import_error": null
+      },
+      "pypdf": {
+        "installed": "6.21.2",
+        "expected": "6.21.2",
+        "import_error": null
+      },
+      "scikit-learn": {
+        "installed": "1.9.1",
+        "expected": "1.9.1",
+        "import_error": null
+      },
+      "scipy": {
+        "installed": "1.18.1",
+        "expected": "1.18.1",
+        "import_error": null
+      },
+      "seaborn": {
+        "installed": "0.13.2",
+        "expected": "0.13.2",
+        "import_error": null
+      },
+      "threadpoolctl": {
+        "installed": "3.7.0",
+        "expected": "3.7.0",
+        "import_error": null
+      }
+    },
+    "matches_and_imports": true
+  },
+  "elapsed_seconds": 3.073
+}

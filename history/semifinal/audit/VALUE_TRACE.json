@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "ledger": {
+    "Mean": {
+      "r2_macro": -0.0071631621,
+      "mae_macro": 0.4169316757,
+      "grade_accuracy": 0.51688,
+      "grade_within1": 0.9344
+    },
+    "CatBoost": {
+      "r2_macro": 0.2444308746,
+      "mae_macro": 0.3402962933,
+      "grade_accuracy": 0.588,
+      "grade_within1": 0.96248
+    },
+    "Adaptive_ensemble": {
+      "r2_macro": 0.2408646211,
+      "mae_macro": 0.3390906747,
+      "grade_accuracy": 0.59144,
+      "grade_within1": 0.962
+    },
+    "Q2": {
+      "jaccard_mdi": 0.19400371859296484,
+      "jaccard_consensus": 0.15374442211055275,
+      "workbook_keys_and_frequencies_checked": 150
+    },
+    "Q3": {
+      "workbook_cells_and_paper_display_rows_checked": 24
+    }
+  }
+}
