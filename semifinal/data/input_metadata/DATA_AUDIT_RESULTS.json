@@ -1,0 +1,689 @@
+{
+  "attachment_comparison_count": 9,
+  "paper": {
+    "name": "2026年MathorCup大数据挑战赛-赛道A复赛.pdf",
+    "pages": 4,
+    "sha256": "5f509d1e53275da8f4928856b2873e2eefab463620f2a0a5d6d6739d8ae1e071"
+  },
+  "shape": {
+    "1.csv": {
+      "rows": 250,
+      "columns": 234,
+      "missing": 73,
+      "duplicate_rows": 0
+    },
+    "2.csv": {
+      "rows": 231,
+      "columns": 232,
+      "missing": 0,
+      "duplicate_rows": 0
+    },
+    "4.csv": {
+      "rows": 250,
+      "columns": 53,
+      "missing": 0,
+      "duplicate_rows": 0
+    },
+    "5.csv": {
+      "rows": 50,
+      "columns": 51,
+      "missing": 0,
+      "duplicate_rows": 0
+    },
+    "6.csv": {
+      "rows": 44,
+      "columns": 51,
+      "missing": 0,
+      "duplicate_rows": 0
+    },
+    "7.csv": {
+      "rows": 250,
+      "columns": 189,
+      "missing": 750,
+      "duplicate_rows": 0
+    }
+  },
+  "joins": {
+    "4.csv": {
+      "beer_keys": 250,
+      "barcode_exact": 37,
+      "barcode_rounded_compatible": 213,
+      "fine_labels_equal": true
+    },
+    "7.csv": {
+      "beer_keys": 250,
+      "barcode_exact": 37,
+      "barcode_rounded_compatible": 213,
+      "fine_labels_equal": true
+    },
+    "8.xlsx Beer Prices": {
+      "beer_keys": 250,
+      "barcode_exact": 250,
+      "barcode_rounded_compatible": 0,
+      "fine_labels_equal": null
+    }
+  },
+  "fine_style_counts": {
+    "Blond": 31,
+    "Tripel": 28,
+    "Strong ale": 18,
+    "Hoppy": 17,
+    "Stout/Porter": 13,
+    "Wheat": 12,
+    "Amber": 12,
+    "Brown": 12,
+    "Pils/Lager": 11,
+    "Lambic": 11,
+    "Dubbel": 10,
+    "Kriek": 10,
+    "Saison": 10,
+    "Christmas": 9,
+    "Low/No alcohol": 8,
+    "Fruitbeer": 8,
+    "West Flanders ale": 7,
+    "Brett/cofermented": 6,
+    "Flanders old brown": 5,
+    "Scotch": 5,
+    "Brut": 4,
+    "Faro": 3
+  },
+  "chemical_missing_total": 73,
+  "chemical_rows_with_missing": 63,
+  "chem_low_missing_by_row": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2
+  ],
+  "chemical_columns_with_missing": 9,
+  "chemical_most_missing_fields": {
+    "amyl.acetate": 27,
+    "aroma_hops_sum": 13,
+    "methylpyrazine": 12,
+    "X2.3.butanedione": 9,
+    "X3.methylbutanal": 7,
+    "ethyl.nicotinate": 2,
+    "ethyl.isobutyrate": 1,
+    "furfural": 1
+  },
+  "columns_constant_1": [],
+  "all_missing_7": [
+    "palate_acetaldehyde",
+    "palate_acetate",
+    "palate_dentist"
+  ],
+  "prices": {
+    "bidirectional_single_mapping": true,
+    "strata": [
+      {
+        "category": "Brett/cofermented",
+        "count": 6,
+        "low": 0,
+        "other": 6
+      },
+      {
+        "category": "West Flanders ale",
+        "count": 7,
+        "low": 0,
+        "other": 7
+      },
+      {
+        "category": "amber",
+        "count": 12,
+        "low": 0,
+        "other": 12
+      },
+      {
+        "category": "blond",
+        "count": 31,
+        "low": 0,
+        "other": 31
+      },
+      {
+        "category": "bruin",
+        "count": 12,
+        "low": 0,
+        "other": 12
+      },
+      {
+        "category": "brut",
+        "count": 4,
+        "low": 0,
+        "other": 4
+      },
+      {
+        "category": "christmas",
+        "count": 9,
+        "low": 0,
+        "other": 9
+      },
+      {
+        "category": "dubbel",
+        "count": 10,
+        "low": 0,
+        "other": 10
+      },
+      {
+        "category": "faro",
+        "count": 3,
+        "low": 0,
+        "other": 3
+      },
+      {
+        "category": "fruitbeer",
+        "count": 8,
+        "low": 0,
+        "other": 8
+      },
+      {
+        "category": "hoppy",
+        "count": 17,
+        "low": 0,
+        "other": 17
+      },
+      {
+        "category": "kriek",
+        "count": 10,
+        "low": 0,
+        "other": 10
+      },
+      {
+        "category": "lambic",
+        "count": 11,
+        "low": 0,
+        "other": 11
+      },
+      {
+        "category": "low_no alcohol",
+        "count": 8,
+        "low": 8,
+        "other": 0
+      },
+      {
+        "category": "oud bruin",
+        "count": 5,
+        "low": 0,
+        "other": 5
+      },
+      {
+        "category": "pils/lager",
+        "count": 11,
+        "low": 0,
+        "other": 11
+      },
+      {
+        "category": "saison",
+        "count": 10,
+        "low": 0,
+        "other": 10
+      },
+      {
+        "category": "scotch",
+        "count": 5,
+        "low": 0,
+        "other": 5
+      },
+      {
+        "category": "stout/porter",
+        "count": 13,
+        "low": 0,
+        "other": 13
+      },
+      {
+        "category": "strong ale",
+        "count": 18,
+        "low": 0,
+        "other": 18
+      },
+      {
+        "category": "tripel",
+        "count": 28,
+        "low": 0,
+        "other": 28
+      },
+      {
+        "category": "wit",
+        "count": 12,
+        "low": 0,
+        "other": 12
+      }
+    ],
+    "low_catalog_label_ABV": [
+      0.0,
+      0.0,
+      0.25,
+      0.4,
+      0.5,
+      1.1,
+      3.3,
+      3.8
+    ],
+    "low_measured_ethanol_inverse": [
+      0.034999999971771126,
+      0.06999999999770208,
+      0.10499999998309097,
+      0.3349999999715788,
+      0.36000000019290274,
+      1.0499999998309097,
+      3.669999997869722,
+      4.065000000654387
+    ],
+    "counts_below_0p5": {
+      "catalog_low_beers": 4,
+      "instrument_low_beers_if_log10": 5
+    }
+  },
+  "raw_panel": {
+    "rows": 2197,
+    "beers": 250,
+    "tasters": 16,
+    "panel_dates": 37,
+    "date_role": "sensory session",
+    "panel_position_only": "Beer",
+    "rating_min": 0,
+    "rating_max": 6,
+    "zero_ratings": 64425,
+    "rows_by_product_min": 3,
+    "rows_by_product_max": 31,
+    "multi_session_products": 12,
+    "fingerprint_attributes": 38,
+    "fingerprint_max_abs_error": 2.8338009422858678e-08,
+    "unreconciled_z_attributes": [
+      "A_hops_woody",
+      "A_esters_flower",
+      "A_esters_fruity",
+      "F_hops_tropical",
+      "F_hops_woody",
+      "F_esters_flower",
+      "F_esters_fruity",
+      "stale_hops",
+      "clove",
+      "lactic",
+      "acetic",
+      "barnyard"
+    ],
+    "max_residual_all": 0.9929158489207428,
+    "strata": [
+      {
+        "category": "Amber-Brown-Dubbel",
+        "count": 38,
+        "low": 0,
+        "other": 38
+      },
+      {
+        "category": "Blond",
+        "count": 30,
+        "low": 0,
+        "other": 30
+      },
+      {
+        "category": "Brett",
+        "count": 6,
+        "low": 0,
+        "other": 6
+      },
+      {
+        "category": "Christmas",
+        "count": 9,
+        "low": 0,
+        "other": 9
+      },
+      {
+        "category": "Flemish ales",
+        "count": 12,
+        "low": 0,
+        "other": 12
+      },
+      {
+        "category": "Geuze & Faro",
+        "count": 13,
+        "low": 0,
+        "other": 13
+      },
+      {
+        "category": "Hoppy",
+        "count": 18,
+        "low": 0,
+        "other": 18
+      },
+      {
+        "category": "Kriek & Fruitbeer",
+        "count": 18,
+        "low": 0,
+        "other": 18
+      },
+      {
+        "category": "Low-No Alcohol",
+        "count": 8,
+        "low": 8,
+        "other": 0
+      },
+      {
+        "category": "Pils",
+        "count": 11,
+        "low": 0,
+        "other": 11
+      },
+      {
+        "category": "Saison",
+        "count": 9,
+        "low": 0,
+        "other": 9
+      },
+      {
+        "category": "Stout & Porter",
+        "count": 14,
+        "low": 0,
+        "other": 14
+      },
+      {
+        "category": "Strong ale",
+        "count": 19,
+        "low": 0,
+        "other": 19
+      },
+      {
+        "category": "Tripel",
+        "count": 32,
+        "low": 0,
+        "other": 32
+      },
+      {
+        "category": "Wit",
+        "count": 13,
+        "low": 0,
+        "other": 13
+      }
+    ],
+    "sha256": "dea98d265ef882bcbb327ed9c2fd084797ee54a91e8ce7f3a691da61cb704df5",
+    "v4_sha256": "78525c8cbbbd498578c451b06641969a20ada87d0fe4c67fe1e634ad34569628",
+    "v4_same_initial_crosswalk": true,
+    "rows_with_changed_ids": 2197,
+    "unchanged_non_id_columns": 55,
+    "mapped_products": 250,
+    "v5_id_direct_matches_official_beer": 250
+  },
+  "correlation": {
+    "2": {
+      "rows": 231,
+      "columns": 231,
+      "pearson": {
+        "max_abs": 1.1234263749065518,
+        "matched_under_1e_7": 231,
+        "compared_cells": 53361
+      },
+      "spearman": {
+        "max_abs": 6.661338147750939e-16,
+        "matched_under_1e_7": 53361,
+        "compared_cells": 53361
+      }
+    },
+    "5": {
+      "rows": 50,
+      "columns": 50,
+      "pearson": {
+        "max_abs": 0.5406449806734213,
+        "matched_under_1e_7": 50,
+        "compared_cells": 2500
+      },
+      "spearman": {
+        "max_abs": 5.551115123125783e-16,
+        "matched_under_1e_7": 2500,
+        "compared_cells": 2500
+      }
+    },
+    "6": {
+      "rows": 44,
+      "columns": 50,
+      "pearson": {
+        "max_abs": 0.4618016439121304,
+        "matched_under_1e_7": 0,
+        "compared_cells": 2200
+      },
+      "spearman": {
+        "max_abs": 5.551115123125783e-16,
+        "matched_under_1e_7": 2200,
+        "compared_cells": 2200
+      }
+    }
+  },
+  "template": {
+    "sheets": [
+      "beer_1",
+      "beer_2",
+      "beer_3",
+      "beer_4",
+      "beer_5",
+      "beer_6",
+      "beer_7",
+      "beer_8",
+      "beer_9",
+      "beer_10",
+      "beer_11",
+      "beer_12",
+      "summary"
+    ],
+    "card_count": 12,
+    "summary_fields": 51,
+    "summary_cells_with_formulas": 612,
+    "formula_cache_nonzero": 0,
+    "mapped_panel_targets": 50,
+    "summary_link_corrections": [
+      "barnyard"
+    ],
+    "unlinked": [
+      {
+        "label": "Acetaldehyde aroma",
+        "output_cell": "Q45",
+        "export_value": "无标签"
+      },
+      {
+        "label": "Acetaldehyde flavour",
+        "output_cell": "AG45",
+        "export_value": "无标签"
+      },
+      {
+        "label": "Unlinked comments selector",
+        "output_cell": "AG94",
+        "export_value": null
+      }
+    ],
+    "mapping_keys": [
+      "template_field",
+      "template_summary_column",
+      "template_summary_formula_example",
+      "card_side",
+      "card_output_cell",
+      "card_output_formula",
+      "official_attachment4_target",
+      "field_status",
+      "input_type",
+      "selector_cells_for_scores_1_to_6",
+      "zero_rule",
+      "card_formula_cells"
+    ]
+  },
+  "calibrated_fields_checked": 70,
+  "scale_categories": {
+    "log10_positive": 37,
+    "inconsistent_or_unverified": 32,
+    "identity": 1
+  },
+  "key_scales": {
+    "ethanol..v.v.": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 249,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 249,
+      "zero_n_calibrated_with_chem": 1,
+      "chem_values_where_calibrated_zero": "-1.455931956",
+      "half_min_positive_floor_agreement": true,
+      "identity_outlier_beers": "",
+      "unit": "v/v",
+      "threshold_median": 1.737199,
+      "threshold_mean": 1.757256
+    },
+    "acetaldehyde": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 249,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 249,
+      "zero_n_calibrated_with_chem": 1,
+      "chem_values_where_calibrated_zero": "-1.902829488",
+      "half_min_positive_floor_agreement": true,
+      "identity_outlier_beers": "",
+      "unit": "mg/L",
+      "threshold_median": 50.0,
+      "threshold_mean": 50.0
+    },
+    "DMS": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 249,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 249,
+      "zero_n_calibrated_with_chem": 1,
+      "chem_values_where_calibrated_zero": "0.0462112",
+      "half_min_positive_floor_agreement": true,
+      "identity_outlier_beers": "",
+      "unit": "ug/L",
+      "threshold_median": 19.0,
+      "threshold_mean": 17.25
+    },
+    "X4VG": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 82,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 82,
+      "zero_n_calibrated_with_chem": 168,
+      "chem_values_where_calibrated_zero": "-2.013157381",
+      "half_min_positive_floor_agreement": true,
+      "identity_outlier_beers": "",
+      "unit": "mg/L",
+      "threshold_median": 0.2,
+      "threshold_mean": 0.206333333
+    },
+    "X2.3.butanedione": {
+      "both_observed": 241,
+      "chem_missing": 9,
+      "calibrated_missing": 0,
+      "compared_scale": "inconsistent_or_unverified",
+      "fit_identity_n": 238,
+      "fit_log10_n": 0,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 241,
+      "zero_n_calibrated_with_chem": 0,
+      "chem_values_where_calibrated_zero": "",
+      "half_min_positive_floor_agreement": null,
+      "identity_outlier_beers": "151|156|34",
+      "unit": "mg/L",
+      "threshold_median": 0.09,
+      "threshold_mean": 0.29925
+    },
+    "X.E..2.nonenal": {
+      "both_observed": 249,
+      "chem_missing": 0,
+      "calibrated_missing": 1,
+      "compared_scale": "inconsistent_or_unverified",
+      "fit_identity_n": 247,
+      "fit_log10_n": 0,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 249,
+      "zero_n_calibrated_with_chem": 0,
+      "chem_values_where_calibrated_zero": "",
+      "half_min_positive_floor_agreement": null,
+      "identity_outlier_beers": "158|130",
+      "unit": "mg/L",
+      "threshold_median": null,
+      "threshold_mean": null
+    },
+    "CO2.PSI.": {
+      "both_observed": 211,
+      "chem_missing": 0,
+      "calibrated_missing": 39,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 211,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 211,
+      "zero_n_calibrated_with_chem": 0,
+      "chem_values_where_calibrated_zero": "",
+      "half_min_positive_floor_agreement": null,
+      "identity_outlier_beers": "",
+      "unit": "PSI",
+      "threshold_median": null,
+      "threshold_mean": null
+    },
+    "pH": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 250,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 250,
+      "zero_n_calibrated_with_chem": 0,
+      "chem_values_where_calibrated_zero": "",
+      "half_min_positive_floor_agreement": null,
+      "identity_outlier_beers": "",
+      "unit": "pH",
+      "threshold_median": null,
+      "threshold_mean": null
+    },
+    "color.EBC.": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 250,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 250,
+      "zero_n_calibrated_with_chem": 0,
+      "chem_values_where_calibrated_zero": "",
+      "half_min_positive_floor_agreement": null,
+      "identity_outlier_beers": "",
+      "unit": "EBC",
+      "threshold_median": null,
+      "threshold_mean": null
+    },
+    "bitterness": {
+      "both_observed": 250,
+      "chem_missing": 0,
+      "calibrated_missing": 0,
+      "compared_scale": "log10_positive",
+      "fit_identity_n": 0,
+      "fit_log10_n": 248,
+      "fit_ln_n": 0,
+      "comparison_pos_n": 248,
+      "zero_n_calibrated_with_chem": 2,
+      "chem_values_where_calibrated_zero": "-1.144178095",
+      "half_min_positive_floor_agreement": true,
+      "identity_outlier_beers": "",
+      "unit": "IBU",
+      "threshold_median": 5.0,
+      "threshold_mean": 5.0
+    }
+  },
+  "dictionary_rows": 1261
+}

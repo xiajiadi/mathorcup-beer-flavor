@@ -1,0 +1,232 @@
+﻿display_name,field_name,source
+Acetaldehyde,acetaldehyde,8.xlsx dictionary; explicit alias where indicated
+Carbon disulfide,CS2,8.xlsx dictionary; explicit alias where indicated
+Diethyl sulfide,DES,8.xlsx dictionary; explicit alias where indicated
+Dimethyl sulfide,DMS,8.xlsx dictionary; explicit alias where indicated
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,8.xlsx dictionary; explicit alias where indicated
+Ethyl acetate,ethyl_acetate,8.xlsx dictionary; explicit alias where indicated
+Ethyl decanoate,ethyl_decanoate,8.xlsx dictionary; explicit alias where indicated
+Ethyl hexanoate,ethyl_hexanoate,8.xlsx dictionary; explicit alias where indicated
+Ethyl 3-methylbutyrate,ethyl_isovalerate,8.xlsx dictionary; explicit alias where indicated
+Ethyl octanoate,ethyl_octanoate,8.xlsx dictionary; explicit alias where indicated
+Ethyl propionate,ethyl_propionate,8.xlsx dictionary; explicit alias where indicated
+Hydrogen sulfide,H2S,8.xlsx dictionary; explicit alias where indicated
+Isoamyl alcohol,isoamyl_alcohol,8.xlsx dictionary; explicit alias where indicated
+Isobutanol,isobutanol,8.xlsx dictionary; explicit alias where indicated
+Isobutyl acetate,isobutyl_acetate,8.xlsx dictionary; explicit alias where indicated
+Isoamyl acetate,isopentyl_acetate,8.xlsx dictionary; explicit alias where indicated
+Methanethiol,MeSH,8.xlsx dictionary; explicit alias where indicated
+Octyl acetate,octyl_acetate,8.xlsx dictionary; explicit alias where indicated
+Phenethyl acetate,phenethyl_acetate,8.xlsx dictionary; explicit alias where indicated
+Phenethyl alcohol,phenethyl_alcohol,8.xlsx dictionary; explicit alias where indicated
+4-vinylguaiacol,X4VG,8.xlsx dictionary; explicit alias where indicated
+Sulfur dioxide,SO2.mg.L.,8.xlsx dictionary; explicit alias where indicated
+Acetic acid,acetic_acid.g.L.,8.xlsx dictionary; explicit alias where indicated
+Ammonia,ammonia.mg.L.,8.xlsx dictionary; explicit alias where indicated
+Color,color.EBC.,8.xlsx dictionary; explicit alias where indicated
+Betaglucan,betaglucan.mg.L.,8.xlsx dictionary; explicit alias where indicated
+Lactic acid,lactic_acid.mg.L.,8.xlsx dictionary; explicit alias where indicated
+Glycerol,glycerol,8.xlsx dictionary; explicit alias where indicated
+Iron,iron,8.xlsx dictionary; explicit alias where indicated
+pH,pH,8.xlsx dictionary; explicit alias where indicated
+Protein,protein.g.L.,8.xlsx dictionary; explicit alias where indicated
+Iso-alpha acids,bitterness,8.xlsx dictionary; explicit alias where indicated
+Sugars,GFS,8.xlsx dictionary; explicit alias where indicated
+Ethanol,ethanol..v.v.,8.xlsx dictionary; explicit alias where indicated
+Carbon dioxide,CO2.PSI.,8.xlsx dictionary; explicit alias where indicated
+Unfermentables,unfermentables,8.xlsx dictionary; explicit alias where indicated
+Caloric value,kcalperc,8.xlsx dictionary; explicit alias where indicated
+1-propanol,X1.propanol,8.xlsx dictionary; explicit alias where indicated
+Diacetyl,X2.3.butanedione,8.xlsx dictionary; explicit alias where indicated
+3-methylbutanal,X3.methylbutanal,8.xlsx dictionary; explicit alias where indicated
+Propylene glycol,propylene.glycol,8.xlsx dictionary; explicit alias where indicated
+N-propyl acetate,propyl.acetate,8.xlsx dictionary; explicit alias where indicated
+N-pentanol,n.pentanol,8.xlsx dictionary; explicit alias where indicated
+2-methyl-1-butanol,X2.methyl.1.butanol,8.xlsx dictionary; explicit alias where indicated
+Isopentyl formate,isopentyl.formate,8.xlsx dictionary; explicit alias where indicated
+Ethyl isobutyrate,ethyl.isobutyrate,8.xlsx dictionary; explicit alias where indicated
+3-methyl-2-butenal,X3.methyl.2.butenal,8.xlsx dictionary; explicit alias where indicated
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,8.xlsx dictionary; explicit alias where indicated
+Ethyl butyrate,ethyl.butyrate,8.xlsx dictionary; explicit alias where indicated
+Butyl acetate,butyl.acetate,8.xlsx dictionary; explicit alias where indicated
+Methylpyrazine,methylpyrazine,8.xlsx dictionary; explicit alias where indicated
+Furfural,furfural,8.xlsx dictionary; explicit alias where indicated
+Ethyl lactate,ethyl.lactate,8.xlsx dictionary; explicit alias where indicated
+Cis-3-hexenol,X3Z.hexenol,8.xlsx dictionary; explicit alias where indicated
+N-hexanol,n.hexanol,8.xlsx dictionary; explicit alias where indicated
+Styrene,styrene,8.xlsx dictionary; explicit alias where indicated
+Furfuryl alcohol,X2.furanmethanol,8.xlsx dictionary; explicit alias where indicated
+3-methyl-2-hexanol,X3.methyl.2.hexanol,8.xlsx dictionary; explicit alias where indicated
+3-furanmethanol,X3.furanmethanol,8.xlsx dictionary; explicit alias where indicated
+2-acetylfuran,X2.acetylfuran,8.xlsx dictionary; explicit alias where indicated
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,8.xlsx dictionary; explicit alias where indicated
+Amyl acetate,amyl.acetate,8.xlsx dictionary; explicit alias where indicated
+Ethyl tiglate,ethyl.tiglate,8.xlsx dictionary; explicit alias where indicated
+Benzaldehyde,benzaldehyde,8.xlsx dictionary; explicit alias where indicated
+5-methylfurfural,X5.methylfurfural,8.xlsx dictionary; explicit alias where indicated
+N-heptanol,n.heptanol,8.xlsx dictionary; explicit alias where indicated
+1-octen-3-ol,X1.octen.3.ol,8.xlsx dictionary; explicit alias where indicated
+Methionol,X3.methylthio.propanol,8.xlsx dictionary; explicit alias where indicated
+Isomaltol,isomaltol,8.xlsx dictionary; explicit alias where indicated
+Methyl heptenone,X6.methyl.5.hepten.2.one,8.xlsx dictionary; explicit alias where indicated
+2-pentyl furan,X2.pentyl.furan,8.xlsx dictionary; explicit alias where indicated
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,8.xlsx dictionary; explicit alias where indicated
+α-phellandrene,alpha.phellandrene,8.xlsx dictionary; explicit alias where indicated
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,8.xlsx dictionary; explicit alias where indicated
+Hexyl acetate,hexyl.acetate,8.xlsx dictionary; explicit alias where indicated
+Isopentyl butanoate,isopentyl.butanoate,8.xlsx dictionary; explicit alias where indicated
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,8.xlsx dictionary; explicit alias where indicated
+Beta-phellandrene,beta.phellandrene,8.xlsx dictionary; explicit alias where indicated
+Limonene,limonene,8.xlsx dictionary; explicit alias where indicated
+Eucalyptol,eucalyptol,8.xlsx dictionary; explicit alias where indicated
+Benzyl alcohol,benzyl.alcohol,8.xlsx dictionary; explicit alias where indicated
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,8.xlsx dictionary; explicit alias where indicated
+Phenylacetaldehyde,phenylacetaldehyde,8.xlsx dictionary; explicit alias where indicated
+E-β-ocimene,X.E..beta.ocimene,8.xlsx dictionary; explicit alias where indicated
+Prenyl isobutyrate,prenyl.isobutyrate,8.xlsx dictionary; explicit alias where indicated
+Ethyl furoate,ethyl.furoate,8.xlsx dictionary; explicit alias where indicated
+O-cresol,ortho.cresol,8.xlsx dictionary; explicit alias where indicated
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,8.xlsx dictionary; explicit alias where indicated
+2-acetylpyrrole,X2.acetylpyrrole,8.xlsx dictionary; explicit alias where indicated
+Isoamyl lactate,isoamyl.lactate,8.xlsx dictionary; explicit alias where indicated
+N-octanol,n.octanol,8.xlsx dictionary; explicit alias where indicated
+Cis-linalool oxide,cis.linalool.oxide,8.xlsx dictionary; explicit alias where indicated
+Meta-cymenene,meta.cymenene,8.xlsx dictionary; explicit alias where indicated
+Terpinolene,terpinolene,8.xlsx dictionary; explicit alias where indicated
+Linalool,linalool,8.xlsx dictionary; explicit alias where indicated
+2-nonanol,nonan.2.ol,8.xlsx dictionary; explicit alias where indicated
+N-nonanal,n.nonanal,8.xlsx dictionary; explicit alias where indicated
+2-methyl-benzofuran,X2.methyl.benzofuran,8.xlsx dictionary; explicit alias where indicated
+Heptyl acetate,heptyl.acetate,8.xlsx dictionary; explicit alias where indicated
+4-methyl-1-pentanol,X4.methyl.1.pentanol,8.xlsx dictionary; explicit alias where indicated
+Neo-allo-ocimene,neo.allo.ocimene,8.xlsx dictionary; explicit alias where indicated
+X-methyl-1-octanol,x.methyl.1.octanol,8.xlsx dictionary; explicit alias where indicated
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,8.xlsx dictionary; explicit alias where indicated
+Cis-β-terpineol,cis.beta.terpineol,8.xlsx dictionary; explicit alias where indicated
+Y-methyl-1-octanol,y.methyl.1.octanol,8.xlsx dictionary; explicit alias where indicated
+Camphor,camphor,8.xlsx dictionary; explicit alias where indicated
+Isobutyl hexanoate,isobutyl.hexanoate,8.xlsx dictionary; explicit alias where indicated
+Nerol oxide,nerol.oxide,8.xlsx dictionary; explicit alias where indicated
+E-2-nonenal,X.E..2.nonenal,8.xlsx dictionary; explicit alias where indicated
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,8.xlsx dictionary; explicit alias where indicated
+4-ethyl-phenol,X4.ethyl.phenol,8.xlsx dictionary; explicit alias where indicated
+Isoborneol,isoborneol,8.xlsx dictionary; explicit alias where indicated
+Ethyl benzoate,ethyl.benzoate,8.xlsx dictionary; explicit alias where indicated
+N-nonanol,n.nonanol,8.xlsx dictionary; explicit alias where indicated
+Terpinen-4-ol,terpinen.4.ol,8.xlsx dictionary; explicit alias where indicated
+Diethyl succinate,diethyl.succinate,8.xlsx dictionary; explicit alias where indicated
+Vinyl caprylate,vinyl.caprylate,8.xlsx dictionary; explicit alias where indicated
+Alpha-terpineol,X1.alpha.terpineol,8.xlsx dictionary; explicit alias where indicated
+Ethyl linalool,ethyl..E..linalool,8.xlsx dictionary; explicit alias where indicated
+Ethyl nicotinate,ethyl.nicotinate,8.xlsx dictionary; explicit alias where indicated
+Citronellol,citronellol,8.xlsx dictionary; explicit alias where indicated
+Nerol,nerol,8.xlsx dictionary; explicit alias where indicated
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,8.xlsx dictionary; explicit alias where indicated
+Ocimenone,E.ocimenone,8.xlsx dictionary; explicit alias where indicated
+Cumin aldehyde,cumin.aldehyde,8.xlsx dictionary; explicit alias where indicated
+Ethyl phenylacetate,ethyl.phenylacetate,8.xlsx dictionary; explicit alias where indicated
+Isopentyl hexanoate,isopentyl.hexanoate,8.xlsx dictionary; explicit alias where indicated
+Geraniol,geraniol,8.xlsx dictionary; explicit alias where indicated
+β-cyclohomocitral,beta.cyclohomocitral,8.xlsx dictionary; explicit alias where indicated
+Cinnamaldehyde,E.cinnamaldehyde,8.xlsx dictionary; explicit alias where indicated
+N-decanol,n.decanol,8.xlsx dictionary; explicit alias where indicated
+Neryl formate,neryl.formate,8.xlsx dictionary; explicit alias where indicated
+4-ethyl-guaiacol,X4.ethyl.guaiacol,8.xlsx dictionary; explicit alias where indicated
+2-undecanone,X2.undecanone,8.xlsx dictionary; explicit alias where indicated
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,8.xlsx dictionary; explicit alias where indicated
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,8.xlsx dictionary; explicit alias where indicated
+2-undecanol,X2.undecanol,8.xlsx dictionary; explicit alias where indicated
+Terpiryl acetate,delta.terpinyl.acetate,8.xlsx dictionary; explicit alias where indicated
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,8.xlsx dictionary; explicit alias where indicated
+Methyl geranate,methyl.geranate,8.xlsx dictionary; explicit alias where indicated
+Car-3-en-2-one,car.3.en.2.one,8.xlsx dictionary; explicit alias where indicated
+Dimethoxy-E-citral,dimethoxy..E..citral,8.xlsx dictionary; explicit alias where indicated
+2-butyl octanoate,X2.butyloctanoate,8.xlsx dictionary; explicit alias where indicated
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,8.xlsx dictionary; explicit alias where indicated
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,8.xlsx dictionary; explicit alias where indicated
+Eugenol,eugenol,8.xlsx dictionary; explicit alias where indicated
+Gamma-nonalactone,gamma.nonalactone,8.xlsx dictionary; explicit alias where indicated
+Methyl para-anisate,methyl.para.anisate,8.xlsx dictionary; explicit alias where indicated
+E-β-damascenone,X.E..beta.damascenone,8.xlsx dictionary; explicit alias where indicated
+Ethyl 9-decenoate,ethyl..9..decenoate,8.xlsx dictionary; explicit alias where indicated
+Vanillin,vanillin,8.xlsx dictionary; explicit alias where indicated
+Geosmin,geosmin,8.xlsx dictionary; explicit alias where indicated
+Dodecanal,dodecanal,8.xlsx dictionary; explicit alias where indicated
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,8.xlsx dictionary; explicit alias where indicated
+Caryophyllene,E.caryophyllene,8.xlsx dictionary; explicit alias where indicated
+E-α-ionone,X.E..alpha.ionone,8.xlsx dictionary; explicit alias where indicated
+Perillyl acetate,perillyl.acetate,8.xlsx dictionary; explicit alias where indicated
+β-humulene,beta.humulene,8.xlsx dictionary; explicit alias where indicated
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,8.xlsx dictionary; explicit alias where indicated
+Z-β-farnesene,X.Z..beta.farnesene,8.xlsx dictionary; explicit alias where indicated
+Pentyl octanoate,pentyl.octanoate,8.xlsx dictionary; explicit alias where indicated
+E-β-farnesene,X.E..beta.farnesene,8.xlsx dictionary; explicit alias where indicated
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,8.xlsx dictionary; explicit alias where indicated
+Alpha-humulene,alpha.humulene,8.xlsx dictionary; explicit alias where indicated
+Neryl propanoate,neryl.propanoate,8.xlsx dictionary; explicit alias where indicated
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,8.xlsx dictionary; explicit alias where indicated
+Ethyl cinnamate,ethyl..E..cinnamate,8.xlsx dictionary; explicit alias where indicated
+Linalool isovalerate,linalool.isovalerate,8.xlsx dictionary; explicit alias where indicated
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,8.xlsx dictionary; explicit alias where indicated
+N-dodecanol,n.dodecanol,8.xlsx dictionary; explicit alias where indicated
+Germacrene D,germacrene.D,8.xlsx dictionary; explicit alias where indicated
+E-β-ionone,X.E..beta.ionone,8.xlsx dictionary; explicit alias where indicated
+Valencene,valencene,8.xlsx dictionary; explicit alias where indicated
+Neryl isobutanoate,neryl.isobutanoate,8.xlsx dictionary; explicit alias where indicated
+Methyl isoeugenol,E.methyl.isoeugenol,8.xlsx dictionary; explicit alias where indicated
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,8.xlsx dictionary; explicit alias where indicated
+Butylated hydroxytoluene,butylated.hydroxytoluene,8.xlsx dictionary; explicit alias where indicated
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,8.xlsx dictionary; explicit alias where indicated
+Z-nerolidol,Z.nerolidol,8.xlsx dictionary; explicit alias where indicated
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,8.xlsx dictionary; explicit alias where indicated
+α-calacorene,alpha.calacorene,8.xlsx dictionary; explicit alias where indicated
+E-nerolidol,E.nerolidol,8.xlsx dictionary; explicit alias where indicated
+Tobacarol,dihydroisocaryophyllene.epoxide,8.xlsx dictionary; explicit alias where indicated
+Caryophyllene alcohol,caryophyllene.alcohol,8.xlsx dictionary; explicit alias where indicated
+Neryl isovalerate,neryl.isovalerate,8.xlsx dictionary; explicit alias where indicated
+Spathulenol,spathulenol,8.xlsx dictionary; explicit alias where indicated
+Caryophyllene oxide,caryophyllene.oxide,8.xlsx dictionary; explicit alias where indicated
+Humulene epoxide II,humulene.epoxide.II,8.xlsx dictionary; explicit alias where indicated
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,8.xlsx dictionary; explicit alias where indicated
+Epicubenol,X1.10.di.epi.cubenol,8.xlsx dictionary; explicit alias where indicated
+Isopropyl laurate,isopropyl.laurate,8.xlsx dictionary; explicit alias where indicated
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,8.xlsx dictionary; explicit alias where indicated
+Gamma-eudesmol,gamma.eudesmol,8.xlsx dictionary; explicit alias where indicated
+α-muurolol,alpha.muurolol,8.xlsx dictionary; explicit alias where indicated
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,8.xlsx dictionary; explicit alias where indicated
+Tau-cadinol,tau.cadinol,8.xlsx dictionary; explicit alias where indicated
+Kongol,selin.11.en.4.alpha.ol,8.xlsx dictionary; explicit alias where indicated
+α-eudesmol,alpha.eudesmol,8.xlsx dictionary; explicit alias where indicated
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,8.xlsx dictionary; explicit alias where indicated
+Tau-muurolol,tau.muurolol,8.xlsx dictionary; explicit alias where indicated
+N-tetradecanol,n.tetradecanol,8.xlsx dictionary; explicit alias where indicated
+Eoeniculin,foeniculin,8.xlsx dictionary; explicit alias where indicated
+Cadalene,cadalene,8.xlsx dictionary; explicit alias where indicated
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,8.xlsx dictionary; explicit alias where indicated
+"E,Z-farnesal",X2E.6Z.farnesal,8.xlsx dictionary; explicit alias where indicated
+Caryophyllene acetate,caryophyllene.acetate,8.xlsx dictionary; explicit alias where indicated
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,8.xlsx dictionary; explicit alias where indicated
+"Z,E-farnesal",X2Z.6E.farnesal,8.xlsx dictionary; explicit alias where indicated
+"Z,Z-farnesol",X2Z.6Z.farnesol,8.xlsx dictionary; explicit alias where indicated
+"Z,E-farnesol",X2Z.6E.farnesol,8.xlsx dictionary; explicit alias where indicated
+Ambroxide,ambroxide,8.xlsx dictionary; explicit alias where indicated
+Benzyl benzoate,benzyl.benzoate,8.xlsx dictionary; explicit alias where indicated
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,8.xlsx dictionary; explicit alias where indicated
+Ethyl tetradecanoate,ethyl.tetradecanoate,8.xlsx dictionary; explicit alias where indicated
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,8.xlsx dictionary; explicit alias where indicated
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,8.xlsx dictionary; explicit alias where indicated
+Ethyl pentadecanoate,ethyl.pentadecanoate,8.xlsx dictionary; explicit alias where indicated
+Methyl hexadecanoate,methyl.hexadecanoate,8.xlsx dictionary; explicit alias where indicated
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,8.xlsx dictionary; explicit alias where indicated
+Ethyl hexadecanoate,ethyl.hexadecanoate,8.xlsx dictionary; explicit alias where indicated
+Manool oxide,manool.oxide,8.xlsx dictionary; explicit alias where indicated
+13-epi manool oxide,X13.epi.manool.oxide,8.xlsx dictionary; explicit alias where indicated
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,8.xlsx dictionary; explicit alias where indicated
+Manool,manool,8.xlsx dictionary; explicit alias where indicated
+Ethyl octadecanoate,ethyl.octadecanoate,8.xlsx dictionary; explicit alias where indicated
+Ethyl pentanoate,ethyl.pentanoate,8.xlsx dictionary; explicit alias where indicated
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,8.xlsx dictionary; explicit alias where indicated
+Total ester compounds,esters_sum,8.xlsx dictionary; explicit alias where indicated
+Total hop aroma compounds,aroma_hops_sum,8.xlsx dictionary; explicit alias where indicated
+Total acids,acids_sum,8.xlsx dictionary; explicit alias where indicated
+Total sulfur compounds,sulfur_sum,8.xlsx dictionary; explicit alias where indicated

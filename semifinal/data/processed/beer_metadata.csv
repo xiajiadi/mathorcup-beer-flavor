@@ -1,0 +1,251 @@
+﻿beer,fine_style,panel_count
+1,Brut,3
+2,Low/No alcohol,5
+3,Blond,13
+4,Strong ale,6
+5,Blond,4
+6,Amber,8
+7,Saison,6
+8,Hoppy,5
+9,Hoppy,9
+10,Low/No alcohol,5
+11,Amber,9
+12,Lambic,7
+13,Christmas,9
+14,Brett/cofermented,11
+15,Tripel,6
+16,Dubbel,10
+17,Tripel,6
+18,Lambic,8
+19,Amber,8
+20,Saison,13
+21,Lambic,7
+22,Wheat,7
+23,Tripel,19
+24,Kriek,7
+25,Brown,8
+26,West Flanders ale,18
+27,Hoppy,5
+28,Pils/Lager,11
+29,Saison,7
+30,Blond,11
+31,Hoppy,9
+32,Amber,8
+33,Fruitbeer,4
+34,Tripel,8
+35,Blond,11
+36,Brown,8
+37,Strong ale,31
+38,Christmas,3
+39,Hoppy,5
+40,Low/No alcohol,5
+41,Lambic,11
+42,Lambic,6
+43,Amber,8
+44,Wheat,8
+45,Tripel,10
+46,Blond,10
+47,Tripel,9
+48,Dubbel,10
+49,Blond,13
+50,Fruitbeer,4
+51,Strong ale,6
+52,Stout/Porter,8
+53,Brown,18
+54,Kriek,4
+55,Hoppy,5
+56,Saison,7
+57,Tripel,10
+58,Saison,6
+59,Blond,10
+60,Christmas,5
+61,Stout/Porter,10
+62,Blond,11
+63,Amber,11
+64,Blond,10
+65,Hoppy,9
+66,Tripel,9
+67,Stout/Porter,3
+68,Tripel,3
+69,Tripel,11
+70,Blond,11
+71,Blond,11
+72,Hoppy,9
+73,Blond,11
+74,Faro,7
+75,Lambic,19
+76,Blond,10
+77,Blond,10
+78,Brown,8
+79,Hoppy,9
+80,Hoppy,9
+81,Pils/Lager,10
+82,Kriek,7
+83,Low/No alcohol,5
+84,West Flanders ale,9
+85,Tripel,10
+86,Low/No alcohol,5
+87,Stout/Porter,8
+88,Kriek,7
+89,Brown,8
+90,Pils/Lager,8
+91,Strong ale,7
+92,Amber,6
+93,Tripel,8
+94,Blond,13
+95,Christmas,9
+96,Pils/Lager,11
+97,Hoppy,9
+98,Brown,8
+99,Strong ale,9
+100,Dubbel,10
+101,Blond,10
+102,Christmas,4
+103,Stout/Porter,3
+104,Strong ale,9
+105,Strong ale,6
+106,Christmas,9
+107,Dubbel,10
+108,Brown,8
+109,Brown,9
+110,Blond,10
+111,Dubbel,7
+112,Brown,9
+113,Blond,11
+114,Hoppy,24
+115,Lambic,8
+116,Lambic,7
+117,Strong ale,3
+118,West Flanders ale,9
+119,Pils/Lager,8
+120,Hoppy,6
+121,Blond,13
+122,Brett/cofermented,6
+123,Stout/Porter,5
+124,Pils/Lager,8
+125,Blond,11
+126,Amber,6
+127,Blond,25
+128,Amber,8
+129,Brown,8
+130,Brut,3
+131,Scotch,5
+132,Saison,5
+133,Strong ale,7
+134,Strong ale,7
+135,Tripel,8
+136,Blond,6
+137,Amber,9
+138,Kriek,7
+139,Pils/Lager,27
+140,Tripel,9
+141,Low/No alcohol,5
+142,Wheat,8
+143,Hoppy,9
+144,Lambic,8
+145,Saison,7
+146,Scotch,5
+147,Tripel,11
+148,Strong ale,9
+149,Blond,6
+150,Brett/cofermented,11
+151,Faro,7
+152,Wheat,8
+153,Kriek,7
+154,Tripel,10
+155,Low/No alcohol,5
+156,Kriek,7
+157,Tripel,3
+158,Amber,8
+159,Flanders old brown,9
+160,Wheat,8
+161,Flanders old brown,18
+162,Lambic,11
+163,Tripel,11
+164,Blond,11
+165,Fruitbeer,4
+166,Saison,6
+167,Flanders old brown,9
+168,Scotch,5
+169,Hoppy,9
+170,Strong ale,6
+171,Tripel,3
+172,Wheat,8
+173,Stout/Porter,10
+174,Dubbel,10
+175,Strong ale,6
+176,West Flanders ale,9
+177,Fruitbeer,4
+178,West Flanders ale,9
+179,Flanders old brown,8
+180,Christmas,9
+181,Christmas,9
+182,Stout/Porter,8
+183,Saison,7
+184,Fruitbeer,4
+185,Pils/Lager,19
+186,Strong ale,3
+187,Dubbel,9
+188,Stout/Porter,10
+189,Tripel,11
+190,Flanders old brown,9
+191,Tripel,11
+192,Brut,3
+193,Blond,10
+194,Dubbel,10
+195,Wheat,8
+196,Strong ale,7
+197,Wheat,8
+198,Dubbel,9
+199,Tripel,11
+200,West Flanders ale,9
+201,Stout/Porter,10
+202,Stout/Porter,28
+203,Brett/cofermented,11
+204,Tripel,8
+205,Brut,3
+206,Brown,8
+207,Fruitbeer,4
+208,Wheat,8
+209,Pils/Lager,8
+210,Amber,8
+211,Lambic,11
+212,Stout/Porter,10
+213,Hoppy,9
+214,Christmas,21
+215,Blond,11
+216,Scotch,5
+217,Tripel,10
+218,Pils/Lager,8
+219,Hoppy,17
+220,Kriek,14
+221,Dubbel,9
+222,Brett/cofermented,8
+223,Low/No alcohol,5
+224,Wheat,31
+225,Strong ale,7
+226,Strong ale,9
+227,Fruitbeer,4
+228,Tripel,5
+229,Wheat,8
+230,Pils/Lager,8
+231,Stout/Porter,8
+232,Kriek,7
+233,Scotch,5
+234,Blond,11
+235,Strong ale,9
+236,Brett/cofermented,6
+237,Brown,8
+238,Blond,21
+239,Tripel,11
+240,Tripel,10
+241,Kriek,6
+242,Saison,7
+243,Wheat,8
+244,West Flanders ale,9
+245,Tripel,8
+246,Blond,9
+247,Fruitbeer,4
+248,Blond,13
+249,Blond,10
+250,Faro,7
