@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "rows": 3300,
+  "q2_top3_rows": 150,
+  "migrated_source_rows": 22,
+  "q1_predictor": "full_design_predictor",
+  "interpretation": "explanatory, not causal"
+}

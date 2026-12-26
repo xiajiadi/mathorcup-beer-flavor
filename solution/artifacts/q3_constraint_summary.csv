@@ -1,0 +1,55 @@
+method,variant,defect,pass,n_source,n_source_missing,constraint_source_basis,rule,grid_search_failed_count,final_rollback_count
+gaussian_ot_anchor,strict_nonincrease,DMS,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+gaussian_ot_anchor,strict_nonincrease,X2.3.butanedione,True,11,2.0,observed values; missing rows compared only with full-dataset median-imputed source value; true concentration unknown,"per-row model-scale value <= source; missing-source rows are constrained against the imputed model value, not the unknown true concentration",,
+gaussian_ot_anchor,strict_nonincrease,X4VG,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+gaussian_ot_anchor,strict_nonincrease,X.E..2.nonenal,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+gaussian_ot_anchor,strict_nonincrease,dms,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,strict_nonincrease,diacetyl,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,strict_nonincrease,X4vg,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,strict_nonincrease,t2n,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,strict_nonincrease,stale_hops,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,exceedance_nonincrease,DMS,True,11,0.0,observed source measurements,per-row verified monotone model-scale threshold exceedance <= source; OAV exact only for uncensored values,,
+gaussian_ot_anchor,exceedance_nonincrease,X2.3.butanedione,True,11,2.0,observed values; missing rows compared only with full-dataset median-imputed source value; true concentration unknown,"no verified unit/transform; fallback strict nonincrease; missing-source rows are constrained against the imputed model value, not the unknown true concentration",,
+gaussian_ot_anchor,exceedance_nonincrease,X4VG,True,11,0.0,observed source measurements,per-row verified monotone model-scale threshold exceedance <= source; OAV exact only for uncensored values,,
+gaussian_ot_anchor,exceedance_nonincrease,X.E..2.nonenal,True,11,0.0,observed source measurements,no verified unit/transform; fallback strict nonincrease,,
+gaussian_ot_anchor,exceedance_nonincrease,dms,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,exceedance_nonincrease,diacetyl,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,exceedance_nonincrease,X4vg,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,exceedance_nonincrease,t2n,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_anchor,exceedance_nonincrease,stale_hops,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,strict_nonincrease,DMS,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+gaussian_ot_sparse,strict_nonincrease,X2.3.butanedione,True,11,2.0,observed values; missing rows compared only with full-dataset median-imputed source value; true concentration unknown,"per-row model-scale value <= source; missing-source rows are constrained against the imputed model value, not the unknown true concentration",,
+gaussian_ot_sparse,strict_nonincrease,X4VG,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+gaussian_ot_sparse,strict_nonincrease,X.E..2.nonenal,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+gaussian_ot_sparse,strict_nonincrease,dms,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,strict_nonincrease,diacetyl,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,strict_nonincrease,X4vg,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,strict_nonincrease,t2n,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,strict_nonincrease,stale_hops,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,exceedance_nonincrease,DMS,True,11,0.0,observed source measurements,per-row verified monotone model-scale threshold exceedance <= source; OAV exact only for uncensored values,,
+gaussian_ot_sparse,exceedance_nonincrease,X2.3.butanedione,True,11,2.0,observed values; missing rows compared only with full-dataset median-imputed source value; true concentration unknown,"no verified unit/transform; fallback strict nonincrease; missing-source rows are constrained against the imputed model value, not the unknown true concentration",,
+gaussian_ot_sparse,exceedance_nonincrease,X4VG,True,11,0.0,observed source measurements,per-row verified monotone model-scale threshold exceedance <= source; OAV exact only for uncensored values,,
+gaussian_ot_sparse,exceedance_nonincrease,X.E..2.nonenal,True,11,0.0,observed source measurements,no verified unit/transform; fallback strict nonincrease,,
+gaussian_ot_sparse,exceedance_nonincrease,dms,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,exceedance_nonincrease,diacetyl,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,exceedance_nonincrease,X4vg,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,exceedance_nonincrease,t2n,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+gaussian_ot_sparse,exceedance_nonincrease,stale_hops,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,strict_nonincrease,DMS,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+mean_shift_baseline,strict_nonincrease,X2.3.butanedione,True,11,2.0,observed values; missing rows compared only with full-dataset median-imputed source value; true concentration unknown,"per-row model-scale value <= source; missing-source rows are constrained against the imputed model value, not the unknown true concentration",,
+mean_shift_baseline,strict_nonincrease,X4VG,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+mean_shift_baseline,strict_nonincrease,X.E..2.nonenal,True,11,0.0,observed source measurements,per-row model-scale value <= source,,
+mean_shift_baseline,strict_nonincrease,dms,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,strict_nonincrease,diacetyl,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,strict_nonincrease,X4vg,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,strict_nonincrease,t2n,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,strict_nonincrease,stale_hops,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,exceedance_nonincrease,DMS,True,11,0.0,observed source measurements,per-row verified monotone model-scale threshold exceedance <= source; OAV exact only for uncensored values,,
+mean_shift_baseline,exceedance_nonincrease,X2.3.butanedione,True,11,2.0,observed values; missing rows compared only with full-dataset median-imputed source value; true concentration unknown,"no verified unit/transform; fallback strict nonincrease; missing-source rows are constrained against the imputed model value, not the unknown true concentration",,
+mean_shift_baseline,exceedance_nonincrease,X4VG,True,11,0.0,observed source measurements,per-row verified monotone model-scale threshold exceedance <= source; OAV exact only for uncensored values,,
+mean_shift_baseline,exceedance_nonincrease,X.E..2.nonenal,True,11,0.0,observed source measurements,no verified unit/transform; fallback strict nonincrease,,
+mean_shift_baseline,exceedance_nonincrease,dms,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,exceedance_nonincrease,diacetyl,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,exceedance_nonincrease,X4vg,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,exceedance_nonincrease,t2n,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0
+mean_shift_baseline,exceedance_nonincrease,stale_hops,True,11,,,"Q1 sensory proxy no increase; 41-point alpha grid, source fallback if infeasible",0.0,0.0

@@ -1,0 +1,9 @@
+* -text
+*.py linguist-language=Python
+*.svg linguist-generated
+*.csv linguist-generated
+*.json linguist-generated
+*.joblib binary
+*.pdf binary
+*.xlsx binary
+*.zip binary

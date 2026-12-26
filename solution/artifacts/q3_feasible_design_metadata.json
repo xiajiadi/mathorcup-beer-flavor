@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "seed": 20261030,
+  "candidates_per_source": 600,
+  "total_candidates": 6600,
+  "source_beers": [
+    124,
+    81,
+    218,
+    96,
+    230,
+    185,
+    139,
+    209,
+    119,
+    90,
+    28
+  ],
+  "direction_proposals": [
+    "gaussian_ot_anchor",
+    "gaussian_ot_sparse",
+    "mean_shift_baseline"
+  ],
+  "direction_mix": "one-hot proposal directions or Dirichlet nonnegative convex combinations",
+  "coordinate_masks": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "step_range": [
+    0.15,
+    1.0
+  ],
+  "movement_floor_mean_abs_training_scale": 0.01,
+  "chemical_constraint": "existing strict per-defect model-scale nonincrease projection",
+  "sensory_constraint": "all five Q1 raw means and upper guards <= source + 1e-8",
+  "target_distance": "full-data target-style shrunk-covariance Mahalanobis distance in Gaussian empirical-marginal space",
+  "derived_update": "residual anchored f(x_new) + [x_source_derived - f(x_source)]",
+  "outer_validation_modified": false,
+  "main_q3_outputs_modified": false,
+  "elapsed_seconds": 15.275647100061178,
+  "n_feasible_sources": 3,
+  "n_sources_retained": 8,
+  "sensory_profile_file": "q3_feasible_design_full_sensory_profile.csv"
+}

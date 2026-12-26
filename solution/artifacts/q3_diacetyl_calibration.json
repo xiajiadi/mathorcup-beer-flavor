@@ -1,0 +1,155 @@
+{
+  "audit_date": "2026-10-27",
+  "scope": "single-analyte, 3-fold calibration-form check; no Q1/Q3 model or source array changed",
+  "field": "X2.3.butanedione",
+  "chemical_name": "Diacetyl",
+  "origin_paper": "Yeast",
+  "calibrated_status": "yes_gcms",
+  "calibrated_unit": "mg/L",
+  "input_feature_unit": "not independently specified for attachment 1 value; left unknown",
+  "sensory_threshold_mg_L": 0.09,
+  "join": {
+    "method": "one-to-one exact beer key",
+    "official_beers": 250,
+    "calibration_beers": 250,
+    "matched_rows": 250,
+    "positive_pairs_used": 241,
+    "input_feature_missing_in_matched": 9,
+    "calibrated_concentration_missing_in_matched": 0,
+    "calibrated_zero_count": 9,
+    "calibrated_negative_count": 0,
+    "calibration_value_missing_beer_ids": [],
+    "feature_value_missing_beer_ids": [
+      26,
+      28,
+      33,
+      44,
+      119,
+      129,
+      176,
+      199,
+      223
+    ],
+    "zero_concentration_beer_ids": [
+      26,
+      28,
+      33,
+      44,
+      119,
+      129,
+      176,
+      199,
+      223
+    ],
+    "zero_concentration_and_feature_missing_beer_ids": [
+      26,
+      28,
+      33,
+      44,
+      119,
+      129,
+      176,
+      199,
+      223
+    ],
+    "unmatched_rows": []
+  },
+  "positive_pair_ranges": {
+    "input_X_min": 5.9e-08,
+    "input_X_max": 121.7310182,
+    "concentration_mg_L_min": 5.9e-08,
+    "concentration_mg_L_max": 121.731018246,
+    "input_X_zero_count": 0,
+    "input_X_negative_count": 0
+  },
+  "cross_validation": {
+    "folds": 3,
+    "split": "StratifiedKFold(3, shuffle=True, random_state=20261027)",
+    "seed": 20261027,
+    "metric_scope": "positive exact-key concentration pairs only; calibration-missing rows excluded, not treated as non-detects",
+    "threshold_0_09_mg_L_training_coverage_each_fold": {
+      "0": true,
+      "1": true,
+      "2": true
+    }
+  },
+  "identity_comparison": {
+    "pairs_within_1e-8": 231,
+    "pairs_within_1e-6": 238,
+    "pairs_within_0_01_mg_L": 238,
+    "mae_mg_L": 0.002690617089211643,
+    "median_abs_error_mg_L": 0.0,
+    "p95_abs_error_mg_L": 2.0000072709080996e-09,
+    "max_abs_error_mg_L": 0.31101582000000005,
+    "pearson_r": 0.9999982371860985,
+    "spearman_r": 0.9963435737559528,
+    "largest_discrepancies": [
+      {
+        "beer": 156,
+        "X2.3.butanedione_feature": 0.434129935,
+        "X2.3.butanedione_cal": 0.123114115,
+        "abs_error": 0.31101582000000005
+      },
+      {
+        "beer": 34,
+        "X2.3.butanedione_feature": 0.289621935,
+        "X2.3.butanedione_cal": 0.530465527,
+        "abs_error": 0.24084359200000005
+      },
+      {
+        "beer": 151,
+        "X2.3.butanedione_feature": 0.139752287,
+        "X2.3.butanedione_cal": 0.043173294,
+        "abs_error": 0.096578993
+      },
+      {
+        "beer": 108,
+        "X2.3.butanedione_feature": 5e-05,
+        "X2.3.butanedione_cal": 4.995e-05,
+        "abs_error": 5.0000000000001215e-08
+      },
+      {
+        "beer": 73,
+        "X2.3.butanedione_feature": 121.7310182,
+        "X2.3.butanedione_cal": 121.731018246,
+        "abs_error": 4.6000010911484424e-08
+      }
+    ]
+  },
+  "previous_exact_transform_audit": {
+    "field": "X2.3.butanedione",
+    "matched": 241,
+    "zero_count_raw": 0,
+    "best_transform": "not_verified",
+    "closest_candidate": "identity",
+    "identity": 0.31101582000000005,
+    "log10_positive": 119.64561694521568,
+    "ln_positive": 116.92920435782254,
+    "inferred_zero_floor": NaN,
+    "min_positive_raw": 5.9e-08,
+    "floor_over_minpositive": NaN
+  },
+  "candidate_model_names": [
+    "affine_C_from_10_power_X",
+    "affine_C_from_X",
+    "direct_10_power_X",
+    "direct_exp_X",
+    "identity_X_to_C",
+    "log10_C_from_X",
+    "power_C_from_X",
+    "training_median"
+  ],
+  "internal_standard_check": {
+    "metadata_internal_standard_fields": [
+      "X2.3.hexanedione",
+      "X2.heptanol",
+      "X3.methyl.2.butenal",
+      "X4.fluorobenzaldehyde",
+      "guaiacol"
+    ],
+    "available_in_attachment1_and_calibrated_table": [],
+    "ratio_candidate_tested": false,
+    "note": "No substitute internal standard was guessed."
+  },
+  "decision_boundary": "All model coefficients and holdout metrics are reported; no feature_dictionary/q3.py change is implied. Use a physical mapping only if cross-fold error and row-level exceptions are accepted by the team."
+}

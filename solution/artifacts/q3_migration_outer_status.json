@@ -1,0 +1,40 @@
+[
+  {
+    "fold": 0,
+    "status": "completed",
+    "predictor": "q1_outer0.joblib",
+    "n_test_source": 4,
+    "outer_test_indices": [
+      8,
+      41,
+      104,
+      108
+    ],
+    "outer_transfer_kappa": 20.0
+  },
+  {
+    "fold": 1,
+    "status": "completed",
+    "predictor": "q1_outer1.joblib",
+    "n_test_source": 3,
+    "outer_test_indices": [
+      23,
+      24,
+      51
+    ],
+    "outer_transfer_kappa": 20.0
+  },
+  {
+    "fold": 2,
+    "status": "completed",
+    "predictor": "q1_outer2.joblib",
+    "n_test_source": 4,
+    "outer_test_indices": [
+      19,
+      22,
+      36,
+      171
+    ],
+    "outer_transfer_kappa": 20.0
+  }
+]

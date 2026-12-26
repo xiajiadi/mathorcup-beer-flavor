@@ -1,0 +1,188 @@
+[
+  {
+    "scope": "outer0",
+    "family": "Ridge",
+    "params": {
+      "alpha": 1000
+    },
+    "inner_normalized_mse": 1.0843463657370165,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer0",
+    "family": "PLS",
+    "params": {
+      "n_components": 5
+    },
+    "inner_normalized_mse": 1.1403582845963491,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer0",
+    "family": "ExtraTrees",
+    "params": {
+      "min_samples_leaf": 2
+    },
+    "inner_normalized_mse": 0.7832677914037293,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer0",
+    "family": "Nature_GBR",
+    "params": {
+      "max_depth": 2
+    },
+    "inner_normalized_mse": 0.803642893817746,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer0",
+    "family": "CatBoost",
+    "params": {
+      "depth": 3
+    },
+    "inner_normalized_mse": 0.7808919167037028,
+    "selected_iterations": [
+      597,
+      580,
+      595
+    ]
+  },
+  {
+    "scope": "outer0",
+    "family": "CatBoost_network",
+    "params": {
+      "depth": 3
+    },
+    "inner_normalized_mse": 0.7789237670048248,
+    "selected_iterations": [
+      599,
+      600,
+      589
+    ]
+  },
+  {
+    "scope": "outer1",
+    "family": "Ridge",
+    "params": {
+      "alpha": 1000
+    },
+    "inner_normalized_mse": 0.8322597484768338,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer1",
+    "family": "PLS",
+    "params": {
+      "n_components": 5
+    },
+    "inner_normalized_mse": 0.8566937326274167,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer1",
+    "family": "ExtraTrees",
+    "params": {
+      "min_samples_leaf": 2
+    },
+    "inner_normalized_mse": 0.7824237994752049,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer1",
+    "family": "Nature_GBR",
+    "params": {
+      "max_depth": 1
+    },
+    "inner_normalized_mse": 0.7983686098960916,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer1",
+    "family": "CatBoost",
+    "params": {
+      "depth": 3
+    },
+    "inner_normalized_mse": 0.7783615206821457,
+    "selected_iterations": [
+      593,
+      599,
+      596
+    ]
+  },
+  {
+    "scope": "outer1",
+    "family": "CatBoost_network",
+    "params": {
+      "depth": 3
+    },
+    "inner_normalized_mse": 0.7774856329252897,
+    "selected_iterations": [
+      600,
+      592,
+      600
+    ]
+  },
+  {
+    "scope": "outer2",
+    "family": "Ridge",
+    "params": {
+      "alpha": 1000
+    },
+    "inner_normalized_mse": 1716.91842286666,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer2",
+    "family": "PLS",
+    "params": {
+      "n_components": 5
+    },
+    "inner_normalized_mse": 3507.3686446107613,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer2",
+    "family": "ExtraTrees",
+    "params": {
+      "min_samples_leaf": 2
+    },
+    "inner_normalized_mse": 0.7916392349252652,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer2",
+    "family": "Nature_GBR",
+    "params": {
+      "max_depth": 1
+    },
+    "inner_normalized_mse": 0.8081100012176761,
+    "selected_iterations": null
+  },
+  {
+    "scope": "outer2",
+    "family": "CatBoost",
+    "params": {
+      "depth": 3
+    },
+    "inner_normalized_mse": 0.7763854489798127,
+    "selected_iterations": [
+      304,
+      426,
+      576
+    ]
+  },
+  {
+    "scope": "outer2",
+    "family": "CatBoost_network",
+    "params": {
+      "depth": 3
+    },
+    "inner_normalized_mse": 0.7770523849007327,
+    "selected_iterations": [
+      346,
+      507,
+      600
+    ]
+  }
+]

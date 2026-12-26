@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "design_file": "q3_feasible_design.csv",
+  "profile_file": "q3_feasible_design_full_sensory_profile.csv",
+  "candidate_file": "q3_feasible_design_candidates.csv",
+  "n_source_beers": 11,
+  "n_candidates": 6600,
+  "n_feasible_designs": 3,
+  "n_source_retained": 8,
+  "selected_beers": [
+    218,
+    209,
+    119
+  ],
+  "actual_moved_feature_pairs": 84,
+  "actual_moved_rows": 3,
+  "q1_sensory_targets": [
+    "X4vg",
+    "diacetyl",
+    "dms",
+    "stale_hops",
+    "t2n"
+  ],
+  "q1_max_positive_raw_excess": 0.0,
+  "q1_max_positive_upper_excess": 0.0,
+  "max_chemical_excess": 0.0,
+  "max_internal_standard_abs_change": 0.0,
+  "target_distance_reduction_by_beer": {
+    "124": 0.0,
+    "81": 0.0,
+    "218": 0.027396543079678537,
+    "96": 0.0,
+    "230": 0.0,
+    "185": 0.0,
+    "139": 0.0,
+    "209": 0.05119258391509973,
+    "119": 1.1849907798729333,
+    "90": 0.0,
+    "28": 0.0
+  },
+  "mean_abs_delta_training_scale_by_beer": {
+    "124": 0.0,
+    "81": 0.0,
+    "218": 0.013762670199541204,
+    "96": 0.0,
+    "230": 0.0,
+    "185": 0.0,
+    "139": 0.0,
+    "209": 0.01742785722558797,
+    "119": 0.053181802823920474,
+    "90": 0.0,
+    "28": 0.0
+  },
+  "checks": {
+    "candidate_budget_and_selection": true,
+    "full_50_target_profile_matches_fresh_q1": true,
+    "profile_row_alignment_matches_design": true,
+    "profile_target_pairs_checked": 700,
+    "q1_raw_means_nonincrease": true,
+    "q1_upper_guards_nonincrease": true,
+    "strict_chemical_nonincrease": true,
+    "internal_standard_unchanged": true,
+    "selected_designs_reduce_recomputed_target_distance": true,
+    "source_fallback_rows_are_exact_source": true,
+    "movement_metric_recomputed": true,
+    "stored_mahalanobis_matches_recalculation": true,
+    "all_selected_rows_meet_actual_movement_floor": true,
+    "candidate_chemical_violations_zero_for_selected": true,
+    "source_rows_with_missing_defect_values": 2
+  }
+}

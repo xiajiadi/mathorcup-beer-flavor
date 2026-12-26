@@ -1,0 +1,62 @@
+{
+  "n_beers": 250,
+  "n_targets": 50,
+  "n_beer_target_cells": 12500,
+  "n_individual_ratings": 109850,
+  "individual_grade_counts": [
+    64425,
+    8230,
+    11441,
+    11569,
+    9054,
+    4193,
+    938
+  ],
+  "individual_zero_share": 0.5864815657715066,
+  "modal_tie_cells": 1359,
+  "median_half_tie_cells": 934,
+  "median_vs_mean_consensus": {
+    "exact_agreement": 0.65656,
+    "within1_agreement": 0.97864,
+    "grade_mae": 0.36488
+  },
+  "mode_vs_mean_consensus": {
+    "exact_agreement": 0.5004,
+    "within1_agreement": 0.89248,
+    "grade_mae": 0.62136,
+    "mode_tie_share": 0.10872
+  },
+  "rater_equal_vs_record_weighted": {
+    "mean_abs_raw_mean_difference": 0.00322263801070005,
+    "median_abs_raw_mean_difference": 0.0,
+    "p95_abs_raw_mean_difference": 0.0,
+    "p99_abs_raw_mean_difference": 0.10695522743510365,
+    "max_abs_raw_mean_difference": 0.4605128205128204,
+    "beer_target_cells": 12500,
+    "consensus_grade_flip_cells": 43,
+    "consensus_grade_flip_rate": 0.00344,
+    "exact_grade_agreement": 0.99656
+  },
+  "rater_weighting_audit": {
+    "weighting": "first average repeated records within beer_name×taster, then arithmetic mean across unique tasters",
+    "raw_rows": 2197,
+    "unique_beers": 250,
+    "unique_tasters": 16,
+    "beer_taster_pairs_with_multiple_records": 140,
+    "beers_with_multiple_dates": 12,
+    "records_per_beer_min_median_max": [
+      3,
+      8.0,
+      31
+    ],
+    "unique_tasters_per_beer_min_median_max": [
+      3,
+      8.0,
+      14
+    ]
+  },
+  "mean_grade_rounding": "floor(arithmetic mean of individual 0-6 ratings + 0.5); ties round upward",
+  "median_grade_rounding": "discrete median; even-sample median averages the two central grades; then floor(median+0.5)",
+  "mode_tie_rule": "lowest grade among tied modes",
+  "estimand_note": "Individual-rating distribution weights beer-attribute pairs by rating-record count; repeated rows are not independent beers. Consensus distributions give each beer-attribute cell equal weight."
+}

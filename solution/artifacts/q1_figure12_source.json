@@ -1,0 +1,5 @@
+{
+  "bootstrap_table": "q1_strong_comparison_bootstrap.csv",
+  "baseline": "作者GBR参数族四配置",
+  "replicates": 1000
+}

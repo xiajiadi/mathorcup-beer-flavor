@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "proper_n": 124,
+    "calibration_n": 42,
+    "order_statistic": 41,
+    "nominal_coverage": 0.95,
+    "base": "fixed depth-3 joint CatBoost; calibration labels excluded from all fitting/selection"
+  },
+  {
+    "fold": 1,
+    "proper_n": 125,
+    "calibration_n": 42,
+    "order_statistic": 41,
+    "nominal_coverage": 0.95,
+    "base": "fixed depth-3 joint CatBoost; calibration labels excluded from all fitting/selection"
+  },
+  {
+    "fold": 2,
+    "proper_n": 125,
+    "calibration_n": 42,
+    "order_statistic": 41,
+    "nominal_coverage": 0.95,
+    "base": "fixed depth-3 joint CatBoost; calibration labels excluded from all fitting/selection"
+  }
+]

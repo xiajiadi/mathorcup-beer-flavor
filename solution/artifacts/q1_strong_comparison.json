@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "comparison": "paired same-beer, same-target outer OOF on attachment-4 standardized sensory scores",
+  "models": [
+    {
+      "model": "Adaptive_ensemble",
+      "n_beers": 250,
+      "n_targets": 50,
+      "macro_r2": 0.24086462110352305,
+      "macro_mae": 0.3390906746729933,
+      "macro_rmse": 0.47671200360507077
+    },
+    {
+      "model": "Author_GBR_reduced_search",
+      "n_beers": 250,
+      "n_targets": 50,
+      "macro_r2": 0.19589165828270882,
+      "macro_mae": 0.34474244092968853,
+      "macro_rmse": 0.4903160710940257
+    }
+  ],
+  "point_differences_main_minus_author": {
+    "macro_r2": 0.04497296282081423,
+    "macro_mae": -0.005651766256695223,
+    "macro_rmse": -0.01360406748895493
+  },
+  "interpretation_sign": {
+    "macro_r2": "positive favors main",
+    "macro_mae": "negative favors main",
+    "macro_rmse": "negative favors main"
+  },
+  "style_stratified_paired_bootstrap": {
+    "replicates": 1000,
+    "seed": 20261027,
+    "strata": "official fine styles",
+    "percentile_2_5_median_97_5": {
+      "delta_r2_main_minus_author": [
+        0.025109191443474333,
+        0.04696117100484275,
+        0.07469379569448713
+      ],
+      "mae_reduction_author_minus_main": [
+        0.0021369776306862085,
+        0.005661536369264308,
+        0.008650603897429218
+      ],
+      "rmse_reduction_author_minus_main": [
+        0.007577177007001705,
+        0.01376442132854247,
+        0.018937593090102064
+      ]
+    },
+    "scope": "conditional on fixed OOF predictions and these outer splits; not a confidence interval for refitting the training algorithm"
+  },
+  "same_outer_masks": true,
+  "same_labels": true,
+  "n_beers": 250,
+  "n_targets": 50,
+  "note": "The author GBR comparator is a four-configuration reduced search within the documented parameter family, not the full paper grid; no 0-6 grade comparison is made because this baseline was trained on y_z only."
+}

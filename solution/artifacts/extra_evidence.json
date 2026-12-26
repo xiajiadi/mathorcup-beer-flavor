@@ -1,0 +1,25 @@
+{
+  "raw_mean_hierarchy": {
+    "pairs": 24,
+    "beer_pairs": 6000,
+    "violations": 0
+  },
+  "qwk_eligible_targets": 50,
+  "q3_fixed_validation_style_bootstrap": {
+    "replicates": 2000,
+    "styles": 22,
+    "delta_global_minus_hier_w1": 0.12948106363327794,
+    "percentile_interval": [
+      0.06000678847146455,
+      0.13194502866974697,
+      0.1914791152554971
+    ],
+    "scope": "resample styles of fixed saved validation outputs; not retraining-algorithm uncertainty"
+  },
+  "q1_runtime": {
+    "repeats": 5,
+    "median_batch_seconds": 0.4701867001131177,
+    "median_ms_per_beer": 1.8807468004524708,
+    "scope": "CPU batch inference with loaded final model, 250 beers; warm model, no model load time"
+  }
+}

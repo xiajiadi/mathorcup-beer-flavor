@@ -1,0 +1,58 @@
+[
+  {
+    "key": "CatBoost",
+    "url": "https://arxiv.org/abs/1706.09516",
+    "status": "read",
+    "title": "[1706.09516] CatBoost: unbiased boosting with categorical features",
+    "bytes": 43138,
+    "access_date": "2026-10-27"
+  },
+  {
+    "key": "SHAP",
+    "url": "https://arxiv.org/abs/1705.07874",
+    "status": "read",
+    "title": "[1705.07874] A Unified Approach to Interpreting Model Predictions",
+    "bytes": 43338,
+    "access_date": "2026-10-27"
+  },
+  {
+    "key": "nested_cv",
+    "url": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-7-91",
+    "status": "read",
+    "title": "Bias in error estimation when using cross-validation for model selection | BMC Bioinformatics | Springer Nature Link",
+    "bytes": 324439,
+    "access_date": "2026-10-27"
+  },
+  {
+    "key": "conformal_split",
+    "url": "https://arxiv.org/abs/1604.04173",
+    "status": "read",
+    "title": "[1604.04173] Distribution-Free Predictive Inference For Regression",
+    "bytes": 43779,
+    "access_date": "2026-10-27"
+  },
+  {
+    "key": "WGCNA",
+    "url": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-559",
+    "status": "read",
+    "title": "WGCNA: an R package for weighted correlation network analysis | BMC Bioinformatics | Springer Nature Link",
+    "bytes": 461541,
+    "access_date": "2026-10-27"
+  },
+  {
+    "key": "stability",
+    "url": "https://arxiv.org/abs/0809.2932",
+    "status": "read",
+    "title": "[0809.2932] Stability Selection",
+    "bytes": 40382,
+    "access_date": "2026-10-27"
+  },
+  {
+    "key": "optimal_transport",
+    "url": "https://arxiv.org/abs/1803.00567",
+    "status": "read",
+    "title": "[1803.00567] Computational Optimal Transport",
+    "bytes": 43303,
+    "access_date": "2026-10-27"
+  }
+]

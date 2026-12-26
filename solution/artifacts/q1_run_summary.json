@@ -1,0 +1,178 @@
+{
+  "seconds": 7204.007722200011,
+  "summary": [
+    {
+      "model": "Mean",
+      "r2_macro": -0.0071631620548892935,
+      "mae_macro": 0.41693167574643913,
+      "rmse_macro": 0.5687980320811126,
+      "grade_accuracy": 0.51688,
+      "grade_within1": 0.9344,
+      "grade_mae": 0.56416,
+      "qwk_macro": -0.004355226986794034,
+      "raw_mae": 0.5488673983418935
+    },
+    {
+      "model": "Ridge",
+      "r2_macro": -1.740608945839158,
+      "mae_macro": 0.3971284662223164,
+      "rmse_macro": 0.8233784453764933,
+      "grade_accuracy": 0.56568,
+      "grade_within1": 0.95224,
+      "grade_mae": 0.49632,
+      "qwk_macro": 0.22330107315184478,
+      "raw_mae": 0.4788261984741908
+    },
+    {
+      "model": "PLS",
+      "r2_macro": -0.21641884539128445,
+      "mae_macro": 0.392022554153582,
+      "rmse_macro": 0.6219835907805344,
+      "grade_accuracy": 0.55648,
+      "grade_within1": 0.9492,
+      "grade_mae": 0.51104,
+      "qwk_macro": 0.2480425404493011,
+      "raw_mae": 0.49394036475271874
+    },
+    {
+      "model": "ExtraTrees",
+      "r2_macro": 0.23446249175198314,
+      "mae_macro": 0.3416622225495987,
+      "rmse_macro": 0.47971915565214734,
+      "grade_accuracy": 0.58792,
+      "grade_within1": 0.95992,
+      "grade_mae": 0.46,
+      "qwk_macro": 0.28833846031512417,
+      "raw_mae": 0.44583670907947154
+    },
+    {
+      "model": "Nature_GBR",
+      "r2_macro": 0.21521749573310242,
+      "mae_macro": 0.34504290419423733,
+      "rmse_macro": 0.4835127781392717,
+      "grade_accuracy": 0.58712,
+      "grade_within1": 0.9588,
+      "grade_mae": 0.46168,
+      "qwk_macro": 0.32764931426928157,
+      "raw_mae": 0.44873608419476424
+    },
+    {
+      "model": "CatBoost",
+      "r2_macro": 0.24443087459986354,
+      "mae_macro": 0.34029629328502914,
+      "rmse_macro": 0.4767319439705556,
+      "grade_accuracy": 0.588,
+      "grade_within1": 0.96248,
+      "grade_mae": 0.4572,
+      "qwk_macro": 0.305674539648944,
+      "raw_mae": 0.44342638619731994
+    },
+    {
+      "model": "CatBoost_network",
+      "r2_macro": 0.24043564461360784,
+      "mae_macro": 0.341604579453722,
+      "rmse_macro": 0.4783964303531721,
+      "grade_accuracy": 0.58728,
+      "grade_within1": 0.96072,
+      "grade_mae": 0.45984,
+      "qwk_macro": 0.3002804359569203,
+      "raw_mae": 0.4452332616632137
+    },
+    {
+      "model": "Adaptive_ensemble",
+      "r2_macro": 0.24086462110352305,
+      "mae_macro": 0.3390906746729933,
+      "rmse_macro": 0.47671200360507077,
+      "grade_accuracy": 0.59144,
+      "grade_within1": 0.962,
+      "grade_mae": 0.45424,
+      "qwk_macro": 0.3117906452140954,
+      "raw_mae": 0.4408948114750284
+    }
+  ],
+  "paired_r2_interval": [
+    0.009747744867446177,
+    0.02850113879761193,
+    0.043542201474894064
+  ],
+  "paired_mae_interval": [
+    0.0025415845957903875,
+    0.006029035667157734,
+    0.008824638782805663
+  ],
+  "interval_coverage_z": 0.96048,
+  "interval_coverage_raw": 0.96256,
+  "final_selection": [
+    {
+      "scope": "final",
+      "family": "Ridge",
+      "params": {
+        "alpha": 1000
+      },
+      "inner_normalized_mse": 1.320782067835288,
+      "selected_iterations": null
+    },
+    {
+      "scope": "final",
+      "family": "PLS",
+      "params": {
+        "n_components": 5
+      },
+      "inner_normalized_mse": 1.410217316475155,
+      "selected_iterations": null
+    },
+    {
+      "scope": "final",
+      "family": "ExtraTrees",
+      "params": {
+        "min_samples_leaf": 2
+      },
+      "inner_normalized_mse": 0.7590001703669977,
+      "selected_iterations": null
+    },
+    {
+      "scope": "final",
+      "family": "Nature_GBR",
+      "params": {
+        "max_depth": 1
+      },
+      "inner_normalized_mse": 0.7720310802344864,
+      "selected_iterations": null
+    },
+    {
+      "scope": "final",
+      "family": "CatBoost",
+      "params": {
+        "depth": 4
+      },
+      "inner_normalized_mse": 0.7483830475121993,
+      "selected_iterations": [
+        498,
+        371,
+        600
+      ]
+    },
+    {
+      "scope": "final",
+      "family": "CatBoost_network",
+      "params": {
+        "depth": 3
+      },
+      "inner_normalized_mse": 0.7489948190566187,
+      "selected_iterations": [
+        427,
+        373,
+        522
+      ]
+    }
+  ],
+  "final_calibration": {
+    "proper_n": 187,
+    "calibration_n": 63,
+    "order_statistic": 61,
+    "nominal_coverage": 0.95,
+    "base": "fixed depth-3 joint CatBoost; calibration labels excluded from all fitting/selection"
+  },
+  "seed": 20261027,
+  "note": "Bootstrap intervals conditional on these outer splits; 0.21 in the published paper is a different test protocol."
+}

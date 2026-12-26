@@ -1,0 +1,194 @@
+{
+  "audit_date": "2026-10-27",
+  "scope": "role and Top-3 chemical-candidate eligibility only; no source arrays, transforms, thresholds, origin, features, splits, model artifacts, or training process changed",
+  "old_role_counts": {
+    "compound": 211,
+    "physical": 14,
+    "derived": 5,
+    "internal_standard": 1
+  },
+  "new_role_counts": {
+    "compound": 217,
+    "bulk_measurement": 5,
+    "derived": 5,
+    "physical": 3,
+    "internal_standard": 1
+  },
+  "old_top3_eligible_count": 207,
+  "new_top3_eligible_count": 217,
+  "role_changed_count": 16,
+  "eligibility_changed_count": 12,
+  "changed_fields": [
+    {
+      "field_name": "betaglucan.mg.L.",
+      "old_role": "compound",
+      "new_role": "bulk_measurement",
+      "old_top3_eligible": true,
+      "new_top3_eligible": false,
+      "new_role_evidence": "Official dictionary identifies generic Betaglucan (Malt, mg/L) without linkage/CAS; NCBI PubChem yeast beta-D-glucan record (https://pubchem.ncbi.nlm.nih.gov/compound/YEAST-beta-D-GLUCAN) says it may not be a discrete structure; conservatively treat the generic analyte as a polysaccharide-family measurement, not one flavor molecule"
+    },
+    {
+      "field_name": "iron",
+      "old_role": "compound",
+      "new_role": "bulk_measurement",
+      "old_top3_eligible": false,
+      "new_top3_eligible": false,
+      "new_role_evidence": "Official dictionary identifies elemental iron; it is an elemental measurement, not a specific molecular flavor compound"
+    },
+    {
+      "field_name": "protein.g.L.",
+      "old_role": "compound",
+      "new_role": "bulk_measurement",
+      "old_top3_eligible": false,
+      "new_top3_eligible": false,
+      "new_role_evidence": "Official dictionary identifies bulk total protein; not a single molecule"
+    },
+    {
+      "field_name": "GFS",
+      "old_role": "compound",
+      "new_role": "bulk_measurement",
+      "old_top3_eligible": false,
+      "new_top3_eligible": false,
+      "new_role_evidence": "Official dictionary identifies sugars as an aggregate sugar measurement; not a single molecule"
+    },
+    {
+      "field_name": "ethanol..v.v.",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=Ethanol; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "CO2.PSI.",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=Carbon dioxide; explicit analyte identity, independent of reported unit; Named analyte is carbon dioxide; PSI is a pressure proxy, not concentration, so do not calculate OAV from this field"
+    },
+    {
+      "field_name": "unfermentables",
+      "old_role": "compound",
+      "new_role": "bulk_measurement",
+      "old_top3_eligible": false,
+      "new_top3_eligible": false,
+      "new_role_evidence": "Official dictionary identifies the aggregate unfermentable fraction; not a single molecule"
+    },
+    {
+      "field_name": "X3.methylbutanal",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=3-methylbutanal; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "X2.6.dimethyl.pyrazine",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=2,6-dimethylpyrazine; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "alpha.phellandrene",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=Î±-phellandrene; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "X2.acetylpyrrole",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=2-acetylpyrrole; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "X4.ethyl.phenol",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=4-ethyl-phenol; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "X4.ethyl.guaiacol",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=4-ethyl-guaiacol; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "X2.undecanone",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=2-undecanone; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "alpha.muurolol",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=Î±-muurolol; explicit analyte identity, independent of reported unit"
+    },
+    {
+      "field_name": "X2.ethyl.3.methylpyrazine",
+      "old_role": "physical",
+      "new_role": "compound",
+      "old_top3_eligible": false,
+      "new_top3_eligible": true,
+      "new_role_evidence": "official attachment 8.xlsx chemical_name=2-ethyl-3-methylpyrazine; explicit analyte identity, independent of reported unit"
+    }
+  ],
+  "protected_columns_verified_identical": [
+    "transform",
+    "unit",
+    "threshold",
+    "threshold_unit",
+    "origin"
+  ],
+  "verification": "Parsed values in transform, unit, threshold, threshold_unit, and origin plus every other non-classification CSV column were asserted identical before replacement.",
+  "beta_glucan_evidence": {
+    "official_dictionary": "8.xlsx Sensory thresholds row: chemical_name=Betaglucan, calibrated=yes, origin_paper=Malt, unit=mg/L; no CAS or linkage specified in that source row.",
+    "external_reliable_reference": "NCBI PubChem yeast beta-D-glucan record: https://pubchem.ncbi.nlm.nih.gov/compound/YEAST-beta-D-GLUCAN; search-indexed record reports CAS 9041-22-9 and says CID is unavailable/might not be a discrete structure.",
+    "decision": "Classify generic beta-glucan as bulk_measurement and exclude as a single-molecule Top-3 candidate; do not assign the yeast-specific CAS/structure to the malt field."
+  },
+  "special_cases": {
+    "promoted_molecule_fields": [
+      "X3.methylbutanal",
+      "X2.6.dimethyl.pyrazine",
+      "alpha.phellandrene",
+      "X2.acetylpyrrole",
+      "X4.ethyl.phenol",
+      "X4.ethyl.guaiacol",
+      "X2.undecanone",
+      "alpha.muurolol",
+      "X2.ethyl.3.methylpyrazine",
+      "ethanol..v.v.",
+      "CO2.PSI."
+    ],
+    "CO2_note": "Carbon dioxide remains eligible as a named molecular analyte for network association, but PSI is a pressure proxy rather than concentration; no OAV may be computed from this field.",
+    "bulk_measurement_fields": [
+      "protein.g.L.",
+      "GFS",
+      "unfermentables",
+      "iron",
+      "betaglucan.mg.L."
+    ],
+    "physical_measurement_fields": [
+      "color.EBC.",
+      "pH",
+      "bitterness"
+    ],
+    "derived_fields": "the existing five remain derived; no changes",
+    "internal_standard_field": "the existing internal-standard field remains excluded; no changes"
+  }
+}
