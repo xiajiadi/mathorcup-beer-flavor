@@ -1,0 +1,13 @@
+{
+  "eligible_full": 242,
+  "low": 8,
+  "reference_counts": [
+    31,
+    11
+  ],
+  "low_outside_reference_distance95": 0,
+  "distance95": 0.35912452080524987,
+  "external_products": 174,
+  "scale": "within-cohort chemical percentiles / sensory rank only",
+  "max_decomposition_error": 1.1102230246251565e-15
+}

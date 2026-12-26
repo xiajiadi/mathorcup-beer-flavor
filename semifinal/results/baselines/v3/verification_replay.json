@@ -1,0 +1,25 @@
+{
+  "historic_artifacts_verified": {
+    "V1": 151,
+    "V2": 205
+  },
+  "products": 250,
+  "paired_and_alternate_folds": 12,
+  "selected_out_of_fold_rows": 10000,
+  "score_dimensions": 40,
+  "style_classes": 22,
+  "original_mask_counts_equal": true,
+  "local_metrics_recomputed": true,
+  "analytic_leave_one_out_matches_four_exact_refits": true,
+  "union_bounds_checked": 10000,
+  "adaptive_budgets_verified": 48,
+  "fresh_process_serving": [
+    "full",
+    "heavy"
+  ],
+  "independent_refit_bytes_equal": {
+    "r0_f0.npz": true,
+    "r0_f0.csv": true,
+    "r0_f0_inner.csv": true
+  }
+}

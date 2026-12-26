@@ -1,0 +1,725 @@
+{
+  "main_pages_including_references": 30,
+  "total_pdf_pages": 148,
+  "team_number": "MCB2603302",
+  "track": "A",
+  "first_numbered_pdf_page": 3,
+  "last_main_pdf_page": 32,
+  "appendix_start_pdf_pages": {
+    "A": 33,
+    "B": 40,
+    "C": 53,
+    "D": 57,
+    "E": 60,
+    "F": 62
+  },
+  "figure_groups": 40,
+  "figure_files_copied_unchanged": 123,
+  "editable_tables": 27,
+  "table_cells_compared": 2673,
+  "editable_equations_unchanged": 12,
+  "linked_cross_references": 111,
+  "references": 19,
+  "baseline_verified_sha256": {
+    "docx": "423845f473af0c57989b99c978c75cd033146186a15649bb1f23abe5f98c9672",
+    "pdf": "64984d3b863abc6c1a6079cfcc4b4a2e6cb948d64fff64bbc87706f72e753385"
+  },
+  "science": {
+    "official_beers": 250,
+    "primary_predictions_per_scenario": 750,
+    "alternate_predictions_per_scenario": 250,
+    "external_rank_sample": 174,
+    "low_alcohol_external_rank_sample": 38,
+    "budget_stress_predictions": 48000,
+    "budget_stress_cells": 96
+  },
+  "docx_sha256": "01f22b91d57a298db5a95ba8297d059c64df29493b77e85369011741300c5bbe",
+  "pdf_sha256": "6f6ba218fc2dcf5e9039549dd154262b9763f9c80748d6ce5b133c45c5ebbeb8",
+  "figures": [
+    {
+      "kind": "figure",
+      "number": "1",
+      "source": "f01_framework",
+      "area": "main",
+      "anchor": "fig_f01_framework",
+      "title": "研究总体框架",
+      "pdf_page": 3,
+      "old_number": "1",
+      "png_sha256": "6c3e8db170b3cdebdbb3e9b5ecb912465865bf119ff1190b4015b9ed84dc493a"
+    },
+    {
+      "kind": "figure",
+      "number": "2",
+      "source": "data_flow",
+      "area": "main",
+      "anchor": "fig_data_flow",
+      "title": "数据审计与模型输入",
+      "pdf_page": 5,
+      "old_number": "3-1",
+      "png_sha256": "5856f3dee56485f1a2fe2124b6f925aaa44d3ecc790014617cdba74b2d92c38e"
+    },
+    {
+      "kind": "figure",
+      "number": "3",
+      "source": "eda",
+      "area": "main",
+      "anchor": "fig_eda",
+      "title": "样本、化学输入和品评的数据概况",
+      "pdf_page": 5,
+      "old_number": "3-2",
+      "png_sha256": "802c35a449d8c8764c7fe5d9c7d6d1d11609e8353ca18732884e1df231f2d64b"
+    },
+    {
+      "kind": "figure",
+      "number": "4",
+      "source": "fold_flow",
+      "area": "main",
+      "anchor": "fig_fold_flow",
+      "title": "模型拟合、校准与留出检验的分区流程",
+      "pdf_page": 6,
+      "old_number": "3-3",
+      "png_sha256": "7cbe54cbc883bd12e5a9c2a12f3d5befe3d221c213417fb84377f56bce341057"
+    },
+    {
+      "kind": "figure",
+      "number": "5",
+      "source": "rose",
+      "area": "main",
+      "anchor": "fig_rose",
+      "title": "低醇、Blond 和 Pils/Lager 的感官玫瑰图",
+      "pdf_page": 8,
+      "old_number": "2",
+      "png_sha256": "ceaceae301ec4235bbf57033fb7285d095d3ba8bd12a5ce58a50146da16d9f3e"
+    },
+    {
+      "kind": "figure",
+      "number": "6",
+      "source": "fingerprint",
+      "area": "main",
+      "anchor": "fig_fingerprint",
+      "title": "22 类啤酒的化学和感官指纹",
+      "pdf_page": 8,
+      "old_number": "3",
+      "png_sha256": "0f0519ccbd252b058bbe93e25e03d16bcedee8b4406dcc9260ab6450b7bbe29f"
+    },
+    {
+      "kind": "figure",
+      "number": "7",
+      "source": "surface",
+      "area": "main",
+      "anchor": "fig_surface",
+      "title": "酒体和余味的拟合响应及样本支持域",
+      "pdf_page": 10,
+      "old_number": "4",
+      "png_sha256": "7db6593f9e275f8d16fd87e1d796cc4e77e4345c28a77d230cb5bdb04554f9bb"
+    },
+    {
+      "kind": "figure",
+      "number": "8",
+      "source": "f05_forest",
+      "area": "main",
+      "anchor": "fig_f05_forest",
+      "title": "低醇风味差值的化学模块分解",
+      "pdf_page": 11,
+      "old_number": "5",
+      "png_sha256": "e90165163842b6a20feb94c00694786fe8c6ceb9fa11d4edc110fc1f8027eaff"
+    },
+    {
+      "kind": "figure",
+      "number": "9",
+      "source": "f07_falsification",
+      "area": "main",
+      "anchor": "fig_f07_falsification",
+      "title": "风格混杂与低醇留组检验",
+      "pdf_page": 13,
+      "old_number": "7",
+      "png_sha256": "36033100af7ce90c970774c2026a23bc01f6294882e8b4dfdabb97a903a33aa6"
+    },
+    {
+      "kind": "figure",
+      "number": "10",
+      "source": "marginal",
+      "area": "main",
+      "anchor": "fig_marginal",
+      "title": "跨研究感官排序及 174 款酒的酒体边际分布",
+      "pdf_page": 13,
+      "old_number": "6",
+      "png_sha256": "9f5ce398b798de0a6fedce82d3eaf4d1c676cd601f8f5de876efda879973c725"
+    },
+    {
+      "kind": "figure",
+      "number": "11",
+      "source": "triangle",
+      "area": "main",
+      "anchor": "fig_triangle",
+      "title": "化学模块内相关及其与代表感官属性的关联",
+      "pdf_page": 15,
+      "old_number": "10",
+      "png_sha256": "76130ed4f61e6bc0e78ad1fcdcc74b837ee9943b29cbb8c0ebfd462ebfca74b2"
+    },
+    {
+      "kind": "figure",
+      "number": "12",
+      "source": "shap_network",
+      "area": "main",
+      "anchor": "fig_shap_network",
+      "title": "酒体与余味回归的化学特征 SHAP 交互网络",
+      "pdf_page": 15,
+      "old_number": "4-2",
+      "png_sha256": "cf30f018aaca14e693ddf324226acfd44b1173364da3e22cfd0ebb7189c1b7db"
+    },
+    {
+      "kind": "figure",
+      "number": "13",
+      "source": "generation_ring",
+      "area": "main",
+      "anchor": "fig_generation_ring",
+      "title": "历史基线和候选路线的同折评价",
+      "pdf_page": 20,
+      "old_number": "8",
+      "png_sha256": "326f765858cd015eba390a807fef4c15c357f0c5bee46d96e8f060b332e6e366"
+    },
+    {
+      "kind": "figure",
+      "number": "14",
+      "source": "f09_failure",
+      "area": "main",
+      "anchor": "fig_f09_failure",
+      "title": "70% 随机缺失下的风格混淆与罕见类表现",
+      "pdf_page": 21,
+      "old_number": "9",
+      "png_sha256": "99e14013ae94dff2eff0d3099889fba0d71217b78aaad7d4345e6ee725595b0a"
+    },
+    {
+      "kind": "figure",
+      "number": "15",
+      "source": "pca",
+      "area": "main",
+      "anchor": "fig_pca",
+      "title": "250 款酒的化学主成分投影与字段关联",
+      "pdf_page": 21,
+      "old_number": "B-1",
+      "png_sha256": "bae7b15ee199d453467e7d9ed4da473ddda60fec579189f1d7c104ddccac0075"
+    },
+    {
+      "kind": "figure",
+      "number": "16",
+      "source": "f10_geometry",
+      "area": "main",
+      "anchor": "fig_f10_geometry",
+      "title": "化学恢复消融与不同遮盖机制下的风格判别",
+      "pdf_page": 22,
+      "old_number": "B-3",
+      "png_sha256": "d7168acd4257014f8816c45d42c9b6ac38ad310f3ccd5bd5808339d27784a8b9"
+    },
+    {
+      "kind": "figure",
+      "number": "17",
+      "source": "arc_comparison",
+      "area": "main",
+      "anchor": "fig_arc_comparison",
+      "title": "八项感官指标的留出 MAE 环状条形对比（单位为分）",
+      "pdf_page": 22,
+      "old_number": "5-1",
+      "png_sha256": "b838fe8557fbfc3d1e1e059669d95eb6b7ebe7649a8cda6f57146148bff1eef4"
+    },
+    {
+      "kind": "figure",
+      "number": "18",
+      "source": "f14_risk",
+      "area": "main",
+      "anchor": "fig_f14_risk",
+      "title": "代理缺陷的校准与子组误差",
+      "pdf_page": 23,
+      "old_number": "D-1",
+      "png_sha256": "fe6bdd5535e81181809c96b54a363448c5313a83575d0f2197f19e03f1e9d8cb"
+    },
+    {
+      "kind": "figure",
+      "number": "19",
+      "source": "intervals_upgrade",
+      "area": "main",
+      "anchor": "fig_intervals_upgrade",
+      "title": "联合区域命中与坐标外包宽度",
+      "pdf_page": 24,
+      "old_number": "12",
+      "png_sha256": "709f27058d69d3259f59ba489a9566527d864498ae70b5616a2796ee983fca4c"
+    },
+    {
+      "kind": "figure",
+      "number": "20",
+      "source": "f11_frontier",
+      "area": "main",
+      "anchor": "fig_f11_frontier",
+      "title": "预训练模型和缺失门控的留出对照",
+      "pdf_page": 26,
+      "old_number": "13",
+      "png_sha256": "88363361bcfe7389874cc0e1a836a919961656b73727a3f0bb54508392b546bb"
+    },
+    {
+      "kind": "figure",
+      "number": "21",
+      "source": "v4_fusion",
+      "area": "main",
+      "anchor": "fig_v4_fusion",
+      "title": "条件融合对风格判别的留出表现",
+      "pdf_page": 26,
+      "old_number": "F-1",
+      "png_sha256": "bedc43e63c08dd96d34f02091d262884ae820334691da57c680e043ae763677a"
+    },
+    {
+      "kind": "figure",
+      "number": "22",
+      "source": "v4_region",
+      "area": "main",
+      "anchor": "fig_v4_region",
+      "title": "四十维区域几何的命中与外包宽度",
+      "pdf_page": 27,
+      "old_number": "F-3",
+      "png_sha256": "65b4101ae4ad43fb647226493c9f9670e598c8ea633a7050de8aa88d91f77bb7"
+    },
+    {
+      "kind": "figure",
+      "number": "23",
+      "source": "f12_budget",
+      "area": "main",
+      "anchor": "fig_f12_budget",
+      "title": "相同预测器下的不同检测预算与选测顺序",
+      "pdf_page": 28,
+      "old_number": "D-2",
+      "png_sha256": "f5075a340349d9c7d8037ca807e018cc504f83e2d4906d0d2c86e5d9123e4953"
+    },
+    {
+      "kind": "figure",
+      "number": "24",
+      "source": "budget_stress",
+      "area": "main",
+      "anchor": "fig_budget_stress",
+      "title": "检测预算与选测后丢失的留出敏感性",
+      "pdf_page": 30,
+      "old_number": "14",
+      "png_sha256": "edec1d54dde586db0577d57d10c82f96804610191260664f5fcb49c85db1653f"
+    },
+    {
+      "kind": "figure",
+      "number": "A-1",
+      "source": "forest_radial",
+      "area": "A",
+      "anchor": "fig_forest_radial",
+      "title": "酒体与余味的环形贡献对照",
+      "pdf_page": 35,
+      "old_number": "E-1",
+      "png_sha256": "b32238983bebae5838c49be69b28f4bd5bf2ef3d3c1ab0665aac056dd2f38fea"
+    },
+    {
+      "kind": "figure",
+      "number": "A-2",
+      "source": "mechanism_chord",
+      "area": "A",
+      "anchor": "fig_mechanism_chord",
+      "title": "化学模块与感官属性的秩相关弦图",
+      "pdf_page": 36,
+      "old_number": "A-1",
+      "png_sha256": "e6843e27b68f5addcb5138554501f82985b1c5625bcf24eb43d1808b53c23558"
+    },
+    {
+      "kind": "figure",
+      "number": "A-3",
+      "source": "chem_ring",
+      "area": "A",
+      "anchor": "fig_chem_ring",
+      "title": "代表化学字段的分组秩相关环图",
+      "pdf_page": 37,
+      "old_number": "A-2",
+      "png_sha256": "52d17817ee8afde8c2fde7580a72cb21c31e32e406b0e802006a2589277d9124"
+    },
+    {
+      "kind": "figure",
+      "number": "A-4",
+      "source": "ridge",
+      "area": "A",
+      "anchor": "fig_ridge",
+      "title": "七种风格的代表化学字段分布",
+      "pdf_page": 37,
+      "old_number": "A-3",
+      "png_sha256": "8c51c20a05e71aba3b9e4c29736b2096fe245a6fa7dd49949716b7530139c5f1"
+    },
+    {
+      "kind": "figure",
+      "number": "A-5",
+      "source": "radar_net",
+      "area": "A",
+      "anchor": "fig_radar_net",
+      "title": "化学与感官相关网络及风格雷达对照",
+      "pdf_page": 38,
+      "old_number": "A-4",
+      "png_sha256": "53ce0eec64393b49da1aa1db7e60e661412ff3b602a008b76dba05799ca9bdc0"
+    },
+    {
+      "kind": "figure",
+      "number": "A-6",
+      "source": "pairs",
+      "area": "A",
+      "anchor": "fig_pairs",
+      "title": "四项代表化学字段的散点矩阵",
+      "pdf_page": 38,
+      "old_number": "A-5",
+      "png_sha256": "30ea9e5c1ee204b03cc7e5b728f863639db2ad0c9e50f03a4c76051c5c667d6f"
+    },
+    {
+      "kind": "figure",
+      "number": "A-7",
+      "source": "petals",
+      "area": "A",
+      "anchor": "fig_petals",
+      "title": "化学模块与四组感官属性的秩相关",
+      "pdf_page": 39,
+      "old_number": "4-1",
+      "png_sha256": "5f55ef0074550eaef0fa237e4648f229acbc4baa03f55e18faf508d567455ab3"
+    },
+    {
+      "kind": "figure",
+      "number": "B-1",
+      "source": "confusion_chord",
+      "area": "B",
+      "anchor": "fig_confusion_chord",
+      "title": "70% 随机缺失下的主要误判流向",
+      "pdf_page": 41,
+      "old_number": "B-2",
+      "png_sha256": "be35df5c8e5551ca68096077ea1ada94bd23e6eecf374bc0416341e4b43a1c41"
+    },
+    {
+      "kind": "figure",
+      "number": "B-2",
+      "source": "waterfall",
+      "area": "B",
+      "anchor": "fig_waterfall",
+      "title": "四种遮盖水平下的 40 项感官绝对误差",
+      "pdf_page": 50,
+      "old_number": "C-1",
+      "png_sha256": "0f0a656fc41f51ed63d04bf83b34feca2f23e5f337c3a44a28e60cf611592696"
+    },
+    {
+      "kind": "figure",
+      "number": "B-3",
+      "source": "taylor",
+      "area": "B",
+      "anchor": "fig_taylor",
+      "title": "酒体与余味留出预测的泰勒图",
+      "pdf_page": 50,
+      "old_number": "C-2",
+      "png_sha256": "de3398d9c15f7aa21d883e1064b3caf9ebaec0bcc13de6bdad72d2596f3a7e5b"
+    },
+    {
+      "kind": "figure",
+      "number": "B-4",
+      "source": "transfer_bubble",
+      "area": "B",
+      "anchor": "fig_transfer_bubble",
+      "title": "感官属性的分组秩相关",
+      "pdf_page": 52,
+      "old_number": "16",
+      "png_sha256": "f8ad798a82a80b4b7a817910c5866bfc7b4fb147d54418c09be945681b5b4908"
+    },
+    {
+      "kind": "figure",
+      "number": "C-1",
+      "source": "risk_network",
+      "area": "C",
+      "anchor": "fig_risk_network",
+      "title": "五类缺陷代理事件的依赖及感官关联",
+      "pdf_page": 54,
+      "old_number": "11",
+      "png_sha256": "7eec6b24aeb610b8552372d65b91d2b5660f5549e9b583cf80997f64f46c779f"
+    },
+    {
+      "kind": "figure",
+      "number": "C-2",
+      "source": "v4_risk",
+      "area": "C",
+      "anchor": "fig_v4_risk",
+      "title": "面板重抽、概率校准与代理风险",
+      "pdf_page": 54,
+      "old_number": "F-2",
+      "png_sha256": "93a12419d1e15409ccf32da80e4d8be86c7428461dfe5668e9002ac5d38b2209"
+    },
+    {
+      "kind": "figure",
+      "number": "D-1",
+      "source": "assays_ring",
+      "area": "D",
+      "anchor": "fig_assays_ring",
+      "title": "68 项预算下各化学字段的入选率",
+      "pdf_page": 57,
+      "old_number": "15",
+      "png_sha256": "053e6c9a65d32834668dd620e22842dcf82b3c1369961f448bad455281054827"
+    },
+    {
+      "kind": "figure",
+      "number": "D-2",
+      "source": "field_rose",
+      "area": "D",
+      "anchor": "fig_field_rose",
+      "title": "68 项预算下常选字段的入选率与名次",
+      "pdf_page": 58,
+      "old_number": "D-3",
+      "png_sha256": "adadfd9b91342dae5aeba12ac43e72796be2b7752a635f19750d72b0542893fd"
+    },
+    {
+      "kind": "figure",
+      "number": "D-3",
+      "source": "v4_value",
+      "area": "D",
+      "anchor": "fig_v4_value",
+      "title": "条件信息上界和混合积分的实测比较",
+      "pdf_page": 58,
+      "old_number": "F-4",
+      "png_sha256": "62310d5daee0c7a363fcd4c1aaa50b8dd81453b68a4684950454613cf55427f7"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "table",
+      "number": "1",
+      "source": "symbols",
+      "area": "main",
+      "anchor": "table_symbols",
+      "title": "主要符号",
+      "pdf_page": 4
+    },
+    {
+      "kind": "table",
+      "number": "2",
+      "source": "folds",
+      "area": "main",
+      "anchor": "table_folds",
+      "title": "外层分区及内层选择",
+      "pdf_page": 6
+    },
+    {
+      "kind": "table",
+      "number": "3",
+      "source": "chem",
+      "area": "main",
+      "anchor": "table_chem",
+      "title": "主要化学字段的实测差异",
+      "pdf_page": 9
+    },
+    {
+      "kind": "table",
+      "number": "4",
+      "source": "low8",
+      "area": "main",
+      "anchor": "table_low8",
+      "title": "低醇留组的逐酒核对",
+      "pdf_page": 10
+    },
+    {
+      "kind": "table",
+      "number": "5",
+      "source": "gaps",
+      "area": "main",
+      "anchor": "table_gaps",
+      "title": "风味差异与模型可重构部分",
+      "pdf_page": 11
+    },
+    {
+      "kind": "table",
+      "number": "6",
+      "source": "q1cv",
+      "area": "main",
+      "anchor": "table_q1cv",
+      "title": "科学诊断模型的完整交叉验证",
+      "pdf_page": 12
+    },
+    {
+      "kind": "table",
+      "number": "7",
+      "source": "ext",
+      "area": "main",
+      "anchor": "table_ext",
+      "title": "跨研究五端点及分组范围",
+      "pdf_page": 14
+    },
+    {
+      "kind": "table",
+      "number": "8",
+      "source": "default_performance",
+      "area": "main",
+      "anchor": "table_default_performance",
+      "title": "默认路线在四档随机缺测下的留出性能",
+      "pdf_page": 19
+    },
+    {
+      "kind": "table",
+      "number": "9",
+      "source": "risk",
+      "area": "main",
+      "anchor": "table_risk",
+      "title": "五项风险并集的预测质量",
+      "pdf_page": 23
+    },
+    {
+      "kind": "table",
+      "number": "10",
+      "source": "thresholds",
+      "area": "main",
+      "anchor": "table_thresholds",
+      "title": "事件阈值与概率口径敏感性",
+      "pdf_page": 24
+    },
+    {
+      "kind": "table",
+      "number": "11",
+      "source": "intervals",
+      "area": "main",
+      "anchor": "table_intervals",
+      "title": "区间宽度与整酒命中",
+      "pdf_page": 25
+    },
+    {
+      "kind": "table",
+      "number": "12",
+      "source": "frontier",
+      "area": "main",
+      "anchor": "table_frontier",
+      "title": "竞争路线的实测端点",
+      "pdf_page": 25
+    },
+    {
+      "kind": "table",
+      "number": "13",
+      "source": "v4_style_routes",
+      "area": "main",
+      "anchor": "table_v4_style_routes",
+      "title": "风格融合与原分类头的留出比较",
+      "pdf_page": 27
+    },
+    {
+      "kind": "table",
+      "number": "14",
+      "source": "budget",
+      "area": "main",
+      "anchor": "table_budget",
+      "title": "两种分区下的等预算表现",
+      "pdf_page": 28
+    },
+    {
+      "kind": "table",
+      "number": "15",
+      "source": "budgetci",
+      "area": "main",
+      "anchor": "table_budgetci",
+      "title": "自适应与 V2 固定顺序的同预测器差异",
+      "pdf_page": 29
+    },
+    {
+      "kind": "table",
+      "number": "A-1",
+      "source": "parts",
+      "area": "A",
+      "anchor": "table_parts",
+      "title": "七组化学证据的完整分摊",
+      "pdf_page": 34
+    },
+    {
+      "kind": "table",
+      "number": "B-1",
+      "source": "styles",
+      "area": "B",
+      "anchor": "table_styles",
+      "title": "全部风格的召回率与主误判去向",
+      "pdf_page": 40
+    },
+    {
+      "kind": "table",
+      "number": "B-2",
+      "source": "degrade",
+      "area": "B",
+      "anchor": "table_degrade",
+      "title": "各缺失条件相对完整输入的退化",
+      "pdf_page": 42
+    },
+    {
+      "kind": "table",
+      "number": "B-3",
+      "source": "generations",
+      "area": "B",
+      "anchor": "table_generations",
+      "title": "历史基线与折内主路线的同折结果",
+      "pdf_page": 42
+    },
+    {
+      "kind": "table",
+      "number": "B-4",
+      "source": "ablate",
+      "area": "B",
+      "anchor": "table_ablate",
+      "title": "化学表示与两两判别的场景消融",
+      "pdf_page": 43
+    },
+    {
+      "kind": "table",
+      "number": "B-5",
+      "source": "traits_mcar",
+      "area": "B",
+      "anchor": "table_traits_mcar",
+      "title": "随机遮盖下的四十项评分",
+      "pdf_page": 45
+    },
+    {
+      "kind": "table",
+      "number": "B-6",
+      "source": "traits_by_origin",
+      "area": "B",
+      "anchor": "table_traits_by_origin",
+      "title": "来源组遮盖下的四十项评分",
+      "pdf_page": 47
+    },
+    {
+      "kind": "table",
+      "number": "B-7",
+      "source": "traits_mnar_low",
+      "area": "B",
+      "anchor": "table_traits_mnar_low",
+      "title": "低值优先遮盖下的四十项评分",
+      "pdf_page": 48
+    },
+    {
+      "kind": "table",
+      "number": "C-1",
+      "source": "v4_risk_routes",
+      "area": "C",
+      "anchor": "table_v4_risk_routes",
+      "title": "面板软化路线与原校准风险的留出比较",
+      "pdf_page": 55
+    },
+    {
+      "kind": "table",
+      "number": "C-2",
+      "source": "v4_region_routes",
+      "area": "C",
+      "anchor": "table_v4_region_routes",
+      "title": "四十维尺度盒、椭球和交集的留出比较",
+      "pdf_page": 56
+    },
+    {
+      "kind": "table",
+      "number": "D-1",
+      "source": "v4_budgets",
+      "area": "D",
+      "anchor": "table_v4_budgets",
+      "title": "相同预测器下三种测量策略",
+      "pdf_page": 59
+    },
+    {
+      "kind": "table",
+      "number": "E-1",
+      "source": "paired",
+      "area": "E",
+      "anchor": "table_paired",
+      "title": "按酒款重抽的差值",
+      "pdf_page": 60
+    }
+  ]
+}

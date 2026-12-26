@@ -1,0 +1,17 @@
+{
+  "style": "selected",
+  "risk": "calibrated",
+  "interval": "tolerance_upper",
+  "mask_calibration": [
+    "mcar",
+    0.0
+  ],
+  "nominal_joint": 0.9,
+  "model_choices": {
+    "style": "pair",
+    "sensory": "blend",
+    "risk": "prior"
+  },
+  "risk_event": "any of five product-level tasting means above threshold",
+  "deployment": "within-study research; new batches and real defects unvalidated"
+}

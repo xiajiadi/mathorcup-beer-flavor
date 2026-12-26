@@ -1,0 +1,177 @@
+﻿partition,rate,style,beers,v3_correct,fusion_correct,both,only_v3,only_fusion,both_wrong
+paired,0.0,Amber,12,8,7,7,1,0,28
+paired,0.0,Blond,31,43,57,43,0,14,36
+paired,0.0,Brett/cofermented,6,4,2,2,2,0,14
+paired,0.0,Brown,12,2,1,1,1,0,34
+paired,0.0,Brut,4,1,1,1,0,0,11
+paired,0.0,Christmas,9,5,4,4,1,0,22
+paired,0.0,Dubbel,10,12,13,12,0,1,17
+paired,0.0,Faro,3,2,0,0,2,0,7
+paired,0.0,Flanders old brown,5,5,5,5,0,0,10
+paired,0.0,Fruitbeer,8,20,20,20,0,0,4
+paired,0.0,Hoppy,17,22,26,21,1,5,24
+paired,0.0,Kriek,10,22,24,22,0,2,6
+paired,0.0,Lambic,11,23,23,22,1,1,9
+paired,0.0,Low/No alcohol,8,18,16,16,2,0,6
+paired,0.0,Pils/Lager,11,30,30,30,0,0,3
+paired,0.0,Saison,10,14,14,14,0,0,16
+paired,0.0,Scotch,5,9,8,8,1,0,6
+paired,0.0,Stout/Porter,13,14,16,14,0,2,23
+paired,0.0,Strong ale,18,18,20,17,1,3,33
+paired,0.0,Tripel,28,38,45,36,2,9,37
+paired,0.0,West Flanders ale,7,12,11,11,1,0,9
+paired,0.0,Wheat,12,24,22,22,2,0,12
+paired,0.3,Amber,12,7,7,7,0,0,29
+paired,0.3,Blond,31,43,54,43,0,11,39
+paired,0.3,Brett/cofermented,6,2,0,0,2,0,16
+paired,0.3,Brown,12,4,3,3,1,0,32
+paired,0.3,Brut,4,1,1,1,0,0,11
+paired,0.3,Christmas,9,5,4,4,1,0,22
+paired,0.3,Dubbel,10,12,13,12,0,1,17
+paired,0.3,Faro,3,1,1,1,0,0,8
+paired,0.3,Flanders old brown,5,6,5,5,1,0,9
+paired,0.3,Fruitbeer,8,20,20,20,0,0,4
+paired,0.3,Hoppy,17,23,24,23,0,1,27
+paired,0.3,Kriek,10,22,24,22,0,2,6
+paired,0.3,Lambic,11,24,24,23,1,1,8
+paired,0.3,Low/No alcohol,8,19,18,18,1,0,5
+paired,0.3,Pils/Lager,11,30,30,30,0,0,3
+paired,0.3,Saison,10,16,14,14,2,0,14
+paired,0.3,Scotch,5,10,10,10,0,0,5
+paired,0.3,Stout/Porter,13,12,13,12,0,1,26
+paired,0.3,Strong ale,18,17,22,17,0,5,32
+paired,0.3,Tripel,28,39,42,36,3,6,39
+paired,0.3,West Flanders ale,7,13,11,11,2,0,8
+paired,0.3,Wheat,12,23,22,22,1,0,13
+paired,0.5,Amber,12,9,8,8,1,0,27
+paired,0.5,Blond,31,45,53,44,1,9,39
+paired,0.5,Brett/cofermented,6,2,1,1,1,0,16
+paired,0.5,Brown,12,2,1,1,1,0,34
+paired,0.5,Brut,4,1,0,0,1,0,11
+paired,0.5,Christmas,9,6,5,5,1,0,21
+paired,0.5,Dubbel,10,12,12,12,0,0,18
+paired,0.5,Faro,3,2,2,2,0,0,7
+paired,0.5,Flanders old brown,5,6,5,5,1,0,9
+paired,0.5,Fruitbeer,8,20,20,20,0,0,4
+paired,0.5,Hoppy,17,22,24,22,0,2,27
+paired,0.5,Kriek,10,21,21,20,1,1,8
+paired,0.5,Lambic,11,22,22,21,1,1,10
+paired,0.5,Low/No alcohol,8,19,18,18,1,0,5
+paired,0.5,Pils/Lager,11,30,30,30,0,0,3
+paired,0.5,Saison,10,13,11,11,2,0,17
+paired,0.5,Scotch,5,10,8,8,2,0,5
+paired,0.5,Stout/Porter,13,12,12,12,0,0,27
+paired,0.5,Strong ale,18,19,21,18,1,3,32
+paired,0.5,Tripel,28,37,40,35,2,5,42
+paired,0.5,West Flanders ale,7,13,13,13,0,0,8
+paired,0.5,Wheat,12,22,21,21,1,0,14
+paired,0.7,Amber,12,10,6,6,4,0,26
+paired,0.7,Blond,31,40,44,39,1,5,48
+paired,0.7,Brett/cofermented,6,0,0,0,0,0,18
+paired,0.7,Brown,12,4,4,4,0,0,32
+paired,0.7,Brut,4,0,0,0,0,0,12
+paired,0.7,Christmas,9,3,1,1,2,0,24
+paired,0.7,Dubbel,10,10,11,9,1,2,18
+paired,0.7,Faro,3,2,2,2,0,0,7
+paired,0.7,Flanders old brown,5,7,4,4,3,0,8
+paired,0.7,Fruitbeer,8,20,19,19,1,0,4
+paired,0.7,Hoppy,17,17,21,17,0,4,30
+paired,0.7,Kriek,10,18,20,18,0,2,10
+paired,0.7,Lambic,11,22,22,21,1,1,10
+paired,0.7,Low/No alcohol,8,19,17,17,2,0,5
+paired,0.7,Pils/Lager,11,24,25,24,0,1,8
+paired,0.7,Saison,10,13,12,12,1,0,17
+paired,0.7,Scotch,5,11,8,8,3,0,4
+paired,0.7,Stout/Porter,13,12,11,10,2,1,26
+paired,0.7,Strong ale,18,21,23,20,1,3,30
+paired,0.7,Tripel,28,29,42,28,1,14,41
+paired,0.7,West Flanders ale,7,9,9,8,1,1,11
+paired,0.7,Wheat,12,22,22,22,0,0,14
+alternate,0.0,Amber,12,2,2,2,0,0,10
+alternate,0.0,Blond,31,14,18,14,0,4,13
+alternate,0.0,Brett/cofermented,6,1,0,0,1,0,5
+alternate,0.0,Brown,12,2,2,2,0,0,10
+alternate,0.0,Brut,4,1,1,1,0,0,3
+alternate,0.0,Christmas,9,1,1,1,0,0,8
+alternate,0.0,Dubbel,10,3,3,2,1,1,6
+alternate,0.0,Faro,3,0,0,0,0,0,3
+alternate,0.0,Flanders old brown,5,1,0,0,1,0,4
+alternate,0.0,Fruitbeer,8,8,8,8,0,0,0
+alternate,0.0,Hoppy,17,10,12,10,0,2,5
+alternate,0.0,Kriek,10,8,9,8,0,1,1
+alternate,0.0,Lambic,11,7,7,7,0,0,4
+alternate,0.0,Low/No alcohol,8,7,6,6,1,0,1
+alternate,0.0,Pils/Lager,11,10,10,10,0,0,1
+alternate,0.0,Saison,10,4,4,4,0,0,6
+alternate,0.0,Scotch,5,4,4,4,0,0,1
+alternate,0.0,Stout/Porter,13,6,5,5,1,0,7
+alternate,0.0,Strong ale,18,11,11,10,1,1,6
+alternate,0.0,Tripel,28,12,15,12,0,3,13
+alternate,0.0,West Flanders ale,7,6,6,6,0,0,1
+alternate,0.0,Wheat,12,8,8,8,0,0,4
+alternate,0.3,Amber,12,2,2,2,0,0,10
+alternate,0.3,Blond,31,13,15,13,0,2,16
+alternate,0.3,Brett/cofermented,6,0,0,0,0,0,6
+alternate,0.3,Brown,12,3,2,2,1,0,9
+alternate,0.3,Brut,4,1,1,1,0,0,3
+alternate,0.3,Christmas,9,1,1,1,0,0,8
+alternate,0.3,Dubbel,10,3,3,3,0,0,7
+alternate,0.3,Faro,3,0,0,0,0,0,3
+alternate,0.3,Flanders old brown,5,1,1,1,0,0,4
+alternate,0.3,Fruitbeer,8,7,8,7,0,1,0
+alternate,0.3,Hoppy,17,9,10,9,0,1,7
+alternate,0.3,Kriek,10,8,9,8,0,1,1
+alternate,0.3,Lambic,11,7,6,6,1,0,4
+alternate,0.3,Low/No alcohol,8,7,6,6,1,0,1
+alternate,0.3,Pils/Lager,11,10,10,10,0,0,1
+alternate,0.3,Saison,10,4,4,4,0,0,6
+alternate,0.3,Scotch,5,4,4,4,0,0,1
+alternate,0.3,Stout/Porter,13,3,4,2,1,2,8
+alternate,0.3,Strong ale,18,11,11,11,0,0,7
+alternate,0.3,Tripel,28,12,13,12,0,1,15
+alternate,0.3,West Flanders ale,7,6,6,6,0,0,1
+alternate,0.3,Wheat,12,8,8,8,0,0,4
+alternate,0.5,Amber,12,2,2,2,0,0,10
+alternate,0.5,Blond,31,12,12,11,1,1,18
+alternate,0.5,Brett/cofermented,6,1,0,0,1,0,5
+alternate,0.5,Brown,12,3,2,2,1,0,9
+alternate,0.5,Brut,4,1,1,1,0,0,3
+alternate,0.5,Christmas,9,1,1,1,0,0,8
+alternate,0.5,Dubbel,10,3,3,3,0,0,7
+alternate,0.5,Faro,3,0,0,0,0,0,3
+alternate,0.5,Flanders old brown,5,1,0,0,1,0,4
+alternate,0.5,Fruitbeer,8,6,6,6,0,0,2
+alternate,0.5,Hoppy,17,10,10,10,0,0,7
+alternate,0.5,Kriek,10,9,9,8,1,1,0
+alternate,0.5,Lambic,11,6,6,6,0,0,5
+alternate,0.5,Low/No alcohol,8,7,7,7,0,0,1
+alternate,0.5,Pils/Lager,11,10,10,10,0,0,1
+alternate,0.5,Saison,10,4,4,4,0,0,6
+alternate,0.5,Scotch,5,4,4,4,0,0,1
+alternate,0.5,Stout/Porter,13,4,5,4,0,1,8
+alternate,0.5,Strong ale,18,11,12,11,0,1,6
+alternate,0.5,Tripel,28,11,14,11,0,3,14
+alternate,0.5,West Flanders ale,7,6,5,5,1,0,1
+alternate,0.5,Wheat,12,8,8,8,0,0,4
+alternate,0.7,Amber,12,2,2,2,0,0,10
+alternate,0.7,Blond,31,10,16,10,0,6,15
+alternate,0.7,Brett/cofermented,6,0,0,0,0,0,6
+alternate,0.7,Brown,12,4,4,3,1,1,7
+alternate,0.7,Brut,4,0,0,0,0,0,4
+alternate,0.7,Christmas,9,1,1,1,0,0,8
+alternate,0.7,Dubbel,10,2,2,2,0,0,8
+alternate,0.7,Faro,3,0,0,0,0,0,3
+alternate,0.7,Flanders old brown,5,2,2,2,0,0,3
+alternate,0.7,Fruitbeer,8,6,6,6,0,0,2
+alternate,0.7,Hoppy,17,9,10,9,0,1,7
+alternate,0.7,Kriek,10,8,8,8,0,0,2
+alternate,0.7,Lambic,11,7,6,6,1,0,4
+alternate,0.7,Low/No alcohol,8,7,7,7,0,0,1
+alternate,0.7,Pils/Lager,11,10,10,10,0,0,1
+alternate,0.7,Saison,10,3,3,3,0,0,7
+alternate,0.7,Scotch,5,4,4,4,0,0,1
+alternate,0.7,Stout/Porter,13,3,3,2,1,1,9
+alternate,0.7,Strong ale,18,10,9,9,1,0,8
+alternate,0.7,Tripel,28,11,14,11,0,3,14
+alternate,0.7,West Flanders ale,7,5,5,5,0,0,2
+alternate,0.7,Wheat,12,8,8,8,0,0,4

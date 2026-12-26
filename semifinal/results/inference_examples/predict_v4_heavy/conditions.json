@@ -1,0 +1,11 @@
+{
+  "style_route": "v3_head",
+  "risk_route": "exchangeable_panel",
+  "mask_case": [
+    "mcar",
+    0.7
+  ],
+  "model_fold": "r0_f0",
+  "risk_target": "any of five tasting-panel average scores strictly exceeds the stated threshold",
+  "region_membership": "max(max(abs(z))/r_box, sqrt(z.T @ precision @ z)/r_ell) <= q, z=(y-point)/(SD*scale)"
+}

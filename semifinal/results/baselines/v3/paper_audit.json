@@ -1,0 +1,21 @@
+{
+  "pdf_pages": 91,
+  "abstract_and_contents": 2,
+  "main_including_references": 19,
+  "physical_appendix_start": 22,
+  "physical_code_start": 37,
+  "scientific_pages_excluding_front_and_code": 34,
+  "scientific_section_with_front": 36,
+  "source_pages": 55,
+  "native_word_equations": 10,
+  "three_rule_tables": 21,
+  "centered_table_notes": 21,
+  "checked_word_table_cells": 2445,
+  "figure_groups": 16,
+  "panels": 33,
+  "short_centered_captions": 16,
+  "verified_source_hashes": 19,
+  "page_numbering": "1 to 89",
+  "word_sha256": "31b6700417e2a7fce8b489dd9b64322e2c6a801aa947f5713e4dcc4f3182d52e",
+  "pdf_sha256": "f4e3438694a01a90dc68d2588533ab4a80bcc46fad7d3b5ca82c5e7308eb854a"
+}
