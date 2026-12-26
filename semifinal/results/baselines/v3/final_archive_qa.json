@@ -1,0 +1,24 @@
+{
+  "file": "MathorCup_A_V3_终极科研交付.zip",
+  "bytes": 208018413,
+  "sha256": "27891e47329ec046ae8b4d9e3f4cff816bc70996e427378cd586a0b29dad255c",
+  "members": 552,
+  "crc_and_file_sha256_verified": true,
+  "official_file_copies_verified": 10,
+  "historic_source_files_verified": {
+    "V1": 151,
+    "V2": 205
+  },
+  "checked_relative_index_links": 131,
+  "extracted_run_using_same_machine_interpreters": {
+    "looked_up_historical_sibling_directories": {},
+    "word_pdf_and_figures_audit": "passed",
+    "core_prediction": "passed",
+    "tabicl_prediction_no_network": "passed",
+    "independent_refit_bytes_equal": {
+      "r0_f0.npz": true,
+      "r0_f0.csv": true,
+      "r0_f0_inner.csv": true
+    }
+  }
+}
