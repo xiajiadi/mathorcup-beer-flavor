@@ -1,0 +1,196 @@
+{
+  "fold": "r0_f0",
+  "source": "results/folds",
+  "replay_command": "python experiment.py --folds 0 --output replay_v2",
+  "checks": {
+    ".csv": {
+      "rows": 17640,
+      "columns": 18
+    },
+    "_selection.csv": {
+      "rows": 92,
+      "columns": 4
+    },
+    "archive": {
+      "symmetric_lo": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "symmetric_hi": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "marginal_lo": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "marginal_hi": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "asym_box_lo": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "asym_box_hi": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "card_lo": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "card_hi": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "gap_card_lo": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "gap_card_hi": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "beer": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": null
+      },
+      "mechanism": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": null
+      },
+      "rate": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "repeat": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": null
+      },
+      "fold": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": null
+      },
+      "p_style": {
+        "shape": [
+          840,
+          22
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "yhat": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "truth": {
+        "shape": [
+          840,
+          40
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "severity": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "risk": {
+        "shape": [
+          840,
+          3
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "risk_residual_shrink": {
+        "shape": [
+          840,
+          3
+        ],
+        "maximum_absolute_float_difference": 0.0
+      },
+      "style_true": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": null
+      },
+      "visible": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": null
+      },
+      "posterior_variance": {
+        "shape": [
+          840
+        ],
+        "maximum_absolute_float_difference": 0.0
+      }
+    }
+  },
+  "choice": {
+    "style": "kernel",
+    "sensory": "mean_kernel",
+    "proxy": "prior"
+  },
+  "environment": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "component_count": 10,
+  "runtime_seconds": [
+    21.878,
+    31.39
+  ],
+  "byte_identical": {
+    ".csv": true,
+    "_selection.csv": true,
+    ".npz": true
+  },
+  "passed": true
+}
